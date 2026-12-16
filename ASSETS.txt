@@ -1,0 +1,13 @@
+QFocus assets
+
+Logos copied unchanged from:
+C:/Users/n_ker/Dropbox/40. Werk/QFocus/Bedrijf/Huisstijl/Huisstijl/Logo-pakket/RGB (Digitaal)
+RGB/QFocus_Logo_RGB.png -> public/qfocus-logo.png
+Diapositief (Rood-wit)/QFocus_Logo_RGB_DIAP.png -> public/qfocus-logo-dark.png
+
+Hero photo: public/qfocus-samenwerking.png
+Generated using the built-in imagegen tool; illustrative people, not actual QFocus staff.
+Final prompt:
+Use case: photorealistic-natural. Asset type: hero photograph for Dutch software quality consultancy website. Two adult colleagues, a man in a dark navy shirt and a woman in a light blouse, seated together at a desk reviewing an open laptop in a bright contemporary office. Natural candid collaboration, side angle, both faces visible in three quarter view, laptop in foreground, subtle external monitor in background. Soft window daylight, realistic skin and hands, understated professional environment, no staged handshake. Landscape composition, subjects centered for responsive crop. No text, logos or watermark. Save the generated image so it can be used as a local project asset.
+
+Verified: build successful; desktop and mobile checked; hero accent rgb(231,65,27) = #E7411B; all three images loaded.
