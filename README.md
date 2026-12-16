@@ -1,11 +1,25 @@
-# QFocus homepageprototype
+# QFocus.nl
 
-React + Vite + Tailwind CSS. Start met `npm install` en `npm run dev`. Productie: `npm run build`; controleer met `npm run preview`.
+Website van QFocus B.V. React + Vite + Tailwind CSS.
 
-Kleuren: #2E2A54, #E7411B en wit. Koppen: Urbanist; tekst: Open Sans (Google Fonts; lokale systeemfallback bij offline gebruik).
+## Lokaal testen
 
-Het woordmerk is tijdelijk: er zijn geen logo- of huisstijlbestanden aangetroffen. Vervang de component Wordmark in src/main.jsx zodra het originele logo beschikbaar is.
+Windows: dubbelklik op `test-lokaal.bat`. De site opent op http://localhost:8810/. Nodig: Node.js (LTS).
 
-Contact is een expliciete demonstratie: het venster helpt een vraag voorbereiden en kopiëren, maar verstuurt niets. Er is geen e-mailadres bedacht. Voeg het bevestigde contactadres of een formulierintegratie toe voordat de website live gaat.
+Zelf vanuit een terminal:
 
-De abstracte kwaliteitsvisual is SVG en CSS, met ondersteuning voor verminderde beweging. Mobiele navigatie, toetsenbordfocus, sectieankers en contactvenster zijn inbegrepen. Er worden geen klantgegevens, foto's of cv-gegevens gebruikt.
+```sh
+npm ci
+npm run dev        # ontwikkelserver met live verversen
+npm run build      # productiebuild in dist/
+npm run preview    # bekijk de build
+```
+
+De twee ontwerprichtingen voor de homepage staan op `/ontwerp/`.
+
+Afspraken voor wie aan de code werkt: zie `AGENTS.md`.
+
+## Bekende beperkingen van het prototype
+
+- Contact is een `mailto:`-link naar norbert@qfocus.nl; er is geen formulier.
+- KvK-nummer, LinkedIn-pagina en privacyverklaring ontbreken nog.
