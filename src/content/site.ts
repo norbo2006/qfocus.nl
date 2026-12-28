@@ -4,6 +4,7 @@
 export const contact = {
   email: 'norbert@qfocus.nl',
   linkedin: 'https://www.linkedin.com/company/qfocusbv/',
+  kvk: '95853618',
 } as const;
 
 export type Route = '/' | '/expertise' | '/expertise/afas' | '/aanpak' | '/over-qfocus' | '/contact';
