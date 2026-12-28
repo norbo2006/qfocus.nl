@@ -21,7 +21,7 @@ export function ExpertiseThemas() {
               >
                 <span
                   aria-hidden="true"
-                  className={`size-[18px] shrink-0 -translate-y-1 rounded-full border-4 transition-colors ${aan ? 'border-focus' : 'border-navy-zacht'}`}
+                  className={`h-1 w-6 shrink-0 -translate-y-3 transition-colors ${aan ? 'bg-focus' : 'bg-navy-zacht'}`}
                 />
                 <span className="block">
                   <span

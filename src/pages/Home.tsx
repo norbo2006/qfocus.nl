@@ -91,17 +91,23 @@ export function Home() {
             </H2>
             <TekstLink href="/aanpak">Lees over onze aanpak</TekstLink>
           </div>
-          <ul className="flex flex-col items-center -space-y-3 lg:flex-row lg:justify-center lg:space-y-0 lg:-space-x-6">
+          <ol className="relative grid gap-12 md:grid-cols-3 md:gap-8">
+            <span
+              aria-hidden="true"
+              className="absolute top-[11px] right-0 left-0 hidden h-[2px] bg-[linear-gradient(90deg,#2E2A54_0%,#2E2A54_55%,#E7411B_100%)] md:block"
+            />
             {aanpak.map((a, i) => (
-              <li
-                key={a.titel}
-                className={`flex aspect-square w-full max-w-[400px] flex-col justify-center rounded-full border-[3px] bg-white/80 px-12 lg:flex-[0_1_400px] lg:px-14 ${i === aanpak.length - 1 ? 'border-focus' : 'border-navy'}`}
-              >
-                <h3 className="mb-2 text-[28px] leading-tight">{a.titel}</h3>
-                <p className="text-[16px] text-tekst">{a.kort}</p>
+              <li key={a.titel} className="relative">
+                <span
+                  aria-hidden="true"
+                  className={`relative block size-6 rounded-md border-[3px] bg-white ${i === aanpak.length - 1 ? 'border-focus' : 'border-navy'}`}
+                />
+                <p className="mt-6 text-[15px] font-bold tracking-wide text-tekst">Stap {i + 1}</p>
+                <h3 className="mt-1 text-[28px] leading-tight">{a.titel}</h3>
+                <p className="mt-3 max-w-[360px] text-[17px] text-tekst">{a.kort}</p>
               </li>
             ))}
-          </ul>
+          </ol>
         </Container>
       </section>
 

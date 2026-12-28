@@ -39,7 +39,7 @@ export function Expertise() {
               <ul className="mt-6 space-y-2">
                 {v.werkzaamheden.map((w) => (
                   <li key={w} className="flex gap-4">
-                    <span aria-hidden="true" className="mt-[0.6em] size-3 shrink-0 rounded-full border-[3px] border-focus" />
+                    <span aria-hidden="true" className="mt-[0.75em] h-[3px] w-4 shrink-0 bg-focus" />
                     <span>{w}</span>
                   </li>
                 ))}
