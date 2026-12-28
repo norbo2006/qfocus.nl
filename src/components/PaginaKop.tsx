@@ -6,7 +6,7 @@ import { Foto } from './Foto';
 // Bovenkant van elke pagina: donkerblauw met de tekst links en een foto strak tot de rechterrand.
 // Op de telefoon staat de foto boven de tekst. Op hele brede schermen (vanaf 2200 px) blijft het geheel binnen
 // een vlak van 1600 px: de foto eindigt dan net naast de tekstkolom, blijft scherp en de gezichten blijven in beeld.
-// Geen Q-patroon of Q-lens: de Q staat alleen in het logo.
+// Eén grote, lichte Q (uit het logo) als watermerk links achter de tekst, zoals op de LinkedIn-omslag. Geen klein patroon of lens.
 export function PaginaKop(props: {
   titel: ReactNode;
   inleiding: string;
@@ -18,8 +18,15 @@ export function PaginaKop(props: {
   id?: string;
 }) {
   return (
-    <section aria-labelledby={props.id} className="overflow-hidden bg-navy text-white">
+    <section aria-labelledby={props.id} className="relative overflow-hidden bg-navy text-white">
       <div className="relative mx-auto min-[2200px]:max-w-[1600px]">
+      <svg
+        aria-hidden="true"
+        viewBox="164 391 62 62"
+        className="pointer-events-none absolute top-[-18%] left-[-140px] h-[135%] w-auto -rotate-12 fill-white opacity-[0.055] max-lg:top-[38%] max-lg:left-[-35%] max-lg:h-[75%] lg:left-[-220px]"
+      >
+        <path d="M221.5,440.6l-5.8-5.7c3.1-4.6,4.8-10.2,4.5-16.2-.6-13.5-11.3-24.6-24.8-25.7s-30.4,12.5-29.1,29.1c1.1,13.4,12.2,24.2,25.7,24.8,6,.3,11.6-1.4,16.2-4.5l5.8,5.7c1.2,1.2,3.3,1.2,4.5,0l2.9-2.9c1.2-1.2,1.2-3.3,0-4.5ZM177.6,419.9c0-8.7,7.1-15.8,15.8-15.8s15.8,7.1,15.8,15.8-7.1,15.8-15.8,15.8-15.8-7.1-15.8-15.8Z" />
+      </svg>
       <Foto
         beeld={props.beeld}
         alt={props.alt}
