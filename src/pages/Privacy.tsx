@@ -3,6 +3,7 @@ import { contact } from '../content/site';
 import { Container, H1 } from '../components/Kop';
 
 // CONCEPT. De punten in <Open> moet Norbert bevestigen voordat de site live gaat; haal daarna de conceptmelding weg.
+// Netlify-gegevens uit de Netlify Privacy Statement (par. 13) en de Netlify DPA (par. 14 en Exhibit II), bekeken 28-12-2026.
 // Gebaseerd op wat de site echt doet (gecontroleerd 28-12-2026): geen formulier, geen cookies, geen statistieken,
 // lettertypen en beelden staan op de eigen server, alleen een mailto-link en een link naar LinkedIn. Hosting: Netlify.
 function Open({ children }: { children: ReactNode }) {
@@ -80,9 +81,9 @@ export function Privacy() {
             hebben wij afspraken over de bescherming van je gegevens.
           </p>
           <p>
-            Netlify is gevestigd in de Verenigde Staten. Gegevens kunnen daardoor buiten de Europese Unie worden verwerkt. Dat
-            gebeurt alleen met de waarborgen die de AVG vraagt: <Open>waarborg bevestigen, bijvoorbeeld het EU-US Data Privacy
-            Framework of de modelcontractbepalingen van de EU</Open>.
+            Netlify is gevestigd in de Verenigde Staten. Gegevens kunnen daardoor buiten de Europese Unie worden verwerkt. Netlify
+            is gecertificeerd onder het EU-VS Data Privacy Framework, dat de Europese Commissie als passende waarborg heeft
+            erkend. Vervalt dat, dan gelden de modelcontractbepalingen van de EU uit de verwerkersovereenkomst van Netlify.
           </p>
         </Blok>
 
@@ -93,7 +94,8 @@ export function Privacy() {
             wij gegevens zo lang als de wet voorschrijft, zoals de fiscale bewaarplicht van zeven jaar.
           </p>
           <p>
-            Technische gegevens bij de hostingpartij worden na <Open>bewaartermijn van Netlify</Open> verwijderd.
+            Netlify bewaart de toegangslogs van de website 30 dagen, en daarna in een archief tot 13 maanden. Gegevens die
+            nodig zijn om misbruik en aanvallen te bestrijden, kan Netlify langer bewaren.
           </p>
         </Blok>
 
