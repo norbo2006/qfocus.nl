@@ -16,7 +16,7 @@ Website van QFocus B.V., specialist in softwaretesten en softwarekwaliteit. Reac
 - Gebruik alleen de officiële logo's, ongewijzigd. Op donkere vlakken de rood-witte variant.
 - Contrast: wit op oranjerood is 4,06:1. Oranjerood dus alleen voor grote tekst (vanaf 24 px, of 19 px vet), vormen en accenten; knoptekst 19 px vet.
 - Schrijf in de wij-vorm en spreek de lezer aan met jouw. Zakelijk en concreet, zonder overdreven claims.
-- Verzin niets: geen klanten, klantlogo's, cijfers, reviews, certificeringen of contactgegevens. Bevestigd: `norbert@qfocus.nl` en de LinkedIn-bedrijfspagina (zie `src/content/site.ts`).
+- Verzin niets: geen klanten, klantlogo's, cijfers, reviews, certificeringen of contactgegevens. Bevestigd: `info@qfocus.nl` en de LinkedIn-bedrijfspagina (zie `src/content/site.ts`).
 - Norberts ervaring (CV) mag in grote lijnen in de teksten terugkomen: soorten trajecten, sectoren en vakgebieden. Geen klantnamen, geen persoonlijk profiel, geen opsomming van tools of certificaten.
 - Noem geen testtoolmerken (zoals TestMonitor) in de teksten.
 - Alle teksten staan in `src/content/site.ts`.

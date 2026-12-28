@@ -21,6 +21,6 @@ Afspraken voor wie aan de code werkt: zie `AGENTS.md`.
 
 ## Bekende beperkingen
 
-- Contact is een `mailto:`-link naar norbert@qfocus.nl; er is geen formulier.
+- Contact is een `mailto:`-link naar info@qfocus.nl; er is geen formulier.
 - Privacyverklaring ontbreekt nog.
 - De foto's zijn gegenereerde illustraties (geen echte medewerkers of klanten), bewerkt in de paarse duotoon van de huisstijl.

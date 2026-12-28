@@ -2,7 +2,7 @@
 // Verzin hier niets: geen klanten, cijfers, certificeringen of contactgegevens.
 
 export const contact = {
-  email: 'norbert@qfocus.nl',
+  email: 'info@qfocus.nl',
   linkedin: 'https://www.linkedin.com/company/qfocusbv/',
   kvk: '95853618',
 } as const;
@@ -310,6 +310,6 @@ export const meta: Record<Route, { titel: string; beschrijving: string }> = {
   },
   '/contact': {
     titel: 'Contact | QFocus',
-    beschrijving: 'Bespreek jouw kwaliteitsvraag met QFocus. Mail naar norbert@qfocus.nl.',
+    beschrijving: 'Bespreek jouw kwaliteitsvraag met QFocus. Mail naar info@qfocus.nl.',
   },
 };
