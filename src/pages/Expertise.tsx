@@ -11,8 +11,8 @@ export function Expertise() {
       <PaginaKop
         titel={<>De juiste expertise. <span className="text-focus">Op het juiste moment.</span></>}
         inleiding="Van teststrategie tot uitvoering en rapportage. Wij helpen teams risico’s te beheersen, kwaliteit zichtbaar te maken en onderbouwd op te leveren."
-        beeld="testresultaten"
-        alt="Iemand wijst op een scherm met testresultaten, naast een laptop met code"
+        beeld="expertise-kop"
+        alt="Een tester werkt aan een bureau met twee schermen vol testresultaten"
         actie={{ href: '/contact', label: 'Bespreek jouw kwaliteitsvraag' }}
       />
       <Container className="flex flex-wrap gap-16 py-20 md:py-28">

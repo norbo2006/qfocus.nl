@@ -6,8 +6,8 @@ export function Contact() {
     <PaginaKop
       titel={<>Een goed gesprek. <span className="text-focus">Een heldere start.</span></>}
       inleiding="Wil je meer grip op testen en softwarekwaliteit? Vertel ons waar je tegenaan loopt of waar je meer over wilt weten. Samen verkennen wij hoe QFocus kan helpen."
-      beeld="samenwerking"
-      alt="Twee professionals bespreken hun werk achter een laptop"
+      beeld="contact-kop"
+      alt="Twee mensen in een ontspannen gesprek aan tafel met koffie"
     >
       <div className="mt-12">
         <h2 className="font-sans text-[16px] font-bold text-op-navy">Mail ons</h2>

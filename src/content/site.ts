@@ -128,21 +128,21 @@ export const themas: Thema[] = [
     tekst: 'Teststrategie, testmanagement en coördinatie die zorgen voor overzicht en onderbouwde besluiten.',
     vakgebieden: ['Testmanagement', 'Testcoördinatie'],
     anker: 'testmanagement',
-    beeld: 'werkplek',
+    beeld: 'thema-regie',
   },
   {
     titel: 'Testen & verbeteren',
     tekst: 'Acceptatie- en ketentesten, testautomatisering en Quality Engineering, praktisch uitgevoerd.',
     vakgebieden: ['Acceptatie- en ketentesten', 'Testautomatisering', 'Quality Engineering', 'Training & coaching'],
     anker: 'acceptatie-ketentesten',
-    beeld: 'samenwerking',
+    beeld: 'thema-testen',
   },
   {
     titel: 'Inzicht & vertrouwen',
     tekst: 'Bevindingenbeheer en rapportages die kwaliteit, voortgang en resterende risico’s zichtbaar maken.',
     vakgebieden: ['Bevindingenbeheer', 'Kwaliteitsrapportages'],
     anker: 'bevindingenbeheer',
-    beeld: 'testresultaten',
+    beeld: 'thema-inzicht',
   },
 ];
 

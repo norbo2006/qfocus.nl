@@ -2,6 +2,7 @@ import { over } from '../content/site';
 import { Container, H2 } from '../components/Kop';
 import { PaginaKop } from '../components/PaginaKop';
 import { ContactBand } from '../components/ContactBand';
+import { Foto } from '../components/Foto';
 
 export function Over() {
   return (
@@ -9,8 +10,8 @@ export function Over() {
       <PaginaKop
         titel={<>Over QFocus<span className="text-focus">.</span></>}
         inleiding="Achter QFocus staat Norbert Kerkdijk, eigenaar en specialist in softwaretesten. Hij helpt organisaties grip te krijgen op de kwaliteit van software en processen, vaak bij de invoering van AFAS."
-        beeld="werkplek"
-        alt="Een werkplek met beeldschermen en een laptop"
+        beeld="over-kop"
+        alt="Handen op een laptop naast een notitieboek met een schema"
       />
       <Container className="py-20 md:py-28">
         <div className="flex flex-wrap gap-x-16 gap-y-10">
@@ -23,6 +24,12 @@ export function Over() {
               Master. In projecten en programma’s zet hij het testen op en coördineert hij het, van de eerste risico’s tot en
               met de livegang en daarna.
             </p>
+            <Foto
+              beeld="over-training"
+              alt="Een kleine training in een vergaderruimte, met een trainer bij een scherm"
+              sizes="(min-width: 1024px) 560px, 100vw"
+              className="mt-10 aspect-[3/2] w-full max-w-[560px] rounded-3xl"
+            />
           </div>
           <div className="min-w-0 flex-[1_1_420px]">
             <h3 className="font-sans text-[16px] font-bold">Zo werkt Norbert</h3>

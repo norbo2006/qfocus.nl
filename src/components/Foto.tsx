@@ -1,8 +1,10 @@
-// Foto in de paarse duotoon van de huisstijl, in 480 en 800 px.
+// Foto's staan in public/img in meerdere breedtes. De koppen (naam eindigt op -kop) hebben de paarse
+// duotoon van de huisstijl; de overige foto's zijn in kleur. Staande foto's (thema-) gaan tot 1024 px.
 export function beeldBronnen(naam: string) {
+  const breedtes = naam.startsWith('thema-') ? [480, 800, 1024] : [480, 800, 1024, 1536];
   return {
     src: `/img/${naam}-800.webp`,
-    srcSet: `/img/${naam}-480.webp 480w, /img/${naam}-800.webp 800w`,
+    srcSet: breedtes.map((b) => `/img/${naam}-${b}.webp ${b}w`).join(', '),
   };
 }
 

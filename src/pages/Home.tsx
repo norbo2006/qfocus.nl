@@ -6,6 +6,7 @@ import { AfasBlok } from '../components/AfasBlok';
 import { ContactBand } from '../components/ContactBand';
 import { Praktijkvoorbeelden } from '../components/Praktijkvoorbeelden';
 import { ExpertiseThemas } from '../components/ExpertiseThemas';
+import { Foto } from '../components/Foto';
 
 export function Home() {
   return (
@@ -15,12 +16,12 @@ export function Home() {
         groot
         titel={<>Grip op kwaliteit van software en processen<span className="text-focus">.</span></>}
         inleiding="Wij testen waar de risico’s zitten. Zo krijg jij inzicht in kwaliteit en vertrouwen in de oplevering."
-        beeld="samenwerking"
-        alt="Twee professionals bespreken samen een kwaliteitsvraag achter een laptop"
+        beeld="home-kop"
+        alt="Collega’s bespreken samen een overzicht met grafieken op een groot scherm"
       >
         <div className="mt-10 flex flex-wrap items-center gap-8">
           <Knop href="/aanpak">Ontdek onze aanpak</Knop>
-          <TekstLink href="/expertise">
+          <TekstLink href="/expertise" licht>
             Onze expertise
           </TekstLink>
         </div>
@@ -34,13 +35,23 @@ export function Home() {
           >
             Software moet meer doen dan werken. Het moet <span className="focus-streep">vertrouwen</span> geven.
           </h2>
-          <div className="mt-14 flex flex-wrap items-start gap-12">
-            <p className="max-w-[600px] flex-[1_1_420px] text-[20px] text-tekst">
-              Vertrouwen bij gebruikers, teams en organisaties. Dat vraagt om meer dan testen aan het einde. Wij maken
-              risico’s zichtbaar, brengen rust en structuur in complexe trajecten en verbinden mensen, zodat jouw
-              organisatie onderbouwd en met vertrouwen oplevert.
-            </p>
-            <TekstLink href="/aanpak">Zo werken wij</TekstLink>
+          <div className="mt-14 grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
+            <div>
+              <p className="max-w-[600px] text-[20px] text-tekst">
+                Vertrouwen bij gebruikers, teams en organisaties. Dat vraagt om meer dan testen aan het einde. Wij maken
+                risico’s zichtbaar, brengen rust en structuur in complexe trajecten en verbinden mensen, zodat jouw
+                organisatie onderbouwd en met vertrouwen oplevert.
+              </p>
+              <p className="mt-8">
+                <TekstLink href="/aanpak">Zo werken wij</TekstLink>
+              </p>
+            </div>
+            <Foto
+              beeld="home-praktijk"
+              alt="Een medewerker werkt met nieuwe software op een laptop terwijl een collega meekijkt"
+              sizes="(min-width: 1024px) 600px, 100vw"
+              className="aspect-[3/2] w-full rounded-3xl"
+            />
           </div>
         </Container>
       </section>

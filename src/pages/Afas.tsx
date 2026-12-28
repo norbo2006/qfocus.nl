@@ -4,6 +4,7 @@ import { PaginaKop } from '../components/PaginaKop';
 import { ContactBand } from '../components/ContactBand';
 import { TekstLink } from '../components/Knop';
 import { Praktijkvoorbeelden } from '../components/Praktijkvoorbeelden';
+import { Foto } from '../components/Foto';
 
 export function Afas() {
   return (
@@ -11,8 +12,8 @@ export function Afas() {
       <PaginaKop
         titel={<>AFAS-implementaties testen<span className="text-focus">.</span></>}
         inleiding="Veel van ons werk draait om AFAS: van de implementatie tot het testen van nieuwe releases. Wij testen niet alleen of AFAS het doet, maar of het hele proces werkt."
-        beeld="samenwerking"
-        alt="Twee collega’s bespreken iets op een laptop"
+        beeld="afas-kop"
+        alt="Een klein projectoverleg waarin iemand een tabel op een laptop laat zien"
         actie={{ href: '/contact', label: 'Bespreek jouw AFAS-traject' }}
       />
       <Container className="py-20 md:py-28">
@@ -28,6 +29,12 @@ export function Afas() {
             <p className="mt-6 max-w-[560px] text-tekst">
               <strong className="text-navy">Ervaring met:</strong> {afas.onderdelen}
             </p>
+            <Foto
+              beeld="afas-praktijk"
+              alt="Een medewerker controleert gegevens op een scherm en vergelijkt ze met een uitgeprinte lijst"
+              sizes="(min-width: 1024px) 560px, 100vw"
+              className="mt-10 aspect-[3/2] w-full max-w-[560px] rounded-3xl"
+            />
           </div>
           <div className="min-w-0 flex-[1_1_420px]">
             <h3 className="font-sans text-[16px] font-bold">Waar wij bij helpen</h3>

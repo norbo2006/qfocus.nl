@@ -9,8 +9,8 @@ export function Aanpak() {
       <PaginaKop
         titel={<>Focus op risico’s. <span className="text-focus">Inzicht in kwaliteit.</span></>}
         inleiding="Wij combineren een gerichte testaanpak met praktische uitvoering. Samen met jouw team werken wij aan overzicht, bruikbare feedback en onderbouwde keuzes."
-        beeld="werkplek"
-        alt="Twee professionals werken samen aan software bij een bureau met beeldschermen"
+        beeld="aanpak-kop"
+        alt="Twee mensen bespreken een processchema op een whiteboard"
         actie={{ href: '/contact', label: 'Bespreek jouw kwaliteitsvraag' }}
       />
       <Container className="py-20 md:py-28">
