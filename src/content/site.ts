@@ -183,7 +183,7 @@ export const praktijk = {
 
 export const meta: Record<Route, { titel: string; beschrijving: string }> = {
   '/': {
-    titel: 'QFocus | Grip op softwarekwaliteit',
+    titel: 'QFocus | Grip op kwaliteit van software en processen',
     beschrijving:
       'QFocus is jouw partner in softwaretesten en kwaliteit. Wij brengen structuur in het testen, inzicht in kwaliteit en vertrouwen in de oplevering.',
   },

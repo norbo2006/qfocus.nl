@@ -1,5 +1,5 @@
 import { aanpak, praktijk } from '../content/site';
-import { Container, H1, H2, Subtitel } from '../components/Kop';
+import { Container, H2, Subtitel } from '../components/Kop';
 import { Knop, TekstLink } from '../components/Knop';
 import { QLens } from '../components/QLens';
 import { ExpertiseThemas } from '../components/ExpertiseThemas';
@@ -11,11 +11,12 @@ export function Home() {
         <div aria-hidden="true" className="q-patroon absolute inset-0 opacity-[0.05]" />
         <Container className="relative flex flex-wrap items-center gap-14 pt-10 pb-24 md:pb-36">
           <div className="min-w-0 flex-[1_1_540px]">
-            <H1>
-              <span id="hero-titel">
-                Grip op software&shy;kwaliteit<span className="text-focus">.</span>
-              </span>
-            </H1>
+            <h1
+              id="hero-titel"
+              className="text-[clamp(42px,6vw,92px)] leading-[0.98] tracking-[-0.035em] text-balance"
+            >
+              Grip op kwaliteit van software en processen<span className="text-focus">.</span>
+            </h1>
             <Subtitel className="mt-9 mb-11 max-w-[560px] text-white">
               Wij brengen structuur in het testen, inzicht in kwaliteit en vertrouwen in de oplevering.
             </Subtitel>
