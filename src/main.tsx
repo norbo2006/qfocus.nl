@@ -10,6 +10,7 @@ import { Aanpak } from './pages/Aanpak';
 import { Contact } from './pages/Contact';
 import { Afas } from './pages/Afas';
 import { Over } from './pages/Over';
+import { Privacy } from './pages/Privacy';
 import { NietGevonden } from './pages/NietGevonden';
 
 const paginas: Record<Route, () => React.JSX.Element> = {
@@ -19,6 +20,7 @@ const paginas: Record<Route, () => React.JSX.Element> = {
   '/aanpak': Aanpak,
   '/over-qfocus': Over,
   '/contact': Contact,
+  '/privacy': Privacy,
 };
 
 const pad = (window.location.pathname.replace(/\/+$/, '') || '/') as Route;

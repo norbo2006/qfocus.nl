@@ -7,7 +7,7 @@ export const contact = {
   kvk: '95853618',
 } as const;
 
-export type Route = '/' | '/expertise' | '/expertise/afas' | '/aanpak' | '/over-qfocus' | '/contact';
+export type Route = '/' | '/expertise' | '/expertise/afas' | '/aanpak' | '/over-qfocus' | '/contact' | '/privacy';
 
 export const navigatie: { label: string; href: string; route?: Route }[] = [
   { label: 'Expertise', href: '/expertise', route: '/expertise' },
@@ -303,6 +303,10 @@ export const meta: Record<Route, { titel: string; beschrijving: string }> = {
     titel: 'Onze aanpak | QFocus',
     beschrijving:
       'Focus op risico’s, samen aan de slag en inzicht in kwaliteit. Zo werkt QFocus van kwaliteitsvraag naar vertrouwen in de oplevering.',
+  },
+  '/privacy': {
+    titel: 'Privacyverklaring | QFocus',
+    beschrijving: 'Hoe QFocus B.V. omgaat met persoonsgegevens via deze website, en wat jouw rechten zijn.',
   },
   '/contact': {
     titel: 'Contact | QFocus',

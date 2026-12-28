@@ -55,7 +55,10 @@ export function Footer() {
         </div>
       </div>
       <div className="mx-auto max-w-[1280px] border-t border-navy-lijn px-6 py-6 text-[15px] md:px-12 lg:px-16">
-        © {new Date().getFullYear()} QFocus B.V. · KvK {contact.kvk}
+        © {new Date().getFullYear()} QFocus B.V. · KvK {contact.kvk}{' · '}
+        <a href="/privacy" className="hover:text-white hover:underline">
+          Privacyverklaring
+        </a>
       </div>
     </footer>
   );
