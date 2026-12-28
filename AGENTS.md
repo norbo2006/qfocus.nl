@@ -16,8 +16,10 @@ Website van QFocus B.V., specialist in softwaretesten en softwarekwaliteit. Reac
 - Gebruik alleen de officiële logo's, ongewijzigd. Op donkere vlakken de rood-witte variant.
 - Contrast: wit op oranjerood is 4,06:1. Oranjerood dus alleen voor grote tekst (vanaf 24 px, of 19 px vet), vormen en accenten; knoptekst 19 px vet.
 - Schrijf in de wij-vorm en spreek de lezer aan met jouw. Zakelijk en concreet, zonder overdreven claims.
-- Verzin niets: geen klanten, klantlogo's, cijfers, reviews, certificeringen of contactgegevens. Het enige bevestigde contactadres is `norbert@qfocus.nl`.
-- Geen persoonlijke profielen of cv-informatie op de site.
+- Verzin niets: geen klanten, klantlogo's, cijfers, reviews, certificeringen of contactgegevens. Bevestigd: `norbert@qfocus.nl` en de LinkedIn-bedrijfspagina (zie `src/content/site.ts`).
+- Norberts ervaring (CV) mag in grote lijnen in de teksten terugkomen: soorten trajecten, sectoren en vakgebieden. Geen klantnamen, geen persoonlijk profiel, geen opsomming van tools of certificaten.
+- Noem geen testtoolmerken (zoals TestMonitor) in de teksten.
+- Alle teksten staan in `src/content/site.ts`.
 
 ## Lokaal testen
 
@@ -29,7 +31,14 @@ Alleen de gebouwde map `dist` wordt gepubliceerd; `test-lokaal.bat` en `tools/` 
 
 ## Routes
 
-De app kent `/`, `/expertise`, `/aanpak` en `/contact`. Na de build kopieert `vite.config.js` de `index.html` naar elke route, zodat een directe link of verversen werkt, lokaal en op Netlify. Voeg je een route toe, zet die dan in de lijst `routes` in `vite.config.js`.
+De app kent `/`, `/expertise`, `/aanpak` en `/contact`. Na de build schrijft `vite.config.ts` voor elke route een eigen `index.html` met de titel en beschrijving uit `meta` in `src/content/site.ts`, zodat een directe link of verversen werkt, lokaal en op Netlify. Voeg je een route toe, zet hem dan in `meta` en in `paginas` in `src/main.tsx`.
+
+## Techniek
+
+- React 19, TypeScript, Vite, Tailwind CSS 4. `npm run build` controleert eerst de types.
+- Designtokens (kleuren, lettertypen) staan in `src/styles/index.css` onder `@theme`.
+- Lettertypen staan lokaal in `src/assets/fonts` (SIL OFL 1.1); er is geen verbinding met Google Fonts.
+- Foto's staan als WebP in `public/img`, in de paarse duotoon uit de huisstijl, in 480 en 800 px.
 
 ## Ontwerprichtingen (tijdelijk)
 

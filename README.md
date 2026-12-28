@@ -1,6 +1,6 @@
 # QFocus.nl
 
-Website van QFocus B.V. React + Vite + Tailwind CSS.
+Website van QFocus B.V. React + TypeScript + Vite + Tailwind CSS.
 
 ## Lokaal testen
 
@@ -19,7 +19,8 @@ De twee ontwerprichtingen voor de homepage staan op `/ontwerp/`.
 
 Afspraken voor wie aan de code werkt: zie `AGENTS.md`.
 
-## Bekende beperkingen van het prototype
+## Bekende beperkingen
 
 - Contact is een `mailto:`-link naar norbert@qfocus.nl; er is geen formulier.
-- KvK-nummer, LinkedIn-pagina en privacyverklaring ontbreken nog.
+- KvK-nummer en privacyverklaring ontbreken nog.
+- De foto's zijn gegenereerde illustraties (geen echte medewerkers of klanten), bewerkt in de paarse duotoon van de huisstijl.

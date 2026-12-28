@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* Lettertypen lokaal: geen verbinding met Google, sneller en AVG-vriendelijk. Licentie: SIL OFL 1.1 (zie assets/fonts). */
+@font-face { font-family: 'Urbanist'; font-style: normal; font-weight: 300; font-display: swap; src: url('../assets/fonts/urbanist-latin-300-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Urbanist'; font-style: normal; font-weight: 800; font-display: swap; src: url('../assets/fonts/urbanist-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Open Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url('../assets/fonts/open-sans-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Open Sans'; font-style: normal; font-weight: 600; font-display: swap; src: url('../assets/fonts/open-sans-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Open Sans'; font-style: normal; font-weight: 700; font-display: swap; src: url('../assets/fonts/open-sans-latin-700-normal.woff2') format('woff2'); }
+
+/* Designtokens. Huisstijl: wit 50%, donkerblauw 35%, oranjerood 15% (focuskleur). */
+@theme {
+  --color-navy: #2E2A54;
+  --color-navy-diep: #232043;
+  --color-navy-lijn: #4A4578;
+  --color-navy-zacht: #6F6A9A;
+  --color-focus: #E7411B;        /* alleen grote tekst (24px+, of 19px vet), vormen en accenten */
+  --color-focus-donker: #C73514; /* hover; 5,3:1 op wit */
+  --color-tekst: #4A4660;        /* lopende tekst op wit, 9:1 */
+  --color-op-navy: #E4E0F1;      /* lopende tekst op donkerblauw, 10:1 */
+  --color-lijn: #DCD8E8;
+  --color-vlak: #F6F5FA;
+
+  --font-display: 'Urbanist', system-ui, sans-serif;
+  --font-sans: 'Open Sans', system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font-family: var(--font-sans); font-size: 18px; line-height: 1.7; color: var(--color-navy); background: #fff; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 800; margin: 0; text-wrap: balance; }
+  p { margin: 0; }
+  ::selection { background: var(--color-focus); color: #fff; }
+  :focus-visible { outline: 3px solid var(--color-focus); outline-offset: 4px; border-radius: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  /* Het focus-accent uit de huisstijl: een oranjerode onderstreping. */
+  .focus-streep {
+    text-decoration-line: underline;
+    text-decoration-color: var(--color-focus);
+    text-decoration-thickness: 0.09em;
+    text-underline-offset: 0.16em;
+    text-decoration-skip-ink: none;
+  }
+  /* Subtiel Q-patroon in donkerblauwe vlakken (vorm uit het logo). */
+  .q-patroon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='%23fff'%3E%3Cpath transform='translate(48 48) scale(.8) translate(-195 -419)' d='M221.5,440.6l-5.8-5.7c3.1-4.6,4.8-10.2,4.5-16.2-.6-13.5-11.3-24.6-24.8-25.7s-30.4,12.5-29.1,29.1c1.1,13.4,12.2,24.2,25.7,24.8,6,.3,11.6-1.4,16.2-4.5l5.8,5.7c1.2,1.2,3.3,1.2,4.5,0l2.9-2.9c1.2-1.2,1.2-3.3,0-4.5ZM177.6,419.9c0-8.7,7.1-15.8,15.8-15.8s15.8,7.1,15.8,15.8-7.1,15.8-15.8,15.8-15.8-7.1-15.8-15.8Z'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 96px 96px;
+  }
+}

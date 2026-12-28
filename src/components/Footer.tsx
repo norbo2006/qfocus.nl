@@ -1,0 +1,61 @@
+import { contact, vakgebieden } from '../content/site';
+import { Logo } from './Header';
+
+const menu = [
+  { label: 'Home', href: '/' },
+  { label: 'Visie', href: '/#visie' },
+  { label: 'Expertise', href: '/expertise' },
+  { label: 'Aanpak', href: '/aanpak' },
+  { label: 'Contact', href: '/contact' },
+];
+
+export function Footer() {
+  return (
+    <footer className="bg-navy text-[16px] text-op-navy">
+      <div className="mx-auto grid max-w-[1280px] gap-12 px-6 pt-20 pb-10 md:grid-cols-[1.4fr_0.8fr_1.2fr_1.2fr] md:px-12 lg:px-16">
+        <div>
+          <Logo variant="rood-wit" />
+          <p className="mt-5 font-display text-[22px] leading-snug font-light text-white">
+            Focus op kwaliteit.
+            <br />
+            Ruimte voor vooruitgang.
+          </p>
+        </div>
+        <nav aria-label="Footermenu">
+          <h2 className="mb-3 font-sans text-[16px] font-bold text-white">QFocus</h2>
+          <ul className="space-y-2">
+            {menu.map((l) => (
+              <li key={l.href}>
+                <a href={l.href} className="hover:text-white hover:underline">{l.label}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <nav aria-label="Expertise">
+          <h2 className="mb-3 font-sans text-[16px] font-bold text-white">Expertise</h2>
+          <ul className="space-y-2">
+            {vakgebieden.map((v) => (
+              <li key={v.id}>
+                <a href={`/expertise#${v.id}`} className="hover:text-white hover:underline">{v.titel}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <div>
+          <h2 className="mb-3 font-sans text-[16px] font-bold text-white">Contact</h2>
+          <a href={`mailto:${contact.email}`} className="focus-streep text-[18px] font-semibold text-white">
+            {contact.email}
+          </a>
+          <p className="mt-3">
+            <a href={contact.linkedin} rel="noopener" className="hover:text-white hover:underline">
+              LinkedIn
+            </a>
+          </p>
+        </div>
+      </div>
+      <div className="mx-auto max-w-[1280px] border-t border-navy-lijn px-6 py-6 text-[15px] md:px-12 lg:px-16">
+        © {new Date().getFullYear()} QFocus B.V.
+      </div>
+    </footer>
+  );
+}

@@ -1,0 +1,47 @@
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import './styles/index.css';
+import { meta, type Route } from './content/site';
+import { Header } from './components/Header';
+import { Footer } from './components/Footer';
+import { Home } from './pages/Home';
+import { Expertise } from './pages/Expertise';
+import { Aanpak } from './pages/Aanpak';
+import { Contact } from './pages/Contact';
+import { NietGevonden } from './pages/NietGevonden';
+
+const paginas: Record<Route, () => React.JSX.Element> = {
+  '/': Home,
+  '/expertise': Expertise,
+  '/aanpak': Aanpak,
+  '/contact': Contact,
+};
+
+const pad = (window.location.pathname.replace(/\/+$/, '') || '/') as Route;
+const route: Route | null = pad in paginas ? pad : null;
+const Pagina = route ? paginas[route] : NietGevonden;
+document.title = route ? meta[route].titel : 'Pagina niet gevonden | QFocus';
+
+function App() {
+  return (
+    <>
+      <a
+        href="#inhoud"
+        className="fixed top-[-100px] left-4 z-50 rounded-md bg-white px-4 py-3 font-semibold text-navy focus:top-4"
+      >
+        Naar de inhoud
+      </a>
+      <Header route={route ?? '/'} />
+      <main id="inhoud" tabIndex={-1} className="outline-none">
+        <Pagina />
+      </main>
+      <Footer />
+    </>
+  );
+}
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+);
