@@ -40,7 +40,7 @@ export function ExpertiseThemas() {
         })}
       </ul>
       <div className="hidden w-full max-w-[400px] flex-[0_1_400px] lg:block">
-        <Foto beeld={themas[actief].beeld} alt="" sizes="400px" className="aspect-[4/5] w-full rounded-lg" />
+        <Foto beeld={themas[actief].beeld} alt="" sizes="400px" className="aspect-[4/5] w-full rounded-3xl" />
       </div>
     </div>
   );

@@ -38,14 +38,14 @@ export function Header({ route }: { route: Route }) {
           <a
             href="/contact"
             aria-current={route === '/contact' ? 'page' : undefined}
-            className="inline-flex min-h-11 items-center rounded-md bg-focus px-5 text-[19px] font-bold transition-colors hover:bg-focus-donker"
+            className="inline-flex min-h-11 items-center rounded-xl bg-focus px-5 text-[19px] font-bold transition-colors hover:bg-focus-donker"
           >
             Contact
           </a>
         </nav>
         <button
           type="button"
-          className="min-h-11 rounded-md border border-navy-lijn px-4 text-[17px] font-semibold md:hidden"
+          className="min-h-11 rounded-xl border border-navy-lijn px-4 text-[17px] font-semibold md:hidden"
           aria-expanded={open}
           aria-controls="mobiel-menu"
           onClick={() => setOpen(!open)}

@@ -13,7 +13,7 @@ export function Knop({ href, children, variant = 'focus' }: { href: string; chil
   return (
     <a
       href={href}
-      className={`inline-flex min-h-14 items-center rounded-md px-7 py-3 text-[19px] leading-tight font-bold no-underline transition-colors ${stijl[variant]}`}
+      className={`inline-flex min-h-14 items-center rounded-xl px-7 py-3 text-[19px] leading-tight font-bold no-underline transition-colors ${stijl[variant]}`}
     >
       {children}
     </a>

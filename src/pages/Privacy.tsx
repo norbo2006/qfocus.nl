@@ -34,7 +34,7 @@ export function Privacy() {
         </Container>
       </section>
       <Container className="py-16 md:py-20">
-        <p className="mb-10 max-w-[720px] rounded-md border border-focus p-5 text-navy">
+        <p className="mb-10 max-w-[720px] rounded-2xl border border-focus p-5 text-navy">
           <strong>Concept.</strong> De <Open>gemarkeerde punten</Open> moeten nog worden bevestigd voordat deze verklaring
           geldt.
         </p>

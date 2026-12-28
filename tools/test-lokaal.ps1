@@ -135,7 +135,7 @@ function Zoek([string]$pad) {
   $vol = [System.IO.Path]::GetFullPath($kandidaat)
   if (-not ($vol -eq $root -or $vol.StartsWith($root + [System.IO.Path]::DirectorySeparatorChar, [System.StringComparison]::OrdinalIgnoreCase))) { return @(404, $null, $null) }
   if (Test-Path -LiteralPath $vol -PathType Container) {
-    if ($relatief -and -not $pad.EndsWith('/')) { return @(301, $null, $pad + '/') }
+    if ($relatief -and -not $pad.EndsWith('/')) { return @(301, $null, ($pad + '/')) }
     $index = Join-Path $vol 'index.html'
     $relIndex = (($relatief.TrimEnd('/') + '/index.html').TrimStart('/'))
     if ((Test-Path -LiteralPath $index -PathType Leaf) -and (Is-Publiek $relIndex)) { return @(200, $index, $null) }

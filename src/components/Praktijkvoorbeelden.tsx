@@ -12,7 +12,7 @@ export function Praktijkvoorbeelden({ titel = 'Uit de praktijk.' }: { titel?: st
         </H2>
         <ul className="mt-12 grid gap-8 lg:grid-cols-3">
           {praktijkvoorbeelden.map((p) => (
-            <li key={p.klant} className="flex flex-col rounded-lg border bg-white border-lijn p-6 md:p-8">
+            <li key={p.klant} className="flex flex-col rounded-2xl border bg-white border-lijn p-6 md:p-8">
               <div className="flex h-20 items-center">
                 <img src={p.logo} alt={p.klant} loading="lazy" className="max-h-full w-auto max-w-[220px] object-contain" />
               </div>

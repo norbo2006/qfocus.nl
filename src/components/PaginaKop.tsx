@@ -31,7 +31,7 @@ export function PaginaKop(props: {
         beeld={props.beeld}
         alt={props.alt}
         prioriteit
-        className="h-60 w-full sm:h-80 lg:absolute lg:inset-y-0 lg:right-0 lg:h-full lg:w-[44%] lg:max-w-[880px] lg:object-[50%_25%]"
+        className="mx-6 mt-2 h-60 w-[calc(100%-3rem)] rounded-3xl sm:h-80 md:mx-12 md:w-[calc(100%-6rem)] lg:absolute lg:inset-y-0 lg:right-0 lg:m-0 lg:h-full lg:w-[44%] lg:max-w-[880px] lg:rounded-none lg:rounded-l-[48px] lg:object-[50%_25%] min-[2200px]:inset-y-12! min-[2200px]:h-[calc(100%-6rem)]! min-[2200px]:rounded-[48px]!"
       />
       <Container className={`relative pt-10 pb-16 md:pb-24 ${props.groot ? 'lg:pt-20 lg:pb-32' : 'lg:pt-14 lg:pb-24'}`}>
         <div className="min-w-0 lg:max-w-[52%]">
