@@ -1,0 +1,8 @@
+Officiele klantlogo's, ongewijzigd opgehaald van de websites van de klanten op 28-12-2026.
+
+asito.svg         https://cdn.prod.website-files.com/69136227eed3deae1c2e7c3f/69136227eed3deae1c2e7c66_nav_logo.svg
+                  (logo in de header van https://www.asito.nl)
+flynth.png        https://www.flynth.nl/hubfs/social-suggested-images/www.werkenbijflynth.nlstaticimageslogo-1.png
+                  (logo van https://www.flynth.nl, origineel formaat)
+a2-gemeenten.svg  https://cuatro.sim-cdn.nl/a2samenwerking/uploads/2022-05/logo-samenwerking-a2-gemeenten-2012-transparant.svg?cb=x6Dctr4H
+                  (logo in de header van https://www.a2samenwerking.nl)
