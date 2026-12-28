@@ -181,6 +181,32 @@ export const praktijk = {
   sectoren: 'Overheid, onderwijs, zorg en welzijn, accountancy, defensie, openbaar vervoer, transport en logistiek, facilitaire dienstverlening en horeca.',
 } as const;
 
+// Praktijkvoorbeelden: alleen feiten uit het CV van december 2026. Norbert gaf 28-12 akkoord voor naam en logo.
+// Geen aanbevelingen of citaten van klanten; geen aantallen klanten van Flynth.
+export const praktijkvoorbeelden = [
+  {
+    klant: 'Asito',
+    sector: 'Schoonmaak en facilitaire dienstverlening',
+    titel: 'Een nieuw IT-landschap, gecontroleerd live',
+    tekst:
+      'Asito verving SAP door een nieuw IT-landschap met onder andere AFAS Profit, ORTEC en Dynamics CRM. Wij zetten het testtraject op en coördineerden de functionele, keten- en acceptatietesten. Het landschap ging in januari 2025 gecontroleerd live. Sindsdien testen wij bij elke AFAS-release of AFAS en de koppelingen goed blijven werken.',
+  },
+  {
+    klant: 'Flynth',
+    sector: 'Adviseurs en accountants',
+    titel: 'Een klantportaal op AFAS OutSite',
+    tekst:
+      'Voor het klantportaal van Flynth coördineerden en voerden wij de functionele, regressie-, keten- en gebruikersacceptatietesten uit, in een Agile-werkwijze. De acceptatietesten liepen op meerdere vestigingen in Nederland. Het portaal staat live.',
+  },
+  {
+    klant: 'A2-gemeenten',
+    sector: 'Overheid',
+    titel: 'HR-processen uniform en digitaal',
+    tekst:
+      'De A2-gemeenten voerden AFAS Profit in om hun HR-processen te uniformeren en te digitaliseren. Wij waren testcoördinator en voorzitter van de werkgroep Test & Acceptatie. Het resultaat: een gedragen testaanpak, en de gemeenten zijn live met AFAS.',
+  },
+] as const;
+
 // AFAS: een eigen pagina onder Expertise. QFocus test AFAS-implementaties; geen partnerschap of certificering van AFAS claimen.
 export const afas = {
   hulp: [
@@ -225,7 +251,7 @@ export const over = {
     {
       titel: 'AFAS-implementaties',
       tekst:
-        'HR en salarisverwerking, procesvernieuwing met meerdere systemen en een klantportaal op AFAS OutSite. Van acceptatie- en ketentest tot regressietests bij elke release.',
+        'Onder meer bij Asito, Flynth en de A2-gemeenten: HR en salarisverwerking, procesvernieuwing met meerdere systemen en een klantportaal op AFAS OutSite. Van acceptatie- en ketentest tot regressietests bij elke release.',
     },
     {
       titel: 'Overheid en dienstverlening',

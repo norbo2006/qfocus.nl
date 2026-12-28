@@ -3,6 +3,7 @@ import { Container, H2, Subtitel } from '../components/Kop';
 import { Knop, TekstLink } from '../components/Knop';
 import { QLens } from '../components/QLens';
 import { AfasBlok } from '../components/AfasBlok';
+import { Praktijkvoorbeelden } from '../components/Praktijkvoorbeelden';
 import { ExpertiseThemas } from '../components/ExpertiseThemas';
 
 export function Home() {
@@ -72,7 +73,7 @@ export function Home() {
       </section>
 
       <section aria-labelledby="praktijk-titel">
-        <Container className="pt-24 pb-20 md:pt-36 md:pb-28">
+        <Container className="pt-24 pb-16 md:pt-36 md:pb-20">
           <H2 className="max-w-[900px]">
             <span id="praktijk-titel">Rust en structuur in complexe trajecten.</span>
           </H2>
@@ -90,6 +91,8 @@ export function Home() {
           </p>
         </Container>
       </section>
+
+      <Praktijkvoorbeelden />
 
       <AfasBlok />
 

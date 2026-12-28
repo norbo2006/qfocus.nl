@@ -3,6 +3,7 @@ import { Container, H2 } from '../components/Kop';
 import { PaginaKop } from '../components/PaginaKop';
 import { ContactBand } from '../components/ContactBand';
 import { TekstLink } from '../components/Knop';
+import { Praktijkvoorbeelden } from '../components/Praktijkvoorbeelden';
 
 export function Afas() {
   return (
@@ -52,6 +53,7 @@ export function Afas() {
           <TekstLink href="/expertise">Bekijk al onze vakgebieden</TekstLink>
         </p>
       </Container>
+      <Praktijkvoorbeelden titel="AFAS-trajecten uit de praktijk." />
       <ContactBand
         titel="Staat er een AFAS-traject op de planning?"
         tekst="Vertel ons waar je staat. Wij denken mee over een testaanpak die past bij jouw implementatie of releaseproces."
