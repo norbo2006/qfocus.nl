@@ -1,7 +1,7 @@
 import { aanpak, praktijk } from '../content/site';
-import { Container, H2, Subtitel } from '../components/Kop';
+import { Container, H2 } from '../components/Kop';
 import { Knop, TekstLink } from '../components/Knop';
-import { QLens } from '../components/QLens';
+import { PaginaKop } from '../components/PaginaKop';
 import { AfasBlok } from '../components/AfasBlok';
 import { Praktijkvoorbeelden } from '../components/Praktijkvoorbeelden';
 import { ExpertiseThemas } from '../components/ExpertiseThemas';
@@ -9,35 +9,21 @@ import { ExpertiseThemas } from '../components/ExpertiseThemas';
 export function Home() {
   return (
     <>
-      <section aria-labelledby="hero-titel" className="relative overflow-hidden bg-navy text-white">
-        <div aria-hidden="true" className="q-patroon absolute inset-0 opacity-[0.05]" />
-        <Container className="relative flex flex-wrap items-center gap-14 pt-10 pb-24 md:pb-36">
-          <div className="min-w-0 flex-[1_1_540px]">
-            <h1
-              id="hero-titel"
-              className="text-[clamp(42px,6vw,92px)] leading-[0.98] tracking-[-0.035em] text-balance"
-            >
-              Grip op kwaliteit van software en processen<span className="text-focus">.</span>
-            </h1>
-            <Subtitel className="mt-9 mb-11 max-w-[560px] text-white">
-              Wij testen waar de risico’s zitten. Zo krijg jij inzicht in kwaliteit en vertrouwen in de oplevering.
-            </Subtitel>
-            <div className="flex flex-wrap items-center gap-8">
-              <Knop href="/aanpak">Ontdek onze aanpak</Knop>
-              <TekstLink href="/expertise" licht>
-                Onze expertise
-              </TekstLink>
-            </div>
-          </div>
-          <div className="mx-auto w-full max-w-[480px] flex-[0_1_480px] pr-[8%] md:pr-0">
-            <QLens
-              beeld="samenwerking"
-              alt="Twee professionals bespreken samen een kwaliteitsvraag achter een laptop"
-              prioriteit
-            />
-          </div>
-        </Container>
-      </section>
+      <PaginaKop
+        id="hero-titel"
+        groot
+        titel={<>Grip op kwaliteit van software en processen<span className="text-focus">.</span></>}
+        inleiding="Wij testen waar de risico’s zitten. Zo krijg jij inzicht in kwaliteit en vertrouwen in de oplevering."
+        beeld="samenwerking"
+        alt="Twee professionals bespreken samen een kwaliteitsvraag achter een laptop"
+      >
+        <div className="mt-10 flex flex-wrap items-center gap-8">
+          <Knop href="/aanpak">Ontdek onze aanpak</Knop>
+          <TekstLink href="/expertise" licht>
+            Onze expertise
+          </TekstLink>
+        </div>
+      </PaginaKop>
 
       <section id="visie" aria-labelledby="visie-titel">
         <Container className="py-24 md:py-36">
@@ -122,7 +108,6 @@ export function Home() {
         aria-labelledby="contact-titel"
         className="relative overflow-hidden bg-[linear-gradient(180deg,#2E2A54_0%,#2E2A54_66%,#8A3540_88%,#E7411B_100%)] md:bg-[linear-gradient(110deg,#2E2A54_0%,#2E2A54_45%,#8A3540_78%,#E7411B_100%)] text-white"
       >
-        <div aria-hidden="true" className="q-patroon absolute inset-0 opacity-[0.07]" />
         <Container className="relative flex flex-wrap items-center justify-between gap-12 py-24 md:py-32">
           <div className="flex-[1_1_560px]">
             <H2>

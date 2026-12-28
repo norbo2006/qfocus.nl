@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { themas } from '../content/site';
-import { QLens } from './QLens';
+import { Foto } from './Foto';
 
 // Interactieve lijst: bij hover of toetsenbordfocus wisselt het beeld en verschijnt de toelichting.
 // Elk thema is ook een gewone link naar het eerste vakgebied op de expertisepagina.
@@ -40,7 +40,7 @@ export function ExpertiseThemas() {
         })}
       </ul>
       <div className="hidden w-full max-w-[400px] flex-[0_1_400px] lg:block">
-        <QLens beeld={themas[actief].beeld} alt="" ring="wit" />
+        <Foto beeld={themas[actief].beeld} alt="" sizes="400px" className="aspect-[4/5] w-full rounded-lg" />
       </div>
     </div>
   );

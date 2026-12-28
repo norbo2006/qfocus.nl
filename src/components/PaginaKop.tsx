@@ -1,9 +1,10 @@
 import type { ReactNode } from 'react';
-import { Container, H1, Subtitel } from './Kop';
+import { Container, Subtitel } from './Kop';
 import { Knop } from './Knop';
-import { QLens } from './QLens';
+import { Foto } from './Foto';
 
-// Kop van een onderliggende pagina: titel, korte inleiding en een eigen beeld in de Q-lens.
+// Bovenkant van elke pagina: donkerblauw met de tekst links en een foto strak tot de rechterrand.
+// Op de telefoon staat de foto boven de tekst. Geen Q-patroon of Q-lens: de Q staat alleen in het logo.
 export function PaginaKop(props: {
   titel: ReactNode;
   inleiding: string;
@@ -11,23 +12,32 @@ export function PaginaKop(props: {
   alt: string;
   actie?: { href: string; label: string };
   children?: ReactNode;
+  groot?: boolean;
+  id?: string;
 }) {
   return (
-    <section className="relative overflow-hidden bg-navy text-white">
-      <div aria-hidden="true" className="q-patroon absolute inset-0 opacity-[0.05]" />
-      <Container className="relative flex flex-wrap items-center gap-14 pt-8 pb-20 md:pb-28">
-        <div className="min-w-0 flex-[1_1_540px]">
-          <H1 className="text-[clamp(44px,6vw,88px)]">{props.titel}</H1>
-          <Subtitel className="mt-8 max-w-[600px] text-white">{props.inleiding}</Subtitel>
+    <section aria-labelledby={props.id} className="relative overflow-hidden bg-navy text-white">
+      <Foto
+        beeld={props.beeld}
+        alt={props.alt}
+        prioriteit
+        className="h-60 w-full sm:h-80 lg:absolute lg:inset-y-0 lg:right-0 lg:h-full lg:w-[44%]"
+      />
+      <Container className={`relative pt-10 pb-16 md:pb-24 ${props.groot ? 'lg:pt-20 lg:pb-32' : 'lg:pt-14 lg:pb-24'}`}>
+        <div className="min-w-0 lg:max-w-[52%]">
+          <h1
+            id={props.id}
+            className={`leading-[1.02] tracking-[-0.03em] text-balance ${props.groot ? 'text-[clamp(40px,5.2vw,80px)]' : 'text-[clamp(40px,4.6vw,68px)]'}`}
+          >
+            {props.titel}
+          </h1>
+          <Subtitel className="mt-7 max-w-[560px] text-op-navy">{props.inleiding}</Subtitel>
           {props.actie && (
             <div className="mt-10">
               <Knop href={props.actie.href}>{props.actie.label}</Knop>
             </div>
           )}
           {props.children}
-        </div>
-        <div className="mx-auto w-full max-w-[400px] flex-[0_1_400px] pr-[8%] md:pr-0">
-          <QLens beeld={props.beeld} alt={props.alt} prioriteit />
         </div>
       </Container>
     </section>
