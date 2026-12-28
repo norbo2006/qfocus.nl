@@ -187,6 +187,7 @@ export const praktijk = {
 export const praktijkvoorbeelden = [
   {
     klant: 'Asito',
+    logo: '/img/klanten/asito.svg',
     sector: 'Schoonmaak en facilitaire dienstverlening',
     titel: 'Een nieuw IT-landschap, gecontroleerd live',
     tekst:
@@ -194,6 +195,7 @@ export const praktijkvoorbeelden = [
   },
   {
     klant: 'Flynth',
+    logo: '/img/klanten/flynth.png',
     sector: 'Adviseurs en accountants',
     titel: 'Een klantportaal op AFAS OutSite',
     tekst:
@@ -201,6 +203,7 @@ export const praktijkvoorbeelden = [
   },
   {
     klant: 'A2-gemeenten',
+    logo: '/img/klanten/a2-gemeenten.svg',
     sector: 'Overheid',
     titel: 'HR-processen uniform en digitaal',
     tekst:
