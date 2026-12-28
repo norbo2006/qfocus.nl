@@ -3,6 +3,7 @@ import { Container, H2 } from '../components/Kop';
 import { Knop, TekstLink } from '../components/Knop';
 import { PaginaKop } from '../components/PaginaKop';
 import { AfasBlok } from '../components/AfasBlok';
+import { ContactBand } from '../components/ContactBand';
 import { Praktijkvoorbeelden } from '../components/Praktijkvoorbeelden';
 import { ExpertiseThemas } from '../components/ExpertiseThemas';
 
@@ -104,24 +105,10 @@ export function Home() {
         </Container>
       </section>
 
-      <section
-        aria-labelledby="contact-titel"
-        className="relative overflow-hidden bg-[linear-gradient(180deg,#2E2A54_0%,#2E2A54_66%,#8A3540_88%,#E7411B_100%)] md:bg-[linear-gradient(110deg,#2E2A54_0%,#2E2A54_45%,#8A3540_78%,#E7411B_100%)] text-white"
-      >
-        <Container className="relative flex flex-wrap items-center justify-between gap-12 py-24 md:py-32">
-          <div className="flex-[1_1_560px]">
-            <H2>
-              <span id="contact-titel">Meer vertrouwen in jouw software?</span>
-            </H2>
-            <p className="mt-6 max-w-[520px]">
-              Wij denken graag mee over jouw kwaliteitsvraag. Een goed gesprek is de eerste stap.
-            </p>
-          </div>
-          <Knop href="/contact" variant="wit">
-            Neem contact op
-          </Knop>
-        </Container>
-      </section>
+      <ContactBand
+        titel="Meer vertrouwen in jouw software?"
+        tekst="Wij denken graag mee over jouw kwaliteitsvraag. Een goed gesprek is de eerste stap."
+      />
     </>
   );
 }
