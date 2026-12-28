@@ -3,9 +3,10 @@ import { Logo } from './Header';
 
 const menu = [
   { label: 'Home', href: '/' },
-  { label: 'Visie', href: '/#visie' },
   { label: 'Expertise', href: '/expertise' },
+  { label: 'AFAS-implementaties', href: '/expertise/afas' },
   { label: 'Aanpak', href: '/aanpak' },
+  { label: 'Over QFocus', href: '/over-qfocus' },
   { label: 'Contact', href: '/contact' },
 ];
 

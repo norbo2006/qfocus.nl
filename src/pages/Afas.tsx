@@ -1,0 +1,61 @@
+import { afas } from '../content/site';
+import { Container, H2 } from '../components/Kop';
+import { PaginaKop } from '../components/PaginaKop';
+import { ContactBand } from '../components/ContactBand';
+import { TekstLink } from '../components/Knop';
+
+export function Afas() {
+  return (
+    <>
+      <PaginaKop
+        titel={<>AFAS-implementaties testen<span className="text-focus">.</span></>}
+        inleiding="Veel van ons werk draait om AFAS: van de implementatie tot het testen van nieuwe releases. Wij testen niet alleen of AFAS het doet, maar of het hele proces werkt."
+        beeld="samenwerking"
+        alt="Twee collega’s bespreken iets op een laptop"
+        actie={{ href: '/contact', label: 'Bespreek jouw AFAS-traject' }}
+      />
+      <Container className="py-20 md:py-28">
+        <div className="flex flex-wrap gap-x-16 gap-y-10">
+          <div className="min-w-0 flex-[1_1_420px]">
+            <H2 className="max-w-[620px]">
+              Grip op de <span className="focus-streep">invoering</span>.
+            </H2>
+            <p className="mt-6 max-w-[560px] text-[20px] text-tekst">
+              Een nieuw AFAS raakt HR, salaris, financiën en de systemen eromheen. Wij brengen structuur in het testen, zodat
+              key-users, projectteam, leverancier en beheer weten wat er is getest en wat nog aandacht vraagt.
+            </p>
+            <p className="mt-6 max-w-[560px] text-tekst">
+              <strong className="text-navy">Ervaring met:</strong> {afas.onderdelen}
+            </p>
+          </div>
+          <div className="min-w-0 flex-[1_1_420px]">
+            <h3 className="font-sans text-[16px] font-bold">Waar wij bij helpen</h3>
+            <ul className="mt-5 space-y-3">
+              {afas.hulp.map((h) => (
+                <li key={h} className="flex gap-4">
+                  <span aria-hidden="true" className="mt-[0.6em] size-3 shrink-0 rounded-full border-[3px] border-focus" />
+                  <span>{h}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+        <div className="mt-20 grid gap-12 border-t-[3px] border-navy pt-12 md:grid-cols-3">
+          {afas.fases.map((f) => (
+            <article key={f.titel}>
+              <h3 className="text-[28px] leading-tight">{f.titel}</h3>
+              <p className="mt-4 text-tekst">{f.tekst}</p>
+            </article>
+          ))}
+        </div>
+        <p className="mt-14">
+          <TekstLink href="/expertise">Bekijk al onze vakgebieden</TekstLink>
+        </p>
+      </Container>
+      <ContactBand
+        titel="Staat er een AFAS-traject op de planning?"
+        tekst="Vertel ons waar je staat. Wij denken mee over een testaanpak die past bij jouw implementatie of releaseproces."
+      />
+    </>
+  );
+}

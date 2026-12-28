@@ -6,12 +6,12 @@ export const contact = {
   linkedin: 'https://www.linkedin.com/company/qfocusbv/',
 } as const;
 
-export type Route = '/' | '/expertise' | '/aanpak' | '/contact';
+export type Route = '/' | '/expertise' | '/expertise/afas' | '/aanpak' | '/over-qfocus' | '/contact';
 
 export const navigatie: { label: string; href: string; route?: Route }[] = [
-  { label: 'Visie', href: '/#visie' },
   { label: 'Expertise', href: '/expertise', route: '/expertise' },
   { label: 'Aanpak', href: '/aanpak', route: '/aanpak' },
+  { label: 'Over QFocus', href: '/over-qfocus', route: '/over-qfocus' },
 ];
 
 export type Vakgebied = {
@@ -178,7 +178,74 @@ export const praktijk = {
       tekst: 'Technische diepgang waar nodig, gericht op wat de gebruiker merkt.',
     },
   ],
-  sectoren: 'Overheid, zorg en welzijn, defensie, openbaar vervoer, transport en logistiek, facilitaire dienstverlening en horeca.',
+  sectoren: 'Overheid, onderwijs, zorg en welzijn, accountancy, defensie, openbaar vervoer, transport en logistiek, facilitaire dienstverlening en horeca.',
+} as const;
+
+// AFAS: een eigen pagina onder Expertise. QFocus test AFAS-implementaties; geen partnerschap of certificering van AFAS claimen.
+export const afas = {
+  hulp: [
+    'Een testaanpak en testplan voor de implementatie, gebaseerd op de risico’s',
+    'Functionele en gebruikersacceptatietesten, samen met key-users',
+    'Controle van de dataconversie',
+    'Ketentests over systeemgrenzen heen, zoals de verloning of koppelingen met andere systemen',
+    'Bevindingenbeheer en rapportages die laten zien wat is getest en welke risico’s er zijn',
+    'Handleidingen, instructiemateriaal en trainingen voor gebruikers',
+  ],
+  onderdelen: 'AFAS Profit, InSite, OutSite en de Pocket-app.',
+  fases: [
+    {
+      titel: 'Voor de livegang',
+      tekst:
+        'Wij zetten het testen op vanuit de risico’s en begeleiden functionele testen, ketentesten en de gebruikersacceptatietest. Zo weet het projectteam op tijd wat goed gaat en wat nog aandacht vraagt.',
+    },
+    {
+      titel: 'De livegang',
+      tekst:
+        'Een onderbouwd besluit: wat is getest, welke bevindingen staan nog open en welke risico’s blijven over. Zo gaat het nieuwe systeem gecontroleerd live.',
+    },
+    {
+      titel: 'Na de livegang',
+      tekst:
+        'AFAS brengt regelmatig nieuwe releases uit. Wij testen bij elke release of AFAS en de koppelingen met andere systemen goed blijven werken, binnen de releasekalender.',
+    },
+  ],
+} as const;
+
+// Over QFocus: in grote lijnen uit het CV van Norbert. Geen klantnamen, geen team dat er niet is, geen startdatum van QFocus.
+export const over = {
+  werkwijze: [
+    'Begint bij de risico’s en zet het testen op tot en met de livegang',
+    'Brengt rust en structuur, en zorgt dat business, IT en leveranciers elkaar begrijpen',
+    'Test zelf mee en helpt beheer met regressietests bij nieuwe releases',
+    'Versterkt het testen in Agile- en Scrum-teams en in lijnorganisaties',
+    'Geeft TMap- en maatwerktrainingen, met handleidingen en instructiemateriaal',
+    'Gebruikt AI als hulpmiddel; het oordeel blijft mensenwerk',
+  ],
+  ervaring: [
+    {
+      titel: 'AFAS-implementaties',
+      tekst:
+        'HR en salarisverwerking, procesvernieuwing met meerdere systemen en een klantportaal op AFAS OutSite. Van acceptatie- en ketentest tot regressietests bij elke release.',
+    },
+    {
+      titel: 'Overheid en dienstverlening',
+      tekst:
+        'Acceptatietesten met key-users en een generieke testaanpak waarmee functioneel beheerders gerichter testen en hun resultaten vastleggen.',
+    },
+    {
+      titel: 'Techniek en automatisering',
+      tekst:
+        'Systeem- en integratietesten aan boord van marineschepen, testautomatisering voor kassasystemen en webapplicaties, en testen in DevOps-teams.',
+    },
+    {
+      titel: 'Training en coaching',
+      tekst:
+        'Jarenlang TMap-trainer, testtrainingen in zorg en verzekeringen, Scrum-coaching en het begeleiden van verbetertrajecten in het testproces.',
+    },
+  ],
+  sectoren: 'Overheid, onderwijs, zorg, defensie, accountancy, openbaar vervoer, facilitaire dienstverlening en horeca.',
+  opleiding:
+    'HBO Bedrijfskundige Informatica. Gecertificeerd in onder meer TMap, ISTQB en Professional Scrum Master.',
 } as const;
 
 export const meta: Record<Route, { titel: string; beschrijving: string }> = {
@@ -191,6 +258,16 @@ export const meta: Record<Route, { titel: string; beschrijving: string }> = {
     titel: 'Expertise | QFocus',
     beschrijving:
       'Testmanagement, testcoördinatie, acceptatie- en ketentesten, testautomatisering, bevindingenbeheer, kwaliteitsrapportages en training.',
+  },
+  '/expertise/afas': {
+    titel: 'AFAS-implementaties testen | QFocus',
+    beschrijving:
+      'QFocus test AFAS-implementaties: van testaanpak, acceptatie- en ketentest tot regressietests bij elke nieuwe release. Zo werkt niet alleen AFAS, maar het hele proces.',
+  },
+  '/over-qfocus': {
+    titel: 'Over QFocus | QFocus',
+    beschrijving:
+      'QFocus is opgericht door Norbert Kerkdijk, specialist in softwaretesten. Sinds 2007 actief in het testvak, vaak bij de invoering van AFAS.',
   },
   '/aanpak': {
     titel: 'Onze aanpak | QFocus',

@@ -29,7 +29,7 @@ export function Header({ route }: { route: Route }) {
             <a
               key={l.href}
               href={l.href}
-              aria-current={l.route === route ? 'page' : undefined}
+              aria-current={l.route && (route === l.route || route.startsWith(l.route + '/')) ? 'page' : undefined}
               className="decoration-focus decoration-2 underline-offset-8 hover:underline aria-[current=page]:underline"
             >
               {l.label}
@@ -59,7 +59,7 @@ export function Header({ route }: { route: Route }) {
             <a
               key={l.href}
               href={l.href}
-              aria-current={l.route === route ? 'page' : undefined}
+              aria-current={l.route && (route === l.route || route.startsWith(l.route + '/')) ? 'page' : undefined}
               onClick={() => setOpen(false)}
               className="block border-b border-navy-lijn py-4 font-display text-[26px] font-extrabold aria-[current=page]:text-focus"
             >

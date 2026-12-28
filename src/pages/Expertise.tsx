@@ -2,6 +2,8 @@ import { vakgebieden } from '../content/site';
 import { Container } from '../components/Kop';
 import { PaginaKop } from '../components/PaginaKop';
 import { ContactBand } from '../components/ContactBand';
+import { AfasBlok } from '../components/AfasBlok';
+import { TekstLink } from '../components/Knop';
 
 export function Expertise() {
   return (
@@ -25,6 +27,9 @@ export function Expertise() {
               </li>
             ))}
           </ul>
+          <p className="mt-6">
+            <TekstLink href="/expertise/afas">AFAS-implementaties testen</TekstLink>
+          </p>
         </nav>
         <div className="min-w-0 flex-[3_1_560px]">
           {vakgebieden.map((v) => (
@@ -43,6 +48,7 @@ export function Expertise() {
           ))}
         </div>
       </Container>
+      <AfasBlok wit />
       <ContactBand titel="Wat heeft jouw team nodig?" tekst="Wij denken graag mee over de expertise die past bij jouw kwaliteitsvraag." />
     </>
   );

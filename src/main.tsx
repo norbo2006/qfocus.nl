@@ -8,12 +8,16 @@ import { Home } from './pages/Home';
 import { Expertise } from './pages/Expertise';
 import { Aanpak } from './pages/Aanpak';
 import { Contact } from './pages/Contact';
+import { Afas } from './pages/Afas';
+import { Over } from './pages/Over';
 import { NietGevonden } from './pages/NietGevonden';
 
 const paginas: Record<Route, () => React.JSX.Element> = {
   '/': Home,
   '/expertise': Expertise,
+  '/expertise/afas': Afas,
   '/aanpak': Aanpak,
+  '/over-qfocus': Over,
   '/contact': Contact,
 };
 
