@@ -13,7 +13,7 @@ const menu = [
 export function Footer() {
   return (
     <footer className="bg-navy text-[16px] text-op-navy">
-      <div className="mx-auto grid max-w-[1280px] gap-12 px-6 pt-20 pb-10 md:grid-cols-[1.4fr_0.8fr_1.2fr_1.2fr] md:px-12 lg:px-16">
+      <div className="mx-auto grid max-w-[1280px] min-[2200px]:max-w-[1440px] gap-12 px-6 pt-20 pb-10 md:grid-cols-[1.4fr_0.8fr_1.2fr_1.2fr] md:px-12 lg:px-16">
         <div>
           <Logo variant="rood-wit" />
           <p className="mt-5 font-display text-[22px] leading-snug font-light text-white">
@@ -54,7 +54,7 @@ export function Footer() {
           </p>
         </div>
       </div>
-      <div className="mx-auto max-w-[1280px] border-t border-navy-lijn px-6 py-6 text-[15px] md:px-12 lg:px-16">
+      <div className="mx-auto max-w-[1280px] min-[2200px]:max-w-[1440px] border-t border-navy-lijn px-6 py-6 text-[15px] md:px-12 lg:px-16">
         © {new Date().getFullYear()} QFocus B.V. · KvK {contact.kvk}{' · '}
         <a href="/privacy" className="hover:text-white hover:underline">
           Privacyverklaring

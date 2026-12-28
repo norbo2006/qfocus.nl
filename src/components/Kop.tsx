@@ -22,5 +22,5 @@ export function Subtitel({ children, className = '' }: { children: ReactNode; cl
 }
 
 export function Container({ children, className = '' }: { children: ReactNode; className?: string }) {
-  return <div className={`mx-auto w-full max-w-[1280px] px-6 md:px-12 lg:px-16 ${className}`}>{children}</div>;
+  return <div className={`mx-auto w-full max-w-[1280px] min-[2200px]:max-w-[1440px] px-6 md:px-12 lg:px-16 ${className}`}>{children}</div>;
 }

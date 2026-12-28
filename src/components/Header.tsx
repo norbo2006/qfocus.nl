@@ -20,7 +20,7 @@ export function Header({ route }: { route: Route }) {
 
   return (
     <header className="relative z-20 bg-navy text-white">
-      <div className="mx-auto flex max-w-[1280px] items-center justify-between gap-6 px-6 py-6 md:px-12 lg:px-16">
+      <div className="mx-auto flex max-w-[1280px] min-[2200px]:max-w-[1440px] items-center justify-between gap-6 px-6 py-6 md:px-12 lg:px-16">
         <a href="/" aria-label="QFocus, naar de homepage" className="shrink-0">
           <Logo variant="rood-wit" />
         </a>
