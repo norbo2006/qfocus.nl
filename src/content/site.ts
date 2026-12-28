@@ -3,8 +3,7 @@
 
 export const contact = {
   email: 'norbert@qfocus.nl',
-  // Bedrijfspagina; het nummer komt uit Norberts beheerlink van 28-12-2026.
-  linkedin: 'https://www.linkedin.com/company/97206280/',
+  linkedin: 'https://www.linkedin.com/company/qfocusbv/',
 } as const;
 
 export type Route = '/' | '/expertise' | '/aanpak' | '/contact';
@@ -60,7 +59,7 @@ export const vakgebieden: Vakgebied[] = [
     id: 'testautomatisering',
     titel: 'Testautomatisering',
     tekst:
-      'Sneller feedback, meer vertrouwen. Wij automatiseren waar het waarde toevoegt, voor web, API en mobiele apps, en bouwen regressietests die het team zelf kan onderhouden.',
+      'Sneller feedback, meer vertrouwen. Wij automatiseren waar het waarde toevoegt, voor web, API en mobiele apps, en bouwen regressietests die het team zelf kan onderhouden. Slimme hulpmiddelen, waaronder AI, helpen ons daarbij.',
     werkzaamheden: [
       'Waardevolle tests selecteren voor automatisering',
       'Behaviour Driven Development en API-tests opzetten',
@@ -106,7 +105,8 @@ export const vakgebieden: Vakgebied[] = [
     tekst:
       'Sterkere teams, blijvend resultaat. Wij geven praktijkgerichte trainingen in gestructureerd testen en coachen teams en functioneel beheerders, zodat kwaliteit ook na ons vertrek geborgd blijft.',
     werkzaamheden: [
-      'Maatwerktrainingen in gestructureerd testen, direct toepasbaar',
+      'Trainingen op basis van TMap en maatwerktrainingen, direct toepasbaar',
+      'Handleidingen en instructiemateriaal voor gebruikers en beheer',
       'Coaching van testers, teams en functioneel beheerders',
       'Een generieke testaanpak die de organisatie zelf kan vasthouden',
     ],
@@ -154,7 +154,7 @@ export const aanpak = [
   {
     titel: 'Samen aan de slag',
     kort: 'Structuur, praktische uitvoering, heldere afspraken en bruikbare feedback.',
-    lang: 'Wij brengen structuur in het testen en helpen bij de uitvoering, samen met key-users, ontwikkelaars, leveranciers en beheer. Met heldere afspraken, korte lijnen en bruikbare feedback houden wij kwaliteit zichtbaar.',
+    lang: 'Wij brengen structuur in het testen en helpen bij de uitvoering, samen met key-users, ontwikkelaars, leveranciers en beheer. Met heldere afspraken, korte lijnen en bruikbare feedback houden wij kwaliteit zichtbaar. Waar het helpt, gebruiken wij AI om grondiger voor te bereiden. Het oordeel blijft mensenwerk.',
   },
   {
     titel: 'Inzicht in kwaliteit',
@@ -166,8 +166,8 @@ export const aanpak = [
 export const praktijk = {
   trajecten: [
     {
-      titel: 'Implementaties van AFAS Profit en andere ERP-pakketten',
-      tekst: 'Van testaanpak en acceptatie tot regressietests in de beheerfase.',
+      titel: 'AFAS Profit en andere ERP-pakketten',
+      tekst: 'Veel van ons werk draait om AFAS: van de implementatie tot het testen van nieuwe releases.',
     },
     {
       titel: 'Ketens met meerdere systemen en leveranciers',

@@ -18,7 +18,7 @@ export function Home() {
               Grip op kwaliteit van software en processen<span className="text-focus">.</span>
             </h1>
             <Subtitel className="mt-9 mb-11 max-w-[560px] text-white">
-              Wij brengen structuur in het testen, inzicht in kwaliteit en vertrouwen in de oplevering.
+              Wij testen waar de risico’s zitten. Zo krijg jij inzicht in kwaliteit en vertrouwen in de oplevering.
             </Subtitel>
             <div className="flex flex-wrap items-center gap-8">
               <Knop href="/aanpak">Ontdek onze aanpak</Knop>
