@@ -13,10 +13,20 @@ if errorlevel 1 (
   goto :eof
 )
 
-if not exist "node_modules\" (
-  echo   Eerste keer: onderdelen installeren ^(npm ci^). Dit duurt even...
+rem Onderdelen (opnieuw) installeren als ze ontbreken of als package-lock.json is veranderd.
+rem Na een geslaagde installatie bewaren we een kopie van package-lock.json in node_modules om te vergelijken.
+set "INSTALLEREN="
+if not exist "node_modules\" set "INSTALLEREN=1"
+if not exist "node_modules\.qfocus-package-lock.json" set "INSTALLEREN=1"
+if not defined INSTALLEREN (
+  fc /b "package-lock.json" "node_modules\.qfocus-package-lock.json" >nul 2>nul
+  if errorlevel 1 set "INSTALLEREN=1"
+)
+if defined INSTALLEREN (
+  echo   Onderdelen installeren of bijwerken ^(npm ci^). Dit duurt even...
   call npm ci --no-audit --no-fund
   if errorlevel 1 goto :fout
+  copy /y "package-lock.json" "node_modules\.qfocus-package-lock.json" >nul
 )
 
 echo   Website bouwen ^(npm run build^)...
