@@ -12,7 +12,7 @@ export function ExpertiseThemas() {
         {themas.map((t, i) => {
           const aan = i === actief;
           return (
-            <li key={t.titel} className="border-b border-navy-lijn">
+            <li key={t.titel} className="border-b border-lijn">
               <a
                 href={`/expertise#${t.anker}`}
                 onMouseEnter={() => setActief(i)}
@@ -25,13 +25,13 @@ export function ExpertiseThemas() {
                 />
                 <span className="block">
                   <span
-                    className={`block font-display text-[clamp(34px,4vw,58px)] leading-[1.05] font-extrabold tracking-[-0.03em] transition-opacity ${aan ? 'opacity-100' : 'opacity-60 group-hover:opacity-100'}`}
+                    className={`block font-display text-[clamp(34px,4vw,58px)] leading-[1.05] font-extrabold tracking-[-0.03em] transition-opacity ${aan ? 'opacity-100' : 'opacity-50 group-hover:opacity-100'}`}
                   >
                     {t.titel}
                   </span>
                   <span className={aan ? 'block' : 'hidden'}>
-                    <span className="mt-3 block max-w-[520px] text-op-navy">{t.tekst}</span>
-                    <span className="mt-2 block text-[16px] font-semibold text-white">{t.vakgebieden.join(' · ')}</span>
+                    <span className="mt-3 block max-w-[520px] text-tekst">{t.tekst}</span>
+                    <span className="mt-2 block text-[16px] font-semibold text-navy">{t.vakgebieden.join(' · ')}</span>
                   </span>
                 </span>
               </a>

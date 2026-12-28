@@ -20,7 +20,7 @@ export function Home() {
       >
         <div className="mt-10 flex flex-wrap items-center gap-8">
           <Knop href="/aanpak">Ontdek onze aanpak</Knop>
-          <TekstLink href="/expertise" licht>
+          <TekstLink href="/expertise">
             Onze expertise
           </TekstLink>
         </div>
@@ -45,14 +45,14 @@ export function Home() {
         </Container>
       </section>
 
-      <section id="expertise" aria-labelledby="expertise-titel" className="bg-navy text-white">
+      <section id="expertise" aria-labelledby="expertise-titel" className="bg-vlak text-navy">
         <Container className="py-24 md:py-36">
-          <h2 id="expertise-titel" className="mb-10 font-display text-[clamp(26px,2.6vw,36px)] leading-tight font-light text-op-navy">
+          <h2 id="expertise-titel" className="mb-10 font-display text-[clamp(26px,2.6vw,36px)] leading-tight font-light text-navy">
             Grip op kwaliteit. Van strategie tot oplevering.
           </h2>
           <ExpertiseThemas />
           <p className="mt-10">
-            <TekstLink href="/expertise" licht>
+            <TekstLink href="/expertise">
               Bekijk alle acht vakgebieden
             </TekstLink>
           </p>
