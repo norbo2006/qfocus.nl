@@ -11,6 +11,7 @@ export function Praktijkcases() {
   return (
     <>
       <PaginaKop
+        label="Praktijk"
         titel={<>Praktijkcases<span className="text-focus">.</span></>}
         inleiding="Drie trajecten waarin wij het testen opzetten en coördineerden, van de eerste vraag tot en met de livegang. In alle drie speelde AFAS een hoofdrol."
         beeld="home-praktijk"
@@ -51,7 +52,7 @@ export function Praktijkcases() {
                 <div key={k.label}>
                   <dt className="sr-only">{k.label}</dt>
                   <dd>
-                    <span className="block font-display text-[clamp(40px,4.4vw,60px)] leading-none font-extrabold text-navy">
+                    <span className="block font-display text-[clamp(40px,4.4vw,60px)] leading-none font-light tracking-[-0.03em] text-navy">
                       {k.waarde}
                     </span>
                     <span className="mt-2 block text-[16px] text-tekst">{k.label}</span>

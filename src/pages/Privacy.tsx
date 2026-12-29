@@ -1,6 +1,7 @@
+import { PaginaKop } from '../components/PaginaKop';
 import type { ReactNode } from 'react';
 import { contact } from '../content/site';
-import { Container, H1 } from '../components/Kop';
+import { Container } from '../components/Kop';
 
 // CONCEPT. De punten in <Open> moet Norbert bevestigen voordat de site live gaat; haal daarna de conceptmelding weg.
 // Netlify-gegevens uit de Netlify Privacy Statement (par. 13) en de Netlify DPA (par. 14 en Exhibit II), bekeken 28-12-2026.
@@ -22,18 +23,12 @@ function Blok({ titel, children }: { titel: string; children: ReactNode }) {
 export function Privacy() {
   return (
     <>
-      <section className="bg-navy text-white">
-        <Container className="pt-8 pb-16 md:pb-20">
-          <H1 className="text-[clamp(44px,6vw,88px)]">
-            Privacy&shy;verklaring<span className="text-focus">.</span>
-          </H1>
-          <p className="mt-6 max-w-[640px] font-display text-[clamp(20px,2vw,24px)] font-light">
-            Wij gaan zorgvuldig om met jouw gegevens en verwerken niet meer dan nodig. Hier lees je wat wij vastleggen, waarom en
-            wat jouw rechten zijn.
-          </p>
-        </Container>
-      </section>
-      <Container className="py-16 md:py-20">
+      <PaginaKop
+        label="Privacy"
+        titel={<>Privacy&shy;verklaring<span className="text-focus">.</span></>}
+        inleiding="Wij gaan zorgvuldig om met jouw gegevens en verwerken niet meer dan nodig. Hier lees je wat wij vastleggen, waarom en wat jouw rechten zijn."
+      />
+      <Container className="pb-16 md:pb-20">
         <p className="mb-10 max-w-[720px] rounded-2xl border border-focus p-5 text-navy">
           <strong>Concept.</strong> De <Open>gemarkeerde punten</Open> moeten nog worden bevestigd voordat deze verklaring
           geldt.

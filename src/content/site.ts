@@ -12,6 +12,8 @@ export type Route = '/' | '/expertise' | '/expertise/afas' | '/expertise/praktij
 export const navigatie: { label: string; href: string; route?: Route }[] = [
   { label: 'Aanpak', href: '/aanpak', route: '/aanpak' },
   { label: 'Expertise', href: '/expertise', route: '/expertise' },
+  // Ontwerp v2: praktijkcases in het menu (blijft een pagina onder Expertise).
+  { label: 'Praktijk', href: '/expertise/praktijkcases', route: '/expertise/praktijkcases' },
   { label: 'Over ons', href: '/over-ons', route: '/over-ons' },
 ];
 
