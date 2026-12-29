@@ -7,12 +7,12 @@ export function Praktijkvoorbeelden({ titel = 'Uit de praktijk.' }: { titel?: st
   return (
     <section aria-labelledby="praktijkvoorbeelden-titel">
       <Container className="pb-20 md:pb-28">
-        <H2 className="max-w-[900px] text-[clamp(32px,3.8vw,52px)]">
+        <H2 className="max-w-[900px] text-[clamp(32px,3.6vw,48px)]">
           <span id="praktijkvoorbeelden-titel">{titel}</span>
         </H2>
         <ul className="mt-12 grid gap-8 lg:grid-cols-3">
           {praktijkvoorbeelden.map((p) => (
-            <li key={p.klant} className="flex flex-col rounded-2xl border bg-white border-lijn p-6 md:p-8">
+            <li key={p.klant} className="flex flex-col rounded-3xl border border-lijn bg-white p-6 md:p-8">
               <div className="flex h-20 items-center">
                 <img src={p.logo} alt={p.klant} loading="lazy" className="max-h-full w-auto max-w-[220px] object-contain" />
               </div>

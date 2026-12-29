@@ -57,9 +57,9 @@ export function Home() {
 
       <section id="expertise" aria-labelledby="expertise-titel" className="bg-vlak text-navy">
         <Container className="py-24 md:py-36">
-          <h2 id="expertise-titel" className="mb-10 font-display text-[clamp(26px,2.6vw,36px)] leading-tight font-light text-navy">
-            Van teststrategie tot en met de livegang
-          </h2>
+          <H2 id="expertise-titel" className="mb-12 max-w-[900px]">
+            Van teststrategie tot en met de <span className="focus-streep">livegang</span>.
+          </H2>
           <ExpertiseThemas />
           <p className="mt-10">
             <TekstLink href="/expertise">

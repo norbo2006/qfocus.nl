@@ -8,7 +8,7 @@ export function AfasBlok({ wit = false }: { wit?: boolean }) {
       <Container className={`flex flex-wrap items-center justify-between gap-10 py-20 md:py-24 ${wit ? 'border-t border-lijn' : ''}`}>
         <div className="min-w-0 flex-[1_1_560px]">
           <p className="font-sans text-[16px] font-bold text-tekst">AFAS-implementaties</p>
-          <H2 className="mt-3 max-w-[820px] text-[clamp(32px,3.8vw,52px)]">
+          <H2 className="mt-3 max-w-[820px] text-[clamp(32px,3.6vw,48px)]">
             <span id="afas-blok-titel">
               Voer je AFAS in? Wij testen of het <span className="focus-streep">hele proces</span> werkt.
             </span>
