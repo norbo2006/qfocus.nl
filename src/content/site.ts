@@ -238,7 +238,7 @@ export const over = {
   ],
   sectoren: 'Overheid, onderwijs, zorg en welzijn, defensie, accountancy, openbaar vervoer, transport en logistiek, facilitaire dienstverlening, HR en horeca.',
   methoden: 'Wij werken met TMap en ISTQB, in Agile- en Scrum-teams en in lijnorganisaties.',
-  kennis: 'TMap, ISTQB en Professional Scrum Master.',
+  kennis: 'gecertificeerd in TMap NEXT Test Manager, ISTQB Advanced Technical Test Analyst en Professional Scrum Master.',
 } as const;
 
 export const meta: Record<Route, { titel: string; beschrijving: string }> = {
