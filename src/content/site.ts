@@ -50,7 +50,7 @@ export const themas: Thema[] = [
     id: 'software-ketens-testen',
     titel: 'Software en ketens testen',
     tekst: 'Van functionele testen en ketentesten tot gebruikersacceptatietesten, vaak bij de invoering van AFAS.',
-    lang: 'Wij testen vanuit de gebruiker en over systeemgrenzen heen, vaak bij de invoering van AFAS Profit of een ander ERP-pakket. Van functionele testen en ketentesten tot gebruikersacceptatietesten, en geautomatiseerd waar dat waarde toevoegt. Slimme hulpmiddelen, waaronder AI, helpen ons daarbij.',
+    lang: 'Wij testen vanuit de gebruiker en over systeemgrenzen heen, vaak bij de invoering van AFAS Profit of een ander ERP-pakket. Van functionele testen en ketentesten tot gebruikersacceptatietesten, en geautomatiseerd waar dat waarde toevoegt.',
     vakgebieden: ['Acceptatie- en ketentesten', 'Testautomatisering'],
     punten: [
       'Functionele testen en gebruikersacceptatietesten, samen met key-users',
@@ -112,7 +112,7 @@ export const aanpak = [
   {
     titel: 'Testaanpak maken',
     kort: 'Een teststrategie en testplan die bij de risico’s passen.',
-    wij: 'Wij maken de teststrategie en het testplan, met scope, planning en kwaliteitscriteria. Waar het helpt, gebruiken wij AI om grondiger voor te bereiden. Het oordeel blijft mensenwerk.',
+    wij: 'Wij maken de teststrategie en het testplan, met scope, planning en kwaliteitscriteria.',
     jij: 'Jij stemt scope en planning af en wijst key-users aan.',
     oplevert: 'Een gedragen testaanpak waarin iedereen weet wat er getest wordt, waarom en wanneer.',
   },
