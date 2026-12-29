@@ -8,6 +8,7 @@ import { Home } from './pages/Home';
 import { Expertise } from './pages/Expertise';
 import { Aanpak } from './pages/Aanpak';
 import { Contact } from './pages/Contact';
+import { Praktijkcases } from './pages/Praktijkcases';
 import { Afas } from './pages/Afas';
 import { OverOns } from './pages/OverOns';
 import { Privacy } from './pages/Privacy';
@@ -17,6 +18,7 @@ const paginas: Record<Route, () => React.JSX.Element> = {
   '/': Home,
   '/expertise': Expertise,
   '/expertise/afas': Afas,
+  '/expertise/praktijkcases': Praktijkcases,
   '/aanpak': Aanpak,
   '/over-ons': OverOns,
   '/contact': Contact,

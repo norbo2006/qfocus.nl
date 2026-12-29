@@ -42,6 +42,9 @@ export function Footer() {
             <li>
               <a href="/expertise/afas" className="hover:text-white hover:underline">AFAS-implementaties testen</a>
             </li>
+            <li>
+              <a href="/expertise/praktijkcases" className="hover:text-white hover:underline">Praktijkcases</a>
+            </li>
           </ul>
         </nav>
         <div>

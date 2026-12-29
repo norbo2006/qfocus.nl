@@ -7,7 +7,7 @@ export const contact = {
   kvk: '95853618',
 } as const;
 
-export type Route = '/' | '/expertise' | '/expertise/afas' | '/aanpak' | '/over-ons' | '/contact' | '/privacy';
+export type Route = '/' | '/expertise' | '/expertise/afas' | '/expertise/praktijkcases' | '/aanpak' | '/over-ons' | '/contact' | '/privacy';
 
 export const navigatie: { label: string; href: string; route?: Route }[] = [
   { label: 'Aanpak', href: '/aanpak', route: '/aanpak' },
@@ -82,11 +82,14 @@ export const themas: Thema[] = [
 ];
 
 // Homepage: herkenbare situaties, vanuit de vraag van de bezoeker (tekst coordinator 29-12).
-export const herkenning = [
-  'Je voert AFAS of een ander systeem in en wilt zeker weten dat alles werkt voordat je live gaat.',
-  'Meerdere leveranciers leveren een deel, maar niemand bewaakt het geheel.',
-  'Elke nieuwe release kost beheer veel tijd, en toch gaat er soms iets mis.',
-] as const;
+export const herkenning: { tekst: string; link?: { href: string; label: string } }[] = [
+  { tekst: 'Je voert AFAS of een ander systeem in en wilt zeker weten dat alles werkt voordat je live gaat.' },
+  { tekst: 'Meerdere leveranciers leveren een deel, maar niemand bewaakt het geheel.' },
+  {
+    tekst: 'Elke nieuwe release kost beheer veel tijd, en toch gaat er soms iets mis.',
+    link: { href: '/expertise/afas#releases', label: 'Zo testen wij AFAS-releases' },
+  },
+];
 
 // Aanpak: op welk moment je instapt, elk met de stap waar wij beginnen. Anders dan "Herken je dit?" op de home:
 // dit gaat over het moment in het traject, niet over het probleem.
@@ -116,7 +119,7 @@ export const aanpak = [
   {
     titel: 'Samen testen',
     kort: 'Testen met key-users, leveranciers en beheer.',
-    wij: 'Wij stellen testscripts op, coördineren de functionele, keten- en acceptatietesten en testen zelf mee. Bevindingen registreren en volgen wij op tot en met het hertesten.',
+    wij: 'Wij begeleiden de key-users, stellen testscripts op, coördineren de functionele, keten- en acceptatietesten en testen zelf mee. Bevindingen registreren en volgen wij op tot en met het hertesten.',
     jij: 'Key-users testen mee; leveranciers herstellen de bevindingen.',
     oplevert: 'Zichtbare voortgang en bevindingen die worden opgelost.',
   },
@@ -125,12 +128,12 @@ export const aanpak = [
     kort: 'Een onderbouwd besluit over de livegang.',
     wij: 'Wij rapporteren wat is getest, welke bevindingen openstaan en welke risico’s overblijven, en geven een advies voor het go/no-go-besluit.',
     jij: 'Jij neemt het go/no-go-besluit, op basis van feiten.',
-    oplevert: 'Een gecontroleerde livegang.',
+    oplevert: 'Je weet vóór de livegang waar je staat. Zo ga je gecontroleerd live.',
   },
   {
     titel: 'Goed blijven in beheer',
     kort: 'Regressietesten bij elke nieuwe release, ook van AFAS.',
-    wij: 'Wij testen bij nieuwe releases of alles goed blijft werken, binnen de releasekalender, en dragen een testaanpak, handleidingen en trainingen over.',
+    wij: 'Releases van AFAS en andere pakketten zijn vooraf bekend. Daarom plannen wij de regressietesten in de releasekalender, in plaats van telkens ad hoc, en testen wij of alles goed blijft werken. Ook dragen wij een testaanpak, handleidingen en trainingen over.',
     jij: 'Beheer houdt het testen vast, met onze ondersteuning waar nodig.',
     oplevert: 'Ook na de livegang vertrouwen dat het systeem en de koppelingen blijven werken.',
   },
@@ -156,9 +159,29 @@ export const praktijk = {
 
 // Praktijkvoorbeelden: alleen feiten uit het CV van december 2026. Norbert gaf 28-12 akkoord voor naam en logo.
 // Geen aanbevelingen of citaten van klanten; geen aantallen klanten van Flynth.
+// toonLogo: zet op false als een klant geen akkoord geeft voor het logo; de naam blijft dan als tekst staan.
 export const praktijkvoorbeelden = [
   {
     klant: 'Asito',
+    id: 'asito',
+    toonLogo: true,
+    rol: 'Testmanager',
+    periode: 'Oktober 2023 – heden',
+    vraag: 'Asito startte in 2023 het programma Proces & IT, voor betere processen en een nieuw IT-landschap. SAP werd vervangen door onder andere AFAS Profit, ORTEC, UBEEO, APPREO en Dynamics CRM. De vraag: zorg dat dit landschap als geheel werkt voordat het live gaat.',
+    aanpakPunten: [
+      'Een overkoepelende testaanpak en testplannen opgesteld',
+      'Functionele, keten- en gebruikersacceptatietesten gecoördineerd',
+      'De samenwerking tussen projectteams en key-users gefaciliteerd',
+      'Sinds de livegang: regressie- en ketentesten binnen de releasekalender',
+    ],
+    lastig: 'Een complex landschap met vijf systemen van verschillende leveranciers, waarin processen over systeemgrenzen heen lopen.',
+    resultaat: 'Het nieuwe IT-landschap ging in januari 2025 gecontroleerd live. De testaanpak zorgde voor duidelijke verantwoordelijkheden en tijdig inzicht in risico’s. Sindsdien testen wij bij elke AFAS-release of AFAS en de koppelingen goed blijven werken.',
+    cijfers: [
+      { waarde: '5', label: 'systemen in één keten getest' },
+      { waarde: 'jan 2025', label: 'gecontroleerd live' },
+      { waarde: 'elke', label: 'AFAS-release sindsdien getest' },
+    ],
+    getest: ['Functionele testen', 'Ketentesten tussen AFAS en de andere systemen', 'Gebruikersacceptatietesten', 'Regressietesten bij elke AFAS-release'],
     logo: '/img/klanten/asito.svg',
     sector: 'Schoonmaak en facilitaire dienstverlening',
     titel: 'Een nieuw IT-landschap, gecontroleerd live',
@@ -168,6 +191,25 @@ export const praktijkvoorbeelden = [
   },
   {
     klant: 'Flynth',
+    id: 'flynth',
+    toonLogo: true,
+    rol: 'Testcoördinator',
+    periode: 'December 2025 – november 2026',
+    vraag: 'Flynth adviseurs en accountants bouwde een klantportaal op AFAS OutSite. De vraag: test het portaal functioneel, in de keten en met gebruikers, zodat het met vertrouwen live kan.',
+    aanpakPunten: [
+      'Functionele, regressie-, gebruikersacceptatie- en ketentesten gecoördineerd en uitgevoerd',
+      'Getest in een Agile/Scrum-werkwijze',
+      'Testactiviteiten afgestemd met teams en stakeholders',
+      'Kwaliteit en risico’s inzichtelijk gemaakt',
+    ],
+    lastig: '',
+    resultaat: 'Het klantportaal is functioneel, in de keten en door gebruikers getest en staat live.',
+    cijfers: [
+      { waarde: '4', label: 'soorten testen gecoördineerd' },
+      { waarde: 'meerdere', label: 'vestigingen in de acceptatietest' },
+      { waarde: 'live', label: 'klantportaal op AFAS OutSite' },
+    ],
+    getest: ['Functionele testen', 'Regressietesten', 'Ketentesten', 'Gebruikersacceptatietesten op meerdere vestigingen in Nederland'],
     logo: '/img/klanten/flynth.png',
     sector: 'Adviseurs en accountants',
     titel: 'Een klantportaal op AFAS OutSite',
@@ -177,6 +219,25 @@ export const praktijkvoorbeelden = [
   },
   {
     klant: 'A2-gemeenten',
+    id: 'a2-gemeenten',
+    toonLogo: true,
+    rol: 'Testcoördinator en voorzitter van de werkgroep Test & Acceptatie',
+    periode: 'Augustus 2025 – augustus 2026',
+    vraag: 'De Samenwerking A2-gemeenten voerde in het EHRM-project AFAS Profit in om de HR-processen te uniformeren en te digitaliseren. De vraag: een testaanpak waar alle betrokken partijen achter staan.',
+    aanpakPunten: [
+      'Testplannen en testscripts opgesteld en afgestemd',
+      'Functionele, gebruikersacceptatie- en ketentesten voorbereid en gecoördineerd',
+      'Afgestemd met projectteam, leveranciers en key-users',
+      'Bevindingenbeheer en testrapportages met inzicht in kwaliteit en risico’s',
+    ],
+    lastig: '',
+    resultaat: 'Een gedragen testaanpak. De gemeenten zijn live met AFAS.',
+    cijfers: [
+      { waarde: '12', label: 'maanden testcoördinatie' },
+      { waarde: '3', label: 'soorten testen gecoördineerd' },
+      { waarde: 'live', label: 'met AFAS Profit' },
+    ],
+    getest: ['Functionele testen', 'Ketentesten', 'Gebruikersacceptatietesten'],
     logo: '/img/klanten/a2-gemeenten.svg',
     sector: 'Overheid',
     titel: 'HR-processen uniform en digitaal',
@@ -197,22 +258,30 @@ export const afas = {
     'Handleidingen, instructiemateriaal en trainingen voor gebruikers',
   ],
   onderdelen: 'AFAS Profit, InSite, OutSite en de Pocket-app.',
-  fases: [
-    {
-      titel: 'Voor de livegang',
-      tekst:
-        'Wij zetten het testen op vanuit de risico’s en begeleiden functionele testen, ketentesten en de gebruikersacceptatietest. Zo weet het projectteam op tijd wat goed gaat en wat nog aandacht vraagt.',
-    },
-    {
-      titel: 'De livegang',
-      tekst:
-        'Een onderbouwd besluit: wat is getest, welke bevindingen staan nog open en welke risico’s blijven over. Zo gaat het nieuwe systeem gecontroleerd live.',
-    },
-    {
-      titel: 'Na de livegang',
-      tekst:
-        'AFAS brengt regelmatig nieuwe releases uit. Wij testen bij elke release of AFAS en de koppelingen met andere systemen goed blijven werken, binnen de releasekalender.',
-    },
+  // Zwaartepunt (Norbert 29-12): AFAS-releases testen met een vaste aanpak. Eigen werkwijze van QFocus, geen methode of keurmerk
+  // van AFAS. Geen vaste sets, sjablonen, doorlooptijden, percentages, prijzen of abonnementen beloven.
+  // Bron releasenotes en updatedatum: help.afas.nl (Releasenotes raadplegen; Hoe kan ik de updatedatum aanpassen?). Geen frequentie noemen.
+  // Vaste onderdelen (Norbert 29-12). Geen toolnaam noemen (Norbert: TestMonitor nergens op de site).
+  // TE BEVESTIGEN vóór livegang: de set regressiescenario's (bestaat die, wat zit erin).
+  krijgt: [
+    { titel: 'Regressiescenario’s', tekst: 'Uitgebreide scenario’s voor de standaardonderdelen van AFAS, aangevuld met jouw inrichting en koppelingen.' },
+    { titel: 'Eén plek voor alle bevindingen', tekst: 'Met status, prioriteit en wie het oplost, zodat niets tussen wal en schip valt.' },
+    { titel: 'Een helder overzicht', tekst: 'Van wat er is getest en wat nog openstaat, zodat jij kunt besluiten.' },
+  ],
+  releaseStappen: [
+    { titel: 'Bekijken wat er verandert', tekst: 'Wij lezen de releasenotes en bepalen wat de wijzigingen raken: welke processen, inrichting en koppelingen.' },
+    // TE BEVESTIGEN vóór livegang (Norbert 29-12): bestaat de set regressiescenario's voor de standaardonderdelen, en wat zit erin? Noem geen onderdelen of aantallen.
+    { titel: 'Bepalen wat je test', tekst: 'Wij werken met uitgebreide regressiescenario’s voor de standaardonderdelen van AFAS, aangevuld met jouw eigen inrichting en koppelingen. Op basis van de risico’s kiezen wij wat deze keer getest moet worden, en wat niet.' },
+    { titel: 'Regressietesten', tekst: 'Samen met de key-users voeren wij de gekozen scenario’s uit en testen wij of de belangrijkste processen en koppelingen goed blijven werken.' },
+    { titel: 'Opvolgen en adviseren', tekst: 'Wij volgen de bevindingen op en geven een advies voor de overgang naar de nieuwe versie.' },
+  ],
+  // AFAS invoeren: dezelfde vijf stappen als op Aanpak, kort. "Bewezen" alleen met CV-feiten: Asito, Flynth en A2-gemeenten zijn live.
+  stappen: [
+    { titel: 'Risico’s bepalen', tekst: 'Per proces, samen met de key-users.' },
+    { titel: 'Testaanpak maken', tekst: 'Van inrichting en dataconversie tot koppelingen en hele processen.' },
+    { titel: 'Samen testen', tekst: 'Key-users begeleiden, de dataconversie controleren en de keten testen, zoals de verloning.' },
+    { titel: 'Klaar voor livegang', tekst: 'Een advies voor het go/no-go-besluit. Je weet vooraf waar je staat.' },
+    { titel: 'Goed blijven in beheer', tekst: 'Daarna elke AFAS-release testen met de vaste aanpak hierboven.' },
   ],
 } as const;
 
@@ -262,6 +331,11 @@ export const meta: Record<Route, { titel: string; beschrijving: string }> = {
     titel: 'Expertise | QFocus',
     beschrijving:
       'Testmanagement en coördinatie, software en ketens testen, en testen verbeteren en borgen: van teststrategie en ketentesten tot testautomatisering en TMap-trainingen.',
+  },
+  '/expertise/praktijkcases': {
+    titel: 'Praktijkcases | QFocus',
+    beschrijving:
+      'Praktijkcases van QFocus: hoe wij bij Asito, Flynth en de A2-gemeenten het testen opzetten en coördineerden, van de vraag tot een gecontroleerde livegang met AFAS.',
   },
   '/expertise/afas': {
     titel: 'AFAS-implementaties testen | QFocus',

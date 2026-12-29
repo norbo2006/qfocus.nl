@@ -27,9 +27,14 @@ export function Expertise() {
               </li>
             ))}
           </ul>
-          <p className="mt-6">
-            <TekstLink href="/expertise/afas">AFAS-implementaties testen</TekstLink>
-          </p>
+          <ul className="mt-6 space-y-3">
+            <li>
+              <TekstLink href="/expertise/afas">AFAS-implementaties testen</TekstLink>
+            </li>
+            <li>
+              <TekstLink href="/expertise/praktijkcases">Praktijkcases</TekstLink>
+            </li>
+          </ul>
         </nav>
         <div className="min-w-0 flex-[3_1_560px]">
           {themas.map((t) => (
@@ -51,6 +56,11 @@ export function Expertise() {
               {t.id === 'software-ketens-testen' && (
                 <p className="mt-8">
                   <TekstLink href="/expertise/afas">Zo testen wij AFAS-implementaties</TekstLink>
+                </p>
+              )}
+              {t.id === 'testmanagement-coordinatie' && (
+                <p className="mt-8">
+                  <TekstLink href="/expertise/praktijkcases">Bekijk de praktijkcases</TekstLink>
                 </p>
               )}
             </article>

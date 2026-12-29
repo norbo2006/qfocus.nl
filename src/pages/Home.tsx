@@ -34,9 +34,19 @@ export function Home() {
             <div>
               <ul className="border-t-[3px] border-navy">
                 {herkenning.map((h) => (
-                  <li key={h} className="flex gap-5 border-b border-lijn py-5 text-[19px] leading-snug text-navy md:text-[21px]">
+                  <li key={h.tekst} className="flex gap-5 border-b border-lijn py-5 text-[19px] leading-snug text-navy md:text-[21px]">
                     <span aria-hidden="true" className="mt-[0.7em] h-[3px] w-5 shrink-0 bg-focus" />
-                    <span>{h}</span>
+                    <span>
+                      {h.tekst}
+                      {h.link && (
+                        <>
+                          {' '}
+                          <a href={h.link.href} className="focus-streep whitespace-nowrap text-[17px] font-semibold">
+                            {h.link.label}
+                          </a>
+                        </>
+                      )}
+                    </span>
                   </li>
                 ))}
               </ul>
