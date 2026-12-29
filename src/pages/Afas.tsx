@@ -89,8 +89,8 @@ export function Afas() {
             Een AFAS-implementatie testen.
           </H2>
           <p className="mt-6 max-w-[720px] text-tekst">
-            Een nieuw AFAS raakt HR, salaris, financiën en de systemen eromheen. Jouw organisatie richt AFAS in, samen met de
-            implementatiepartner. Wij testen of het werkt, met dezelfde vijf stappen als in{' '}
+            Een nieuw AFAS raakt HR, salaris, financiën en de systemen eromheen. Wij testen of het
+            werkt, met dezelfde vijf stappen als in{' '}
             <a href="/aanpak" className="focus-streep text-navy">onze aanpak</a>. Zo werkten wij bij Asito, Flynth en de
             A2-gemeenten, en alle drie zijn live met AFAS.
           </p>
