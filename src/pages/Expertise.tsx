@@ -2,7 +2,6 @@ import { themas } from '../content/site';
 import { Container } from '../components/Kop';
 import { PaginaKop } from '../components/PaginaKop';
 import { ContactBand } from '../components/ContactBand';
-import { AfasBlok } from '../components/AfasBlok';
 import { TekstLink } from '../components/Knop';
 
 // Drie thema's met een icoon uit de huisstijl (public/img/iconen, zie BRONNEN.txt).
@@ -49,11 +48,15 @@ export function Expertise() {
                   </li>
                 ))}
               </ul>
+              {t.id === 'software-ketens-testen' && (
+                <p className="mt-8">
+                  <TekstLink href="/expertise/afas">Zo testen wij AFAS-implementaties</TekstLink>
+                </p>
+              )}
             </article>
           ))}
         </div>
       </Container>
-      <AfasBlok wit />
       <ContactBand titel="Wat heeft jouw team nodig?" tekst="Wij denken graag mee over de expertise die past bij jouw testvraag." />
     </>
   );

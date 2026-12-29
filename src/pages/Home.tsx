@@ -1,8 +1,7 @@
-import { aanpak, praktijk, praktijkvoorbeelden } from '../content/site';
+import { aanpak, herkenning } from '../content/site';
 import { Container, H2 } from '../components/Kop';
 import { Knop, TekstLink } from '../components/Knop';
 import { PaginaKop } from '../components/PaginaKop';
-import { AfasBlok } from '../components/AfasBlok';
 import { ContactBand } from '../components/ContactBand';
 import { Praktijkvoorbeelden } from '../components/Praktijkvoorbeelden';
 import { ExpertiseThemas } from '../components/ExpertiseThemas';
@@ -26,28 +25,29 @@ export function Home() {
         </div>
       </PaginaKop>
 
-      <section aria-label="Opdrachtgevers en sectoren" className="border-b border-lijn">
-        <Container className="py-10 md:py-12">
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:gap-14">
-            <p className="shrink-0 text-[16px] font-bold text-tekst">Wij testten onder meer voor</p>
-            <ul className="flex flex-wrap items-center gap-x-10 gap-y-6 md:gap-x-14">
-              {praktijkvoorbeelden.map((p) => (
-                <li key={p.klant} className="flex items-center">
-                  {/* Het A2-logo heeft kleine tekst en mag hoger zijn, zodat de drie logo's even zwaar ogen. */}
-                  <img
-                    src={p.logo}
-                    alt={p.klant}
-                    loading="lazy"
-                    className={`w-auto object-contain ${p.klant === 'A2-gemeenten' ? 'h-12 md:h-14' : 'h-7 md:h-9'}`}
-                  />
-                </li>
-              ))}
-            </ul>
+      <section aria-labelledby="herken-titel">
+        <Container className="pt-20 md:pt-28">
+          <div className="grid gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
+            <H2 id="herken-titel" className="text-[clamp(32px,3.6vw,48px)]">
+              Herken je dit?
+            </H2>
+            <div>
+              <ul className="border-t-[3px] border-navy">
+                {herkenning.map((h) => (
+                  <li key={h} className="flex gap-5 border-b border-lijn py-5 text-[19px] leading-snug text-navy md:text-[21px]">
+                    <span aria-hidden="true" className="mt-[0.7em] h-[3px] w-5 shrink-0 bg-focus" />
+                    <span>{h}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-6 text-[19px] text-tekst">
+                Dan helpen wij je graag.{' '}
+                <a href="#aanpak-titel" className="focus-streep font-semibold text-navy">
+                  Zo pakken we het aan.
+                </a>
+              </p>
+            </div>
           </div>
-          <p className="mt-6 max-w-[900px] text-[16px] text-tekst">
-            <span className="font-semibold text-navy">Ervaring in onder meer: </span>
-            {praktijk.sectoren.charAt(0).toLowerCase() + praktijk.sectoren.slice(1)}
-          </p>
         </Container>
       </section>
 
@@ -96,9 +96,8 @@ export function Home() {
         </Container>
       </section>
 
-      <Praktijkvoorbeelden kort />
+      <Praktijkvoorbeelden kort sectoren />
 
-      <AfasBlok wit />
 
 
       <ContactBand

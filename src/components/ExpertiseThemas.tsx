@@ -1,14 +1,15 @@
 import { themas } from '../content/site';
 import { Foto } from './Foto';
+import { TekstLink } from './Knop';
 
 // Drie kaarten met elk een eigen themafoto, titel, korte tekst en de bijbehorende vakgebieden (keuze Norbert 29-12).
 export function ExpertiseThemas() {
   return (
     <ul className="grid gap-6 md:grid-cols-3">
       {themas.map((t) => (
-        <li key={t.titel} className="overflow-hidden rounded-3xl bg-white">
+        <li key={t.titel} className="flex flex-col overflow-hidden rounded-3xl bg-white">
           <Foto beeld={t.beeld} alt="" sizes="(min-width: 768px) 420px, 100vw" className="aspect-[4/3] w-full" />
-          <div className="p-8">
+          <div className="flex flex-1 flex-col p-8">
             <h3 className="text-[28px] leading-tight">
               <a href={`/expertise#${t.id}`} className="hover:text-focus-donker">
                 {t.titel}
@@ -23,6 +24,11 @@ export function ExpertiseThemas() {
                 </li>
               ))}
             </ul>
+            {t.id === 'software-ketens-testen' && (
+              <p className="mt-auto pt-6">
+                <TekstLink href="/expertise/afas">Zo testen wij AFAS</TekstLink>
+              </p>
+            )}
           </div>
         </li>
       ))}

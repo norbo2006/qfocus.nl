@@ -81,12 +81,20 @@ export const themas: Thema[] = [
   },
 ];
 
-// Herkenbare situaties waarin QFocus helpt (29-12), elk met een link naar het passende thema.
-export const inschakelen = [
-  { titel: 'Je voert AFAS in', tekst: 'Een nieuw AFAS raakt HR, salaris, financiën en de systemen eromheen.', href: '/expertise/afas', link: 'AFAS-implementaties testen' },
-  { titel: 'Een migratie met meerdere leveranciers', tekst: 'Processen lopen over systeemgrenzen heen en iemand moet het overzicht houden.', href: '/expertise#testmanagement-coordinatie', link: 'Testmanagement en coördinatie' },
-  { titel: 'Je team mist testcapaciteit', tekst: 'Er moet getest worden, maar de kennis of de handen ontbreken.', href: '/expertise#software-ketens-testen', link: 'Software en ketens testen' },
-  { titel: 'Beheer wil releases gecontroleerd testen', tekst: 'Na de livegang komen er nieuwe releases, en alles moet blijven werken.', href: '/expertise#testen-verbeteren-borgen', link: 'Testen verbeteren en borgen' },
+// Homepage: herkenbare situaties, vanuit de vraag van de bezoeker (tekst coordinator 29-12).
+export const herkenning = [
+  'Je voert AFAS of een ander systeem in en wilt zeker weten dat alles werkt voordat je live gaat.',
+  'Meerdere leveranciers leveren een deel, maar niemand bewaakt het geheel.',
+  'Elke nieuwe release kost beheer veel tijd, en toch gaat er soms iets mis.',
+] as const;
+
+// Aanpak: op welk moment je instapt, elk met de stap waar wij beginnen. Anders dan "Herken je dit?" op de home:
+// dit gaat over het moment in het traject, niet over het probleem.
+export const instappen = [
+  { moment: 'Aan het begin', tekst: 'Je staat voor een invoering of migratie. Wij beginnen bij de risico’s en maken de testaanpak.', stap: 1 },
+  { moment: 'Als het testen vastloopt', tekst: 'Er wordt al getest, maar het overzicht ontbreekt. Wij brengen structuur en coördineren de testen.', stap: 3 },
+  { moment: 'Vlak voor de livegang', tekst: 'Je wilt weten of je live kunt. Wij laten zien wat er is getest en geven een advies voor het go/no-go-besluit.', stap: 4 },
+  { moment: 'Na de livegang', tekst: 'Nieuwe releases blijven komen. Wij zetten regressietesten op die beheer zelf kan vasthouden.', stap: 5 },
 ] as const;
 
 // Vijf stappen (29-12). Alleen werkwijzen uit het CV van december 2026.
@@ -121,7 +129,7 @@ export const aanpak = [
   },
   {
     titel: 'Goed blijven in beheer',
-    kort: 'Regressietesten bij elke nieuwe release.',
+    kort: 'Regressietesten bij elke nieuwe release, ook van AFAS.',
     wij: 'Wij testen bij nieuwe releases of alles goed blijft werken, binnen de releasekalender, en dragen een testaanpak, handleidingen en trainingen over.',
     jij: 'Beheer houdt het testen vast, met onze ondersteuning waar nodig.',
     oplevert: 'Ook na de livegang vertrouwen dat het systeem en de koppelingen blijven werken.',

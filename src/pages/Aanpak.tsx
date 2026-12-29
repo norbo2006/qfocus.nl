@@ -1,4 +1,4 @@
-import { aanpak, inschakelen } from '../content/site';
+import { aanpak, instappen } from '../content/site';
 import { TekstLink } from '../components/Knop';
 import { Container, H2 } from '../components/Kop';
 import { PaginaKop } from '../components/PaginaKop';
@@ -25,7 +25,7 @@ export function Aanpak() {
         </p>
         <ol className="mt-16 border-t-[3px] border-navy">
           {aanpak.map((a, i) => (
-            <li key={a.titel} className="grid gap-6 border-b border-lijn py-10 lg:grid-cols-[280px_1fr] lg:gap-12">
+            <li key={a.titel} id={`stap-${i + 1}`} className="scroll-mt-8 grid gap-6 border-b border-lijn py-10 lg:grid-cols-[280px_1fr] lg:gap-12">
               <div className="flex items-start gap-4">
                 <span
                   aria-hidden="true"
@@ -53,18 +53,20 @@ export function Aanpak() {
           ))}
         </ol>
       </Container>
-      <section aria-labelledby="inschakelen-titel">
+      <section aria-labelledby="instappen-titel">
         <Container className="pb-20 md:pb-28">
-          <H2 id="inschakelen-titel" className="max-w-[900px] text-[clamp(32px,3.6vw,48px)]">
-            Wanneer schakel je ons in?
+          <H2 id="instappen-titel" className="max-w-[900px] text-[clamp(32px,3.6vw,48px)]">
+            Instappen kan op elk moment.
           </H2>
           <ul className="mt-12 grid gap-6 md:grid-cols-2">
-            {inschakelen.map((s) => (
-              <li key={s.titel} className="rounded-3xl border border-lijn bg-white p-8 md:p-10">
-                <h3 className="text-[26px] leading-tight">{s.titel}</h3>
+            {instappen.map((s) => (
+              <li key={s.moment} className="rounded-3xl border border-lijn bg-white p-8 md:p-10">
+                <h3 className="text-[26px] leading-tight">{s.moment}</h3>
                 <p className="mt-3 text-tekst">{s.tekst}</p>
                 <p className="mt-5">
-                  <TekstLink href={s.href}>{s.link}</TekstLink>
+                  <TekstLink href={`#stap-${s.stap}`}>
+                    Wij beginnen bij stap {s.stap}: {aanpak[s.stap - 1].titel}
+                  </TekstLink>
                 </p>
               </li>
             ))}
