@@ -4,12 +4,12 @@ import { PaginaKop } from '../components/PaginaKop';
 import { ContactBand } from '../components/ContactBand';
 import { Foto } from '../components/Foto';
 
-export function Over() {
+export function OverOns() {
   return (
     <>
       <PaginaKop
-        titel={<>Over QFocus<span className="text-focus">.</span></>}
-        inleiding="Achter QFocus staat Norbert Kerkdijk, eigenaar en specialist in softwaretesten. Hij helpt organisaties grip te krijgen op de kwaliteit van software en processen, vaak bij de invoering van AFAS."
+        titel={<>Over ons<span className="text-focus">.</span></>}
+        inleiding="QFocus helpt organisaties grip te krijgen op de kwaliteit van software en processen. Wij testen waar de risico’s zitten en brengen rust en structuur in complexe trajecten."
         beeld="over-kop"
         alt="Handen op een laptop naast een notitieboek met een schema"
       />
@@ -17,12 +17,12 @@ export function Over() {
         <div className="flex flex-wrap gap-x-16 gap-y-10">
           <div className="min-w-0 flex-[1_1_420px]">
             <H2 className="max-w-[620px]">
-              Rust en structuur, <span className="focus-streep">sinds 2007</span>.
+              Waar wij voor <span className="focus-streep">staan</span>.
             </H2>
             <p className="mt-6 max-w-[560px] text-[20px] text-tekst">
-              Norbert werkt sinds 2007 in het testvak: als testanalist, testcoördinator, testmanager, test engineer en Scrum
-              Master. In projecten en programma’s zet hij het testen op en coördineert hij het, van de eerste risico’s tot en
-              met de livegang en daarna.
+              Software moet meer doen dan werken: het moet vertrouwen geven. Daarom zetten wij in projecten en programma’s
+              het testen op en coördineren wij het, van de eerste risico’s tot en met de livegang en daarna. Veel van ons
+              werk draait om AFAS: van de implementatie tot het testen van nieuwe releases.
             </p>
             <Foto
               beeld="over-training"
@@ -32,7 +32,7 @@ export function Over() {
             />
           </div>
           <div className="min-w-0 flex-[1_1_420px]">
-            <h3 className="font-sans text-[16px] font-bold">Zo werkt Norbert</h3>
+            <h3 className="font-sans text-[16px] font-bold">Zo werken wij</h3>
             <ul className="mt-5 space-y-3">
               {over.werkwijze.map((w) => (
                 <li key={w} className="flex gap-4">
@@ -58,12 +58,12 @@ export function Over() {
             <dd className="mt-2 text-tekst">{over.sectoren}</dd>
           </div>
           <div>
-            <dt className="font-bold text-navy">Opleiding</dt>
-            <dd className="mt-2 text-tekst">{over.opleiding}</dd>
+            <dt className="font-bold text-navy">Methoden</dt>
+            <dd className="mt-2 text-tekst">{over.methoden}</dd>
           </div>
         </dl>
       </Container>
-      <ContactBand titel="Kennismaken?" tekst="Vertel waar je tegenaan loopt. Norbert denkt graag met je mee." />
+      <ContactBand titel="Kennismaken?" tekst="Vertel waar je tegenaan loopt. Wij denken graag met je mee." />
     </>
   );
 }

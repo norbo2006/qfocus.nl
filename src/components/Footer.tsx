@@ -6,7 +6,7 @@ const menu = [
   { label: 'Expertise', href: '/expertise' },
   { label: 'AFAS-implementaties', href: '/expertise/afas' },
   { label: 'Aanpak', href: '/aanpak' },
-  { label: 'Over QFocus', href: '/over-qfocus' },
+  { label: 'Over ons', href: '/over-ons' },
   { label: 'Contact', href: '/contact' },
 ];
 

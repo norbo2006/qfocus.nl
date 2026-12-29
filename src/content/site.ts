@@ -7,12 +7,12 @@ export const contact = {
   kvk: '95853618',
 } as const;
 
-export type Route = '/' | '/expertise' | '/expertise/afas' | '/aanpak' | '/over-qfocus' | '/contact' | '/privacy';
+export type Route = '/' | '/expertise' | '/expertise/afas' | '/aanpak' | '/over-ons' | '/contact' | '/privacy';
 
 export const navigatie: { label: string; href: string; route?: Route }[] = [
   { label: 'Expertise', href: '/expertise', route: '/expertise' },
   { label: 'Aanpak', href: '/aanpak', route: '/aanpak' },
-  { label: 'Over QFocus', href: '/over-qfocus', route: '/over-qfocus' },
+  { label: 'Over ons', href: '/over-ons', route: '/over-ons' },
 ];
 
 export type Vakgebied = {
@@ -241,15 +241,16 @@ export const afas = {
   ],
 } as const;
 
-// Over QFocus: in grote lijnen uit het CV van Norbert. Geen klantnamen, geen team dat er niet is, geen startdatum van QFocus.
+// Over ons (Norbert 29-12): wij-vorm over waar QFocus voor staat, zonder Norberts naam of persoonlijke verhaal.
+// Noem geen aantal medewerkers of functies die er niet zijn, en geen startdatum van QFocus.
 export const over = {
   werkwijze: [
-    'Begint bij de risico’s en zet het testen op tot en met de livegang',
-    'Brengt rust en structuur, en zorgt dat business, IT en leveranciers elkaar begrijpen',
-    'Test zelf mee en helpt beheer met regressietests bij nieuwe releases',
-    'Versterkt het testen in Agile- en Scrum-teams en in lijnorganisaties',
-    'Geeft TMap- en maatwerktrainingen, met handleidingen en instructiemateriaal',
-    'Gebruikt AI als hulpmiddel; het oordeel blijft mensenwerk',
+    'Wij beginnen bij de risico’s en zetten het testen op tot en met de livegang',
+    'Wij brengen rust en structuur, en zorgen dat business, IT en leveranciers elkaar begrijpen',
+    'Wij testen zelf mee en helpen beheer met regressietesten bij nieuwe releases',
+    'Wij versterken het testen in Agile- en Scrum-teams en in lijnorganisaties',
+    'Wij geven TMap- en maatwerktrainingen, met handleidingen en instructiemateriaal',
+    'Wij gebruiken AI als hulpmiddel; het oordeel blijft mensenwerk',
   ],
   ervaring: [
     {
@@ -270,12 +271,11 @@ export const over = {
     {
       titel: 'Training en coaching',
       tekst:
-        'Jarenlang TMap-trainer, testtrainingen in zorg en verzekeringen, Scrum-coaching en het begeleiden van verbetertrajecten in het testproces.',
+        'TMap-trainingen, testtrainingen in zorg en verzekeringen, Scrum-coaching en het begeleiden van verbetertrajecten in het testproces.',
     },
   ],
   sectoren: 'Overheid, onderwijs, zorg, defensie, accountancy, openbaar vervoer, facilitaire dienstverlening en horeca.',
-  opleiding:
-    'HBO Bedrijfskundige Informatica. Gecertificeerd in onder meer TMap, ISTQB en Professional Scrum Master.',
+  methoden: 'Wij werken met TMap en ISTQB, in Agile- en Scrum-teams en in lijnorganisaties.',
 } as const;
 
 export const meta: Record<Route, { titel: string; beschrijving: string }> = {
@@ -294,10 +294,10 @@ export const meta: Record<Route, { titel: string; beschrijving: string }> = {
     beschrijving:
       'QFocus test AFAS-implementaties: van testaanpak, acceptatie- en ketentest tot regressietests bij elke nieuwe release. Zo werkt niet alleen AFAS, maar het hele proces.',
   },
-  '/over-qfocus': {
-    titel: 'Over QFocus | QFocus',
+  '/over-ons': {
+    titel: 'Over ons | QFocus',
     beschrijving:
-      'QFocus is opgericht door Norbert Kerkdijk, specialist in softwaretesten. Sinds 2007 actief in het testvak, vaak bij de invoering van AFAS.',
+      'QFocus helpt organisaties grip te krijgen op de kwaliteit van software en processen. Waar wij voor staan, hoe wij werken en waar wij ervaring mee hebben.',
   },
   '/aanpak': {
     titel: 'Onze aanpak | QFocus',

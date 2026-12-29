@@ -9,7 +9,7 @@ import { Expertise } from './pages/Expertise';
 import { Aanpak } from './pages/Aanpak';
 import { Contact } from './pages/Contact';
 import { Afas } from './pages/Afas';
-import { Over } from './pages/Over';
+import { OverOns } from './pages/OverOns';
 import { Privacy } from './pages/Privacy';
 import { NietGevonden } from './pages/NietGevonden';
 
@@ -18,7 +18,7 @@ const paginas: Record<Route, () => React.JSX.Element> = {
   '/expertise': Expertise,
   '/expertise/afas': Afas,
   '/aanpak': Aanpak,
-  '/over-qfocus': Over,
+  '/over-ons': OverOns,
   '/contact': Contact,
   '/privacy': Privacy,
 };
