@@ -23,7 +23,7 @@ Website van QFocus B.V., specialist in softwaretesten en softwarekwaliteit. Reac
 
 ## Lokaal testen
 
-Dubbelklik op `test-lokaal.bat` (Windows). Het venster installeert de eerste keer de onderdelen (`npm ci`), bouwt de site (`npm run build`) en start een kleine webserver op http://localhost:8810/. De browser opent vanzelf. Laat het venster open zolang je test; sluit het om te stoppen. Nodig: Node.js (LTS).
+Dubbelklik op `test-lokaal.bat` (Windows). Het venster installeert de eerste keer de onderdelen (`npm ci`), bouwt de site (`npm run build`) en start een kleine webserver op http://localhost:8812/. De browser opent vanzelf. Laat het venster open zolang je test; sluit het om te stoppen. Nodig: Node.js (LTS).
 
 De server (`tools/test-lokaal.ps1`) komt uit de KidsTrainer-repositories en draait op de PowerShell die in Windows zit. Hij serveert de map `dist` en zet caching uit, zodat je na een wijziging meteen de nieuwe versie ziet.
 

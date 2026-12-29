@@ -46,39 +46,6 @@ export const vakgebieden: Vakgebied[] = [
     ],
   },
   {
-    id: 'quality-engineering',
-    titel: 'Quality Engineering',
-    tekst:
-      'Kwaliteit vanaf het begin. Wij verankeren kwaliteit in het hele ontwikkelproces: van heldere user stories met acceptatiecriteria tot snelle feedback binnen agile teams.',
-    werkzaamheden: [
-      'User stories en acceptatiecriteria scherp krijgen voordat er gebouwd wordt',
-      'Testen inpassen in Scrum, DevOps en CI/CD',
-      'Samenwerking tussen business, ontwikkeling en beheer verbeteren',
-    ],
-  },
-  {
-    id: 'testautomatisering',
-    titel: 'Testautomatisering',
-    tekst:
-      'Sneller feedback, meer vertrouwen. Wij automatiseren waar het waarde toevoegt, voor web, API en mobiele apps, en bouwen regressietests die het team zelf kan onderhouden. Slimme hulpmiddelen, waaronder AI, helpen ons daarbij.',
-    werkzaamheden: [
-      'Waardevolle tests selecteren voor automatisering',
-      'Behaviour Driven Development en API-tests opzetten',
-      'Een stabiele regressieset die meedraait in de pijplijn',
-    ],
-  },
-  {
-    id: 'acceptatie-ketentesten',
-    titel: 'Acceptatie- en ketentesten',
-    tekst:
-      'Zekerheid over het geheel. Wij testen vanuit de gebruiker en over systeemgrenzen heen, bijvoorbeeld bij de invoering van AFAS Profit of een ander ERP-pakket, en blijven dat doen na de livegang.',
-    werkzaamheden: [
-      'Gebruikersacceptatietesten samen met key-users',
-      'Koppelingen en gegevensstromen tussen systemen controleren',
-      'Keten- en regressietests in de releasekalender van de beheerorganisatie',
-    ],
-  },
-  {
     id: 'bevindingenbeheer',
     titel: 'Bevindingenbeheer',
     tekst:
@@ -98,6 +65,39 @@ export const vakgebieden: Vakgebied[] = [
       'Testdekking, uitvoering en voortgang rapporteren',
       'Bevindingen naar ernst, prioriteit en status tonen',
       'Resterende risico’s duiden voor de opleverbeslissing',
+    ],
+  },
+  {
+    id: 'acceptatie-ketentesten',
+    titel: 'Acceptatie- en ketentesten',
+    tekst:
+      'Zekerheid over het geheel. Wij testen vanuit de gebruiker en over systeemgrenzen heen, bijvoorbeeld bij de invoering van AFAS Profit of een ander ERP-pakket, en blijven dat doen na de livegang.',
+    werkzaamheden: [
+      'Gebruikersacceptatietesten samen met key-users',
+      'Koppelingen en gegevensstromen tussen systemen controleren',
+      'Keten- en regressietests in de releasekalender van de beheerorganisatie',
+    ],
+  },
+  {
+    id: 'testautomatisering',
+    titel: 'Testautomatisering',
+    tekst:
+      'Sneller feedback, meer vertrouwen. Wij automatiseren waar het waarde toevoegt, voor web, API en mobiele apps, en bouwen regressietests die het team zelf kan onderhouden. Slimme hulpmiddelen, waaronder AI, helpen ons daarbij.',
+    werkzaamheden: [
+      'Waardevolle tests selecteren voor automatisering',
+      'Behaviour Driven Development en API-tests opzetten',
+      'Een stabiele regressieset die meedraait in de pijplijn',
+    ],
+  },
+  {
+    id: 'quality-engineering',
+    titel: 'Quality Engineering',
+    tekst:
+      'Kwaliteit vanaf het begin. Wij verankeren kwaliteit in het hele ontwikkelproces: van heldere user stories met acceptatiecriteria tot snelle feedback binnen agile teams.',
+    werkzaamheden: [
+      'User stories en acceptatiecriteria scherp krijgen voordat er gebouwd wordt',
+      'Testen inpassen in Scrum, DevOps en CI/CD',
+      'Samenwerking tussen business, ontwikkeling en beheer verbeteren',
     ],
   },
   {
@@ -124,24 +124,24 @@ export type Thema = {
 
 export const themas: Thema[] = [
   {
-    titel: 'Richting & regie',
-    tekst: 'Teststrategie, testmanagement en coördinatie die zorgen voor overzicht en onderbouwde besluiten.',
-    vakgebieden: ['Testmanagement', 'Testcoördinatie'],
+    titel: 'Testmanagement en coördinatie',
+    tekst: 'Wij beginnen bij de risico’s, zetten het testen op en houden overzicht tot en met de livegang.',
+    vakgebieden: ['Testmanagement', 'Testcoördinatie', 'Bevindingenbeheer', 'Kwaliteitsrapportages'],
     anker: 'testmanagement',
     beeld: 'thema-regie',
   },
   {
-    titel: 'Testen & verbeteren',
-    tekst: 'Acceptatie- en ketentesten, testautomatisering en Quality Engineering, praktisch uitgevoerd.',
-    vakgebieden: ['Acceptatie- en ketentesten', 'Testautomatisering', 'Quality Engineering', 'Training & coaching'],
+    titel: 'Software en ketens testen',
+    tekst: 'Van functionele testen en ketentesten tot gebruikersacceptatietesten, vaak bij de invoering van AFAS.',
+    vakgebieden: ['Acceptatie- en ketentesten', 'Testautomatisering'],
     anker: 'acceptatie-ketentesten',
     beeld: 'thema-testen',
   },
   {
-    titel: 'Inzicht & vertrouwen',
-    tekst: 'Bevindingenbeheer en rapportages die kwaliteit, voortgang en resterende risico’s zichtbaar maken.',
-    vakgebieden: ['Bevindingenbeheer', 'Kwaliteitsrapportages'],
-    anker: 'bevindingenbeheer',
+    titel: 'Testen verbeteren en borgen',
+    tekst: 'Wij versterken teams, helpen beheer met regressietesten bij nieuwe releases en geven trainingen op basis van TMap.',
+    vakgebieden: ['Quality Engineering', 'Training & coaching'],
+    anker: 'quality-engineering',
     beeld: 'thema-inzicht',
   },
 ];

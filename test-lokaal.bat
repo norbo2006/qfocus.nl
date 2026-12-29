@@ -33,7 +33,7 @@ echo   Website bouwen ^(npm run build^)...
 call npm run build
 if errorlevel 1 goto :fout
 
-powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0tools\test-lokaal.ps1" -Naam "QFocus website" -Map "dist" -Poort 8810
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0tools\test-lokaal.ps1" -Naam "QFocus website" -Map "dist" -Poort 8812
 if errorlevel 1 goto :fout
 goto :eof
 
