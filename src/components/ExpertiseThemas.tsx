@@ -1,47 +1,31 @@
-import { useState } from 'react';
 import { themas } from '../content/site';
 import { Foto } from './Foto';
 
-// Interactieve lijst: bij hover of toetsenbordfocus wisselt het beeld en verschijnt de toelichting.
-// Elk thema is ook een gewone link naar het eerste vakgebied op de expertisepagina.
+// Drie kaarten met elk een eigen themafoto, titel, korte tekst en de bijbehorende vakgebieden (keuze Norbert 29-12).
 export function ExpertiseThemas() {
-  const [actief, setActief] = useState(0);
   return (
-    <div className="flex flex-wrap items-center gap-16 lg:gap-20">
-      <ul className="min-w-0 flex-[1_1_520px]">
-        {themas.map((t, i) => {
-          const aan = i === actief;
-          return (
-            <li key={t.titel} className="border-b border-lijn">
-              <a
-                href={`/expertise#${t.anker}`}
-                onMouseEnter={() => setActief(i)}
-                onFocus={() => setActief(i)}
-                className="group flex items-baseline gap-6 py-6"
-              >
-                <span
-                  aria-hidden="true"
-                  className={`h-1 w-6 shrink-0 -translate-y-3 transition-colors ${aan ? 'bg-focus' : 'bg-navy-zacht'}`}
-                />
-                <span className="block">
-                  <span
-                    className={`block font-display text-[clamp(34px,4vw,58px)] leading-[1.05] font-extrabold tracking-[-0.03em] transition-opacity ${aan ? 'opacity-100' : 'opacity-50 group-hover:opacity-100'}`}
-                  >
-                    {t.titel}
-                  </span>
-                  <span className={aan ? 'block' : 'hidden'}>
-                    <span className="mt-3 block max-w-[520px] text-tekst">{t.tekst}</span>
-                    <span className="mt-2 block text-[16px] font-semibold text-navy">{t.vakgebieden.join(' · ')}</span>
-                  </span>
-                </span>
+    <ul className="grid gap-6 md:grid-cols-3">
+      {themas.map((t) => (
+        <li key={t.titel} className="overflow-hidden rounded-3xl bg-white">
+          <Foto beeld={t.beeld} alt="" sizes="(min-width: 768px) 420px, 100vw" className="aspect-[4/3] w-full" />
+          <div className="p-8">
+            <h3 className="text-[28px] leading-tight">
+              <a href={`/expertise#${t.anker}`} className="hover:text-focus-donker">
+                {t.titel}
               </a>
-            </li>
-          );
-        })}
-      </ul>
-      <div className="hidden w-full max-w-[400px] flex-[0_1_400px] lg:block">
-        <Foto beeld={themas[actief].beeld} alt="" sizes="400px" className="aspect-[4/5] w-full rounded-3xl" />
-      </div>
-    </div>
+            </h3>
+            <p className="mt-3 text-[17px] text-tekst">{t.tekst}</p>
+            <ul className="mt-5 space-y-2">
+              {t.vakgebieden.map((v) => (
+                <li key={v} className="flex gap-3 text-[16px] font-semibold text-navy">
+                  <span aria-hidden="true" className="mt-[0.7em] h-[3px] w-4 shrink-0 bg-focus" />
+                  {v}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </li>
+      ))}
+    </ul>
   );
 }
