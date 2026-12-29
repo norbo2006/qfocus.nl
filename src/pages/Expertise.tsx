@@ -5,6 +5,10 @@ import { ContactBand } from '../components/ContactBand';
 import { AfasBlok } from '../components/AfasBlok';
 import { TekstLink } from '../components/Knop';
 
+const ICOON: Record<string, string> = {
+  testmanagement: 'kompas', testcoordinatie: 'persoon', bevindingenbeheer: 'map', kwaliteitsrapportages: 'document',
+  'acceptatie-ketentesten': 'scherm', testautomatisering: 'code', 'quality-engineering': 'telefoon', 'training-coaching': 'vliegtuig',
+};
 export function Expertise() {
   return (
     <>
@@ -34,7 +38,10 @@ export function Expertise() {
         <div className="min-w-0 flex-[3_1_560px]">
           {vakgebieden.map((v) => (
             <article key={v.id} id={v.id} className="border-t border-lijn py-12 first:border-t-[3px] first:border-navy first:pt-10">
-              <h2 className="text-[clamp(30px,3vw,40px)] leading-tight tracking-[-0.02em]">{v.titel}</h2>
+              <div className="flex items-center gap-4">
+                <img src={`/img/iconen/${ICOON[v.id]}.svg`} alt="" width={40} height={40} className="size-10 shrink-0" />
+                <h2 className="text-[clamp(30px,3vw,40px)] leading-tight tracking-[-0.02em]">{v.titel}</h2>
+              </div>
               <p className="mt-4 max-w-[680px] text-tekst">{v.tekst}</p>
               <ul className="mt-6 space-y-2">
                 {v.werkzaamheden.map((w) => (
