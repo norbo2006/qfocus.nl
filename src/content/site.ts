@@ -262,16 +262,15 @@ export const afas = {
   // van AFAS. Geen vaste sets, sjablonen, doorlooptijden, percentages, prijzen of abonnementen beloven.
   // Bron releasenotes en updatedatum: help.afas.nl (Releasenotes raadplegen; Hoe kan ik de updatedatum aanpassen?). Geen frequentie noemen.
   // Vaste onderdelen (Norbert 29-12). Geen toolnaam noemen (Norbert: TestMonitor nergens op de site).
-  // TE BEVESTIGEN vóór livegang: de set regressiescenario's (bestaat die, wat zit erin).
+  // Bevestigd door Norbert 29-12: er is een standaard uitgebreide regressieset, o.a. voor AFAS HR en ERP. Noem geen andere onderdelen of aantallen.
   krijgt: [
-    { titel: 'Regressiescenario’s', tekst: 'Uitgebreide scenario’s voor de standaardonderdelen van AFAS, aangevuld met jouw inrichting en koppelingen.' },
+    { titel: 'Regressiescenario’s', tekst: 'Een uitgebreide standaardset, onder andere voor AFAS HR en ERP, aangevuld met jouw inrichting en koppelingen.' },
     { titel: 'Eén plek voor alle bevindingen', tekst: 'Met status, prioriteit en wie het oplost, zodat niets tussen wal en schip valt.' },
     { titel: 'Een helder overzicht', tekst: 'Van wat er is getest en wat nog openstaat, zodat jij kunt besluiten.' },
   ],
   releaseStappen: [
     { titel: 'Bekijken wat er verandert', tekst: 'Wij lezen de releasenotes en bepalen wat de wijzigingen raken: welke processen, inrichting en koppelingen.' },
-    // TE BEVESTIGEN vóór livegang (Norbert 29-12): bestaat de set regressiescenario's voor de standaardonderdelen, en wat zit erin? Noem geen onderdelen of aantallen.
-    { titel: 'Bepalen wat je test', tekst: 'Wij werken met uitgebreide regressiescenario’s voor de standaardonderdelen van AFAS, aangevuld met jouw eigen inrichting en koppelingen. Op basis van de risico’s kiezen wij wat deze keer getest moet worden, en wat niet.' },
+    { titel: 'Bepalen wat je test', tekst: 'Wij werken met een uitgebreide standaardset regressiescenario’s, onder andere voor AFAS HR en ERP, aangevuld met jouw eigen inrichting en koppelingen. Op basis van de risico’s kiezen wij wat deze keer getest moet worden, en wat niet.' },
     { titel: 'Regressietesten', tekst: 'Samen met de key-users voeren wij de gekozen scenario’s uit en testen wij of de belangrijkste processen en koppelingen goed blijven werken.' },
     { titel: 'Opvolgen en adviseren', tekst: 'Wij volgen de bevindingen op en geven een advies voor de overgang naar de nieuwe versie.' },
   ],

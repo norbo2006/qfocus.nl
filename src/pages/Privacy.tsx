@@ -77,7 +77,7 @@ export function Privacy() {
         <Blok titel="Met wie wij gegevens delen">
           <p>
             Wij verkopen geen gegevens en delen ze alleen als dat nodig is. De website draait bij Netlify, dat voor ons de
-            hosting verzorgt. Je e-mail komt binnen bij onze e-mailprovider, <Open>naam e-mailprovider</Open>. Met deze partijen
+            hosting verzorgt. Je e-mail komt binnen bij onze e-mailprovider Strato, een hostingbedrijf uit Duitsland. Met deze partijen
             hebben wij afspraken over de bescherming van je gegevens.
           </p>
           <p>
@@ -89,8 +89,7 @@ export function Privacy() {
 
         <Blok titel="Hoe lang wij gegevens bewaren">
           <p>
-            E-mails bewaren wij niet langer dan nodig is om je vraag af te handelen en contact te houden, en uiterlijk{' '}
-            <Open>termijn, bijvoorbeeld twee jaar na het laatste contact</Open>. Leidt je vraag tot een opdracht, dan bewaren
+            E-mails bewaren wij niet langer dan nodig is om je vraag af te handelen. Daarna verwijderen wij ze. Leidt je vraag tot een opdracht, dan bewaren
             wij gegevens zo lang als de wet voorschrijft, zoals de fiscale bewaarplicht van zeven jaar.
           </p>
           <p>
