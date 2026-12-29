@@ -38,9 +38,8 @@ export function Home() {
           <div className="mt-14 grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
             <div>
               <p className="max-w-[600px] text-[20px] text-tekst">
-                Vertrouwen bij gebruikers, teams en organisaties. Dat vraagt om meer dan testen aan het einde. Wij maken
-                risico’s zichtbaar, brengen rust en structuur in complexe trajecten en verbinden mensen, zodat jouw
-                organisatie onderbouwd en met vertrouwen oplevert.
+                Een nieuw systeem raakt mensen, processen en koppelingen. Wij testen vanaf de eerste risico’s tot en met de
+                livegang en daarna, zodat business, IT en leveranciers weten wat er is getest.
               </p>
               <p className="mt-8">
                 <TekstLink href="/aanpak">Zo werken wij</TekstLink>

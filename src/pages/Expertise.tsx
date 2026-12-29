@@ -9,8 +9,8 @@ export function Expertise() {
   return (
     <>
       <PaginaKop
-        titel={<>De juiste expertise. <span className="text-focus">Op het juiste moment.</span></>}
-        inleiding="Van teststrategie tot uitvoering en rapportage. Wij helpen teams risico’s te beheersen, kwaliteit zichtbaar te maken en onderbouwd op te leveren."
+        titel={<>Acht vakgebieden. <span className="text-focus">Eén doel: een gecontroleerde livegang.</span></>}
+        inleiding="Van teststrategie en testcoördinatie tot ketentesten, regressietesten en training. Wij zetten het testen op en houden overzicht tot en met de livegang."
         beeld="expertise-kop"
         alt="Een tester werkt aan een bureau met twee schermen vol testresultaten"
         actie={{ href: '/contact', label: 'Bespreek jouw kwaliteitsvraag' }}

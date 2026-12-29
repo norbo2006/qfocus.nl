@@ -154,7 +154,7 @@ export const aanpak = [
   },
   {
     titel: 'Samen aan de slag',
-    kort: 'Structuur, praktische uitvoering, heldere afspraken en bruikbare feedback.',
+    kort: 'Wij testen mee met key-users, leveranciers en beheer, met heldere afspraken en korte lijnen.',
     lang: 'Wij brengen structuur in het testen en helpen bij de uitvoering, samen met key-users, ontwikkelaars, leveranciers en beheer. Met heldere afspraken, korte lijnen en bruikbare feedback houden wij kwaliteit zichtbaar. Waar het helpt, gebruiken wij AI om grondiger voor te bereiden. Het oordeel blijft mensenwerk.',
   },
   {
