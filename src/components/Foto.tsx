@@ -1,5 +1,5 @@
-// Foto's staan in public/img in meerdere breedtes. De koppen (naam eindigt op -kop) hebben de paarse
-// duotoon van de huisstijl; de overige foto's zijn in kleur. Staande foto's (thema-) gaan tot 1024 px.
+// Foto's staan in public/img in meerdere breedtes. Alle foto's zijn in natuurlijke kleur
+// (keuze Norbert 29-12, geen paarse duotoon meer). Staande foto's (thema-) gaan tot 1024 px.
 export function beeldBronnen(naam: string) {
   const breedtes = naam.startsWith('thema-') ? [480, 800, 1024] : [480, 800, 1024, 1536];
   return {

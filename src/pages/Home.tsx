@@ -50,7 +50,7 @@ export function Home() {
               beeld="home-praktijk"
               alt="Een medewerker werkt met nieuwe software op een laptop terwijl een collega meekijkt"
               sizes="(min-width: 1024px) 600px, 100vw"
-              className="aspect-[3/2] w-full rounded-3xl"
+              className="aspect-[3/2] w-full rounded-3xl lg:order-first"
             />
           </div>
         </Container>
