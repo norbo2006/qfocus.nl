@@ -31,7 +31,7 @@ export type Thema = {
 export const themas: Thema[] = [
   {
     id: 'testmanagement-coordinatie',
-    titel: 'Testmanagement en coördinatie',
+    titel: 'Testmanagement en testcoördinatie',
     tekst: 'Wij beginnen bij de risico’s, zetten het testen op en houden overzicht tot en met de livegang.',
     lang: 'Wij beginnen bij de risico’s, zetten het testen op en houden overzicht tot en met de livegang. Wij brengen projectteam, key-users, leveranciers en beheer bij elkaar en maken zichtbaar wat is getest, welke bevindingen openstaan en welke risico’s overblijven.',
     vakgebieden: ['Testmanagement', 'Testcoördinatie', 'Bevindingenbeheer', 'Kwaliteitsrapportages'],
@@ -49,8 +49,8 @@ export const themas: Thema[] = [
   {
     id: 'software-ketens-testen',
     titel: 'Software en ketens testen',
-    tekst: 'Van functionele testen en ketentesten tot gebruikersacceptatietesten, vaak bij de invoering van AFAS.',
-    lang: 'Wij testen vanuit de gebruiker en over systeemgrenzen heen, vaak bij de invoering van AFAS Profit of een ander ERP-pakket. Van functionele testen en ketentesten tot gebruikersacceptatietesten, en geautomatiseerd waar dat waarde toevoegt.',
+    tekst: 'Acceptatie-, keten- en regressietesten, samen met gebruikers, zodat de software aansluit op de praktijk.',
+    lang: 'Wij testen vanuit de gebruiker en over systeemgrenzen heen, vaak bij AFAS-implementaties en nieuwe releases. Wij betrekken gebruikers vroeg, testen samen met hen de belangrijkste processen en automatiseren waar dat waarde toevoegt, van API tot app.',
     vakgebieden: ['Acceptatie- en ketentesten', 'Testautomatisering'],
     punten: [
       'Functionele testen en gebruikersacceptatietesten, samen met key-users',
@@ -65,15 +65,15 @@ export const themas: Thema[] = [
   {
     id: 'testen-verbeteren-borgen',
     titel: 'Testen verbeteren en borgen',
-    tekst: 'Wij versterken teams, helpen beheer met regressietesten bij nieuwe releases en geven trainingen op basis van TMap.',
-    lang: 'Wij versterken teams, helpen beheer met regressietesten bij nieuwe releases en geven trainingen op basis van TMap. Zo blijft kwaliteit ook na de livegang geborgd, en kan de organisatie het testen zelf vasthouden.',
-    vakgebieden: ['Quality Engineering', 'Training & coaching'],
+    tekst: 'Testprocesverbetering, regressietesten in beheer en trainingen op basis van TMap, zodat ook elke volgende release beheerst live gaat.',
+    lang: 'Wij versterken teams, helpen beheer met regressietesten bij nieuwe releases en geven trainingen op basis van TMap. Met handleidingen en instructiekaarten kunnen gebruikers goed aan de slag. Zo gaat ook elke volgende release beheerst live.',
+    vakgebieden: ['Testprocesverbetering', 'Training & coaching'],
     punten: [
       'Regressietesten in de releasekalender van de beheerorganisatie',
       'User stories en acceptatiecriteria scherp voordat er gebouwd wordt',
       'Testen inpassen in Scrum, DevOps en CI/CD',
       'Trainingen op basis van TMap en maatwerktrainingen, direct toepasbaar',
-      'Handleidingen en instructiemateriaal voor gebruikers en beheer',
+      'Handleidingen en instructiekaarten voor gebruikers en beheer',
       'Coaching van testers, teams en functioneel beheerders',
     ],
     beeld: 'thema-inzicht',
@@ -324,12 +324,12 @@ export const meta: Record<Route, { titel: string; beschrijving: string }> = {
   '/': {
     titel: 'QFocus | Grip op kwaliteit van software en processen',
     beschrijving:
-      'QFocus test software en processen, vaak bij de invoering van AFAS: van risicoanalyse en ketentesten tot regressietesten bij nieuwe releases.',
+      'Een softwareoplossing moet waarde leveren en vertrouwen geven. QFocus test AFAS-implementaties, nieuwe releases en hele ketens, en maakt handleidingen en instructiekaarten.',
   },
   '/expertise': {
     titel: 'Expertise | QFocus',
     beschrijving:
-      'Testmanagement en coördinatie, software en ketens testen, en testen verbeteren en borgen: van teststrategie en ketentesten tot testautomatisering en TMap-trainingen.',
+      'Testmanagement en testcoördinatie, acceptatie-, keten- en regressietesten en testprocesverbetering. Wij brengen structuur in het testen en maken risico’s zichtbaar.',
   },
   '/expertise/praktijkcases': {
     titel: 'Praktijkcases | QFocus',
@@ -344,7 +344,7 @@ export const meta: Record<Route, { titel: string; beschrijving: string }> = {
   '/over-ons': {
     titel: 'Over ons | QFocus',
     beschrijving:
-      'Jarenlange ervaring in softwaretesten in veel domeinen en sectoren, passie voor kwaliteit en de kernwaarden waar QFocus voor staat.',
+      'Sinds 2007 in het testvak, in veel domeinen en sectoren. QFocus wil software die waarde levert en vertrouwen geeft.',
   },
   '/aanpak': {
     titel: 'Onze aanpak | QFocus',

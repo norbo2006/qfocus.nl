@@ -10,7 +10,7 @@ export function Expertise() {
     <>
       <PaginaKop
         titel={<>Expertise in softwaretesten<span className="text-focus">.</span></>}
-        inleiding="Van teststrategie en testcoördinatie tot ketentesten, regressietesten en training. Wij zetten het testen op en houden overzicht tot en met de livegang."
+        inleiding="Wij brengen structuur in het testen, maken risico’s zichtbaar en zorgen dat je met een goed onderbouwd besluit live gaat. En daarna in beheer: bij elke release opnieuw."
         beeld="expertise-kop"
         alt="Een tester werkt aan een bureau met twee schermen vol testresultaten"
         actie={{ href: '/contact', label: 'Bespreek jouw testvraag' }}

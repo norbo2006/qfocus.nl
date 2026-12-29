@@ -9,7 +9,7 @@ export function Contact() {
     <>
       <PaginaKop
         titel={<>Bespreek jouw testvraag<span className="text-focus">.</span></>}
-        inleiding="Wil je meer grip op testen en softwarekwaliteit? Vertel ons waar je tegenaan loopt of waar je meer over wilt weten. Samen verkennen wij hoe QFocus kan helpen."
+        inleiding="Benieuwd wat wij voor jouw project of organisatie kunnen betekenen? Vertel ons waar je tegenaan loopt. Samen verkennen wij hoe QFocus kan helpen."
         beeld="contact-kop"
         alt="Twee mensen in een ontspannen gesprek aan tafel met koffie"
       />

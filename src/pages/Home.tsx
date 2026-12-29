@@ -13,7 +13,7 @@ export function Home() {
         id="hero-titel"
         groot
         titel={<>Grip op kwaliteit van software en processen<span className="text-focus">.</span></>}
-        inleiding="Wij testen waar de risico’s zitten. Van de eerste risicoanalyse tot en met de livegang, vaak bij de invoering van AFAS."
+        inleiding="Een softwareoplossing moet meer doen dan werken. Ze moet waarde leveren en vertrouwen geven. Wij testen AFAS-implementaties, nieuwe releases en hele ketens."
         beeld="home-kop"
         alt="Collega’s bespreken samen een overzicht met grafieken op een groot scherm"
       >
@@ -71,6 +71,10 @@ export function Home() {
             </H2>
             <TekstLink href="/aanpak">Lees over onze aanpak</TekstLink>
           </div>
+          <p className="-mt-6 mb-14 max-w-[760px] text-[19px] text-tekst">
+            Verificatie is nodig, maar het succes zit in de validatie: past de oplossing bij het werkproces en doet ze wat
+            gebruikers nodig hebben? Daarom betrekken wij gebruikers vroeg.
+          </p>
           <ol className="relative grid gap-8 sm:grid-cols-2 sm:gap-10 lg:grid-cols-5 lg:gap-8">
             <span
               aria-hidden="true"

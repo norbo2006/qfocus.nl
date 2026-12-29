@@ -22,7 +22,7 @@ export function Afas() {
     <>
       <PaginaKop
         titel={<>AFAS-implementaties testen<span className="text-focus">.</span></>}
-        inleiding="Wij testen elke AFAS-release met een vaste aanpak, en wij testen de implementatie van een nieuw AFAS, zodat het gecontroleerd live gaat. Niet alleen of AFAS het doet, maar of het hele proces werkt."
+        inleiding="Veel van ons werk draait om AFAS. Wij testen implementaties en nieuwe releases, en maken handleidingen en instructiekaarten waarmee gebruikers goed aan de slag kunnen."
         beeld="afas-kop"
         alt="Een klein projectoverleg waarin iemand een tabel op een laptop laat zien"
         actie={{ href: '/contact', label: 'Bespreek jouw AFAS-traject' }}

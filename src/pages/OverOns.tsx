@@ -12,7 +12,7 @@ export function OverOns() {
     <>
       <PaginaKop
         titel={<>Over ons<span className="text-focus">.</span></>}
-        inleiding="Jarenlange ervaring in softwaretesten, in veel verschillende domeinen en sectoren. En een passie voor kwaliteit: dingen goed doen."
+        inleiding="Sinds 2007 in het testvak, in veel verschillende domeinen en sectoren. Wat ons drijft: software die waarde levert en vertrouwen geeft."
         beeld="over-kop"
         alt="Handen op een laptop naast een notitieboek met een schema"
       />
@@ -56,9 +56,10 @@ export function OverOns() {
             Passie voor <span className="focus-streep">kwaliteit</span>.
           </H2>
           <p className="mt-6 max-w-[760px] text-[20px] text-tekst">
-            Wij houden van ons vak. Goed testen betekent voor ons: begrijpen hoe het werk van de gebruiker eruitziet, de
-            risico’s serieus nemen en pas tevreden zijn als het klopt. Niet alleen of de software het doet, maar of het hele
-            proces werkt.
+            Wij houden van ons vak. Een softwareoplossing moet meer doen dan werken: ze moet waarde leveren en vertrouwen
+            geven. Daarom nemen wij de risico’s serieus, betrekken wij gebruikers vroeg en zijn wij pas tevreden als de
+            oplossing past bij het werkproces. Wij brengen rust en structuur, en zorgen dat business, IT en leveranciers
+            elkaar begrijpen.
           </p>
           <h3 className="mt-16 font-sans text-[16px] font-bold">Waar wij voor staan</h3>
           <ul className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">

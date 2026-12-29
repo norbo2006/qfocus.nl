@@ -10,7 +10,7 @@ export function Aanpak() {
     <>
       <PaginaKop
         titel={<>Zo werken wij<span className="text-focus">.</span></>}
-        inleiding="Wij beginnen bij de risico’s, testen samen met key-users, leveranciers en beheer, en laten zien wat is getest en wat nog openstaat."
+        inleiding="Wij beginnen bij de risico’s, betrekken gebruikers vroeg en testen samen met hen de belangrijkste processen. Zo ga je met een goed onderbouwd besluit live."
         beeld="aanpak-kop"
         alt="Twee mensen bespreken een processchema op een whiteboard"
         actie={{ href: '/contact', label: 'Bespreek jouw testvraag' }}
@@ -22,26 +22,26 @@ export function Aanpak() {
           <div className="grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
             <div>
               <H2 id="oplossing-titel" className="text-[clamp(32px,3.6vw,48px)]">
-                Wij testen niet alleen de software, maar of de <span className="focus-streep">oplossing</span> werkt.
+                Het succes zit in de <span className="focus-streep">validatie</span>.
               </H2>
             </div>
             <div>
               <dl className="grid gap-6 sm:grid-cols-2">
                 <div className="rounded-3xl bg-white p-8">
                   <dt className="font-display text-[24px] leading-tight font-extrabold text-navy">Is het goed gebouwd?</dt>
-                  <dd className="mt-3 text-tekst">Doet de software wat er is afgesproken? Dat noemen testers verificatie.</dd>
+                  <dd className="mt-3 text-tekst">Doet de software wat er is afgesproken? Die verificatie is nodig.</dd>
                 </div>
                 <div className="rounded-3xl bg-white p-8">
                   <dt className="font-display text-[24px] leading-tight font-extrabold text-navy">Is het de juiste oplossing?</dt>
                   <dd className="mt-3 text-tekst">
-                    Werken software, werkproces en mensen samen, zodat het oplevert wat nodig is? Dat is validatie.
+                    Past de oplossing bij het werkproces en doet ze wat gebruikers nodig hebben? Dat is validatie.
                   </dd>
                 </div>
               </dl>
               <p className="mt-8 max-w-[680px] text-[19px] text-tekst">
-                Goede software in een werkproces dat niet klopt, levert nog steeds niets op. Daarom testen wij met key-users
-                aan de hand van hun echte werk, en kijken wij bij de livegang ook naar het proces, de instructie en de
-                gebruikers.
+                Software levert pas waarde als mensen er echt mee gaan werken, of dat nu medewerkers, klanten of consumenten
+                zijn. Daarom betrekken wij gebruikers vroeg, testen samen met hen de belangrijkste processen en zorgen dat de
+                software aansluit op de praktijk.
               </p>
             </div>
           </div>
@@ -52,8 +52,8 @@ export function Aanpak() {
           In vijf stappen van risico’s tot <span className="focus-streep">beheer</span>.
         </H2>
         <p className="mt-6 max-w-[720px] text-[20px] text-tekst">
-          Elke organisatie is anders, dus wij passen de stappen aan op jouw project. De volgorde blijft gelijk: eerst weten
-          waar de risico’s zitten, dan gericht testen en onderbouwd live.
+          Onze aanpak is gestructureerd en praktisch. Wij beginnen bij de risico’s, werken samen met business, IT en beheer,
+          en rapporteren zo dat iedereen begrijpt waar de software staat.
         </p>
         <ol className="mt-16 border-t-[3px] border-navy">
           {aanpak.map((a, i) => (
