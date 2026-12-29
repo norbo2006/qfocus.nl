@@ -12,7 +12,7 @@
 #  - zet caching uit (Cache-Control: no-store), zodat je na een wijziging meteen de nieuwe versie ziet.
 #
 # Gebruik zelf (meestal niet nodig):
-#   powershell -NoProfile -ExecutionPolicy Bypass -File tools\test-lokaal.ps1 -Naam "QFocus website" -Map "dist" -Poort 8810
+#   powershell -NoProfile -ExecutionPolicy Bypass -File tools\test-lokaal.ps1 -Naam "QFocus website" -Map "dist" -Poort 8812
 
 param(
   [string]$Naam = 'KidsTrainer-app',
@@ -135,7 +135,8 @@ function Zoek([string]$pad) {
   $vol = [System.IO.Path]::GetFullPath($kandidaat)
   if (-not ($vol -eq $root -or $vol.StartsWith($root + [System.IO.Path]::DirectorySeparatorChar, [System.StringComparison]::OrdinalIgnoreCase))) { return @(404, $null, $null) }
   if (Test-Path -LiteralPath $vol -PathType Container) {
-    if ($relatief -and -not $pad.EndsWith('/')) { return @(301, $null, $pad + '/') }
+    # Geen doorverwijzing naar het pad met '/': de browser kan een oude (kapotte) doorverwijzing
+    # onthouden. We serveren index.html meteen; de site gebruikt alleen absolute paden.
     $index = Join-Path $vol 'index.html'
     $relIndex = (($relatief.TrimEnd('/') + '/index.html').TrimStart('/'))
     if ((Test-Path -LiteralPath $index -PathType Leaf) -and (Is-Publiek $relIndex)) { return @(200, $index, $null) }
@@ -325,6 +326,16 @@ function Behandel($client, [string]$verzoek) {
 }
 
 # ---- Server starten (alleen bereikbaar vanaf deze computer)
+# Oude QFocus-testserver (poort 8810, van een eerdere versie) netjes stoppen, zodat die niet in de weg zit.
+if ($Naam -eq 'QFocus website' -and (Get-Command Get-NetTCPConnection -ErrorAction SilentlyContinue)) {
+  foreach ($c in @(Get-NetTCPConnection -LocalPort 8810 -State Listen -ErrorAction SilentlyContinue)) {
+    $proc = Get-CimInstance Win32_Process -Filter ('ProcessId=' + $c.OwningProcess)
+    if ($proc -and $proc.CommandLine -like '*test-lokaal.ps1*') {
+      Schrijf '  Oude testserver op poort 8810 gevonden en gestopt.'
+      Stop-Process -Id $c.OwningProcess -Force -ErrorAction SilentlyContinue
+    }
+  }
+}
 $listener = New-Object System.Net.Sockets.TcpListener([System.Net.IPAddress]::Loopback, $Poort)
 try {
   $listener.Start()

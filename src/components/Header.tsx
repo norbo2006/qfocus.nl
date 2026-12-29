@@ -1,0 +1,73 @@
+import { useEffect, useState } from 'react';
+import { navigatie, type Route } from '../content/site';
+
+export function Logo({ variant }: { variant: 'kleur' | 'rood-wit' }) {
+  const src = variant === 'kleur' ? '/img/qfocus-logo.svg' : '/img/qfocus-logo-rood-wit.svg';
+  return <img src={src} alt="QFocus" width={270} height={62} className="block h-8 w-auto md:h-9" />;
+}
+
+export function Header({ route }: { route: Route }) {
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    if (!open) return;
+    const sluit = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
+    window.addEventListener('keydown', sluit);
+    return () => window.removeEventListener('keydown', sluit);
+  }, [open]);
+
+  const links = [...navigatie, { label: 'Contact', href: '/contact', route: '/contact' as Route }];
+
+  return (
+    <header className="relative z-20 bg-navy text-white">
+      <div className="mx-auto flex max-w-[1280px] min-[2200px]:max-w-[1440px] items-center justify-between gap-6 px-6 py-6 md:px-12 lg:px-16">
+        <a href="/" aria-label="QFocus, naar de homepage" className="shrink-0">
+          <Logo variant="rood-wit" />
+        </a>
+        <nav aria-label="Hoofdnavigatie" className="hidden items-center gap-9 text-[17px] font-semibold md:flex">
+          {navigatie.map((l) => (
+            <a
+              key={l.href}
+              href={l.href}
+              aria-current={l.route && (route === l.route || route.startsWith(l.route + '/')) ? 'page' : undefined}
+              className="decoration-focus decoration-2 underline-offset-8 hover:underline aria-[current=page]:underline"
+            >
+              {l.label}
+            </a>
+          ))}
+          <a
+            href="/contact"
+            aria-current={route === '/contact' ? 'page' : undefined}
+            className="inline-flex min-h-11 items-center rounded-xl bg-focus px-5 text-[19px] font-bold transition-colors hover:bg-focus-donker"
+          >
+            Contact
+          </a>
+        </nav>
+        <button
+          type="button"
+          className="min-h-11 rounded-xl border border-navy-lijn px-4 text-[17px] font-semibold md:hidden"
+          aria-expanded={open}
+          aria-controls="mobiel-menu"
+          onClick={() => setOpen(!open)}
+        >
+          {open ? 'Sluiten' : 'Menu'}
+        </button>
+      </div>
+      {open && (
+        <nav id="mobiel-menu" aria-label="Mobiele navigatie" className="border-t border-navy-lijn px-6 pb-6 md:hidden">
+          {links.map((l) => (
+            <a
+              key={l.href}
+              href={l.href}
+              aria-current={l.route && (route === l.route || route.startsWith(l.route + '/')) ? 'page' : undefined}
+              onClick={() => setOpen(false)}
+              className="block border-b border-navy-lijn py-4 font-display text-[26px] font-extrabold aria-[current=page]:text-focus"
+            >
+              {l.label}
+            </a>
+          ))}
+        </nav>
+      )}
+    </header>
+  );
+}
