@@ -57,7 +57,7 @@ export function Afas() {
           ))}
         </div>
         <p className="mt-14">
-          <TekstLink href="/expertise">Bekijk al onze vakgebieden</TekstLink>
+          <TekstLink href="/expertise">Bekijk onze expertise</TekstLink>
         </p>
       </Container>
       <Praktijkvoorbeelden titel="AFAS-trajecten uit de praktijk." />
