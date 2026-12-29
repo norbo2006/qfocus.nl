@@ -154,6 +154,7 @@ export const praktijkvoorbeelden = [
     logo: '/img/klanten/asito.svg',
     sector: 'Schoonmaak en facilitaire dienstverlening',
     titel: 'Een nieuw IT-landschap, gecontroleerd live',
+    kort: 'Asito verving SAP door een nieuw IT-landschap met onder andere AFAS Profit. Wij zetten het testtraject op en coördineerden de testen. Het landschap ging in januari 2025 gecontroleerd live, en sindsdien testen wij elke AFAS-release.',
     tekst:
       'Asito verving SAP door een nieuw IT-landschap met onder andere AFAS Profit, ORTEC en Dynamics CRM. Wij zetten het testtraject op en coördineerden de functionele, keten- en acceptatietesten. Het landschap ging in januari 2025 gecontroleerd live. Sindsdien testen wij bij elke AFAS-release of AFAS en de koppelingen goed blijven werken.',
   },
@@ -162,6 +163,7 @@ export const praktijkvoorbeelden = [
     logo: '/img/klanten/flynth.png',
     sector: 'Adviseurs en accountants',
     titel: 'Een klantportaal op AFAS OutSite',
+    kort: 'Flynth bouwde een klantportaal op AFAS OutSite. Wij coördineerden de testen, met acceptatietesten op meerdere vestigingen in Nederland. Het portaal staat live.',
     tekst:
       'Voor het klantportaal van Flynth coördineerden en voerden wij de functionele, regressie-, keten- en gebruikersacceptatietesten uit, in een Agile-werkwijze. De acceptatietesten liepen op meerdere vestigingen in Nederland. Het portaal staat live.',
   },
@@ -170,6 +172,7 @@ export const praktijkvoorbeelden = [
     logo: '/img/klanten/a2-gemeenten.svg',
     sector: 'Overheid',
     titel: 'HR-processen uniform en digitaal',
+    kort: 'De A2-gemeenten voerden AFAS Profit in voor uniforme, digitale HR-processen. Wij waren testcoördinator en voorzitter van de werkgroep Test & Acceptatie. Het resultaat: een gedragen testaanpak, en de gemeenten zijn live met AFAS.',
     tekst:
       'De A2-gemeenten voerden AFAS Profit in om hun HR-processen te uniformeren en te digitaliseren. Wij waren testcoördinator en voorzitter van de werkgroep Test & Acceptatie. Het resultaat: een gedragen testaanpak, en de gemeenten zijn live met AFAS.',
   },
