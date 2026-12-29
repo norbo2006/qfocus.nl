@@ -1,62 +1,39 @@
-import { praktijk, praktijkvoorbeelden } from '../content/site';
-import { Container, H2 } from './Kop';
+import { praktijkvoorbeelden } from '../content/site';
+import { Container, SectieKop } from './Kop';
 import { TekstLink } from './Knop';
 
 // Korte praktijkvoorbeelden met het officiële logo van de opdrachtgever (bron: public/img/klanten/BRONNEN.txt).
-// Logo's niet bewerken of vervormen, en alleen op een witte achtergrond tonen.
-// kort: korte tekst per klant (homepage). sectoren: één regel met sectoren onder de kaarten.
-export function Praktijkvoorbeelden({
-  titel = 'Uit de praktijk.',
-  kort = false,
-  sectoren = false,
-}: {
-  titel?: string;
-  kort?: boolean;
-  sectoren?: boolean;
-}) {
+// Logo's niet bewerken of vervormen, alleen op wit. toonLogo in site.ts zet een logo uit.
+export function Praktijkvoorbeelden({ titel = 'Uit de praktijk.', nummer }: { titel?: string; nummer?: string }) {
   return (
     <section aria-labelledby="praktijkvoorbeelden-titel">
-      <Container className={kort ? 'py-20 md:py-28' : 'pb-20 md:pb-28'}>
-        <H2 className="max-w-[900px] text-[clamp(32px,3.6vw,48px)]">
-          <span id="praktijkvoorbeelden-titel">{titel}</span>
-        </H2>
-        {kort && (
-          <div className="mt-5 flex flex-wrap items-baseline gap-x-8 gap-y-3">
-            <p className="max-w-[640px] text-tekst">
-              Een rode draad in deze trajecten: AFAS. In alle drie gebruikten wij{' '}
-              <a href="/expertise/afas#testaanpak" className="focus-streep text-navy">
-                onze testaanpak voor AFAS
-              </a>
-              , en alle drie zijn live.
-            </p>
-            <TekstLink href="/expertise/praktijkcases">Bekijk de praktijkcases</TekstLink>
-          </div>
-        )}
-        <ul className="mt-12 grid gap-8 lg:grid-cols-3">
+      <Container className="py-20 md:py-28">
+        <SectieKop
+          nummer={nummer}
+          label="Praktijk"
+          id="praktijkvoorbeelden-titel"
+          titel={titel}
+          rechts={<TekstLink href="/expertise/praktijkcases">Alle praktijkcases</TekstLink>}
+        />
+        <ul className="mt-14 grid gap-12 md:grid-cols-3 md:gap-10">
           {praktijkvoorbeelden.map((p) => (
-            <li key={p.klant} className="flex flex-col rounded-3xl border border-lijn bg-white p-6 md:p-8">
-              <div className="flex h-20 items-center">
+            <li key={p.klant} className="flex flex-col border-t border-navy pt-6">
+              <div className="flex h-14 items-center">
                 {p.toonLogo ? (
-                  <img src={p.logo} alt={p.klant} loading="lazy" className="max-h-full w-auto max-w-[220px] object-contain" />
+                  <img src={p.logo} alt={p.klant} loading="lazy" className={`w-auto object-contain ${p.klant === 'A2-gemeenten' ? 'h-14' : 'h-9'}`} />
                 ) : (
-                  <span className="font-display text-[26px] font-extrabold text-navy">{p.klant}</span>
+                  <span className="font-display text-[26px] font-extrabold">{p.klant}</span>
                 )}
               </div>
-              <p className="mt-2 text-[16px] text-tekst">{p.sector}</p>
-              <h3 className="mt-6 border-t-[3px] border-focus pt-5 text-[24px] leading-tight">{p.titel}</h3>
-              <p className="mt-3 text-[17px] text-tekst">{kort ? p.kort : p.tekst}</p>
+              <p className="mt-4 text-[15px] font-bold tracking-[0.06em] text-tekst uppercase">{p.sector}</p>
+              <h3 className="mt-3 text-[26px] leading-tight">{p.titel}</h3>
+              <p className="mt-3 text-[17px] text-tekst">{p.kort}</p>
               <p className="mt-auto pt-6">
                 <TekstLink href={`/expertise/praktijkcases#${p.id}`}>Lees de case</TekstLink>
               </p>
             </li>
           ))}
         </ul>
-        {sectoren && (
-          <p className="mt-10 max-w-[900px] text-tekst">
-            <span className="font-semibold text-navy">Ervaring in onder meer: </span>
-            {praktijk.sectoren.charAt(0).toLowerCase() + praktijk.sectoren.slice(1)}
-          </p>
-        )}
       </Container>
     </section>
   );

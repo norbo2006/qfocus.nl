@@ -1,43 +1,57 @@
 import { contact } from '../content/site';
 import { Container } from '../components/Kop';
 import { PaginaKop } from '../components/PaginaKop';
+import { Foto } from '../components/Foto';
 
-// Contact zonder formulier: mail en LinkedIn. Onder de bovenkant een wit vlak, net als op de andere pagina's,
-// zodat de donkerblauwe bovenkant niet direct overloopt in de donkerblauwe footer.
+// Contact zonder formulier: mail en LinkedIn.
 export function Contact() {
   return (
     <>
       <PaginaKop
-        titel={<>Bespreek jouw testvraag<span className="text-focus">.</span></>}
+        label="Contact"
+        titel={<>Plan een kennismaking<span className="text-focus">.</span></>}
         inleiding="Benieuwd wat wij voor jouw project of organisatie kunnen betekenen? Vertel ons waar je tegenaan loopt. Samen verkennen wij hoe QFocus kan helpen."
-        beeld="contact-kop"
-        alt="Twee mensen in een ontspannen gesprek aan tafel met koffie"
       />
-      <Container className="py-20 md:py-28">
-        <div className="grid gap-6 md:grid-cols-3">
-          <div className="rounded-3xl border border-lijn bg-white p-8 md:col-span-2 md:p-10">
-            <h2 className="font-sans text-[16px] font-bold text-tekst">Mail ons</h2>
+      <Container className="pb-20 md:pb-28">
+        <div className="grid gap-12 border-t-4 border-navy pt-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-7">
+            <p className="text-[14px] font-bold tracking-[0.14em] text-navy uppercase">Mail ons</p>
             <a
               href={`mailto:${contact.email}`}
-              className="focus-streep mt-3 inline-block font-display text-[clamp(30px,3.6vw,48px)] font-extrabold break-all text-navy hover:text-focus-donker"
+              className="focus-streep mt-4 inline-block font-display text-[clamp(36px,5vw,72px)] leading-none font-extrabold tracking-[-0.03em] break-all text-navy hover:text-focus-donker"
             >
               {contact.email}
             </a>
-            <p className="mt-4 max-w-[520px] text-tekst">Vertel kort waar je tegenaan loopt, dan nemen wij contact met je op.</p>
+            <p className="mt-6 max-w-[520px] text-[19px] text-tekst">
+              Vertel kort waar je tegenaan loopt, dan nemen wij contact met je op.
+            </p>
+            <dl className="mt-12 grid gap-8 border-t border-lijn pt-8 sm:grid-cols-2">
+              <div>
+                <dt className="text-[14px] font-bold tracking-[0.14em] text-navy uppercase">Volg ons</dt>
+                <dd className="mt-3">
+                  <a href={contact.linkedin} rel="noopener" className="focus-streep text-[19px] font-semibold text-navy hover:text-focus-donker">
+                    QFocus op LinkedIn
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <dt className="text-[14px] font-bold tracking-[0.14em] text-navy uppercase">Gegevens</dt>
+                <dd className="mt-3 text-[17px] text-tekst">
+                  QFocus B.V.
+                  <br />
+                  KvK {contact.kvk}
+                </dd>
+              </div>
+            </dl>
           </div>
-          <div className="rounded-3xl bg-vlak p-8 md:p-10">
-            <h2 className="font-sans text-[16px] font-bold text-tekst">Volg ons</h2>
-            <p className="mt-3">
-              <a href={contact.linkedin} rel="noopener" className="focus-streep text-[20px] font-semibold text-navy">
-                QFocus op LinkedIn
-              </a>
-            </p>
-            <h2 className="mt-8 font-sans text-[16px] font-bold text-tekst">Gegevens</h2>
-            <p className="mt-3 text-tekst">
-              QFocus B.V.
-              <br />
-              KvK {contact.kvk}
-            </p>
+          <div className="lg:col-span-5">
+            <Foto
+              beeld="contact-kop"
+              alt="Twee mensen in een ontspannen gesprek aan tafel met koffie"
+              prioriteit
+              sizes="(min-width: 1024px) 460px, 100vw"
+              className="aspect-[4/3] w-full rounded-2xl lg:aspect-[4/5]"
+            />
           </div>
         </div>
       </Container>

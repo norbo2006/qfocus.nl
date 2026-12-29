@@ -5,6 +5,7 @@ const menu = [
   { label: 'Home', href: '/' },
   { label: 'Aanpak', href: '/aanpak' },
   { label: 'Expertise', href: '/expertise' },
+  { label: 'Praktijk', href: '/expertise/praktijkcases' },
   { label: 'Over ons', href: '/over-ons' },
   { label: 'Contact', href: '/contact' },
 ];
