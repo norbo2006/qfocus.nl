@@ -1,11 +1,10 @@
-import { contact, vakgebieden } from '../content/site';
+import { contact, themas } from '../content/site';
 import { Logo } from './Header';
 
 const menu = [
   { label: 'Home', href: '/' },
-  { label: 'Expertise', href: '/expertise' },
-  { label: 'AFAS-implementaties', href: '/expertise/afas' },
   { label: 'Aanpak', href: '/aanpak' },
+  { label: 'Expertise', href: '/expertise' },
   { label: 'Over ons', href: '/over-ons' },
   { label: 'Contact', href: '/contact' },
 ];
@@ -17,9 +16,9 @@ export function Footer() {
         <div>
           <Logo variant="rood-wit" />
           <p className="mt-5 font-display text-[22px] leading-snug font-light text-white">
-            Focus op kwaliteit.
+            Grip op kwaliteit van software en processen.
             <br />
-            Ruimte voor vooruitgang.
+            Wij testen waar de risico’s zitten.
           </p>
         </div>
         <nav aria-label="Footermenu">
@@ -35,11 +34,14 @@ export function Footer() {
         <nav aria-label="Expertise">
           <h2 className="mb-3 font-sans text-[16px] font-bold text-white">Expertise</h2>
           <ul className="space-y-2">
-            {vakgebieden.map((v) => (
-              <li key={v.id}>
-                <a href={`/expertise#${v.id}`} className="hover:text-white hover:underline">{v.titel}</a>
+            {themas.map((t) => (
+              <li key={t.id}>
+                <a href={`/expertise#${t.id}`} className="hover:text-white hover:underline">{t.titel}</a>
               </li>
             ))}
+            <li>
+              <a href="/expertise/afas" className="hover:text-white hover:underline">AFAS-implementaties testen</a>
+            </li>
           </ul>
         </nav>
         <div>
@@ -54,11 +56,13 @@ export function Footer() {
           </p>
         </div>
       </div>
-      <div className="mx-auto max-w-[1280px] min-[2200px]:max-w-[1440px] border-t border-navy-lijn px-6 py-6 text-[15px] md:px-12 lg:px-16">
-        © {new Date().getFullYear()} QFocus B.V. · KvK {contact.kvk}{' · '}
-        <a href="/privacy" className="hover:text-white hover:underline">
-          Privacyverklaring
-        </a>
+      <div className="mx-auto max-w-[1280px] px-6 text-[15px] md:px-12 lg:px-16 min-[2200px]:max-w-[1440px]">
+        <div className="border-t border-navy-lijn py-6">
+          © {new Date().getFullYear()} QFocus B.V. · KvK {contact.kvk}{' · '}
+          <a href="/privacy" className="hover:text-white hover:underline">
+            Privacyverklaring
+          </a>
+        </div>
       </div>
     </footer>
   );

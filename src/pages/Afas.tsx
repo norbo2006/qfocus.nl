@@ -20,7 +20,7 @@ export function Afas() {
         <div className="flex flex-wrap gap-x-16 gap-y-10">
           <div className="min-w-0 flex-[1_1_420px]">
             <H2 className="max-w-[620px]">
-              Grip op de <span className="focus-streep">invoering</span>.
+              Wat wij testen bij een <span className="focus-streep">AFAS-invoering</span>.
             </H2>
             <p className="mt-6 max-w-[560px] text-[20px] text-tekst">
               Een nieuw AFAS raakt HR, salaris, financiën en de systemen eromheen. Wij brengen structuur in het testen, zodat

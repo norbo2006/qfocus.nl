@@ -10,7 +10,7 @@ export function ExpertiseThemas() {
           <Foto beeld={t.beeld} alt="" sizes="(min-width: 768px) 420px, 100vw" className="aspect-[4/3] w-full" />
           <div className="p-8">
             <h3 className="text-[28px] leading-tight">
-              <a href={`/expertise#${t.anker}`} className="hover:text-focus-donker">
+              <a href={`/expertise#${t.id}`} className="hover:text-focus-donker">
                 {t.titel}
               </a>
             </h3>

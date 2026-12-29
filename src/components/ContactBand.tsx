@@ -9,7 +9,7 @@ export function ContactBand({ titel, tekst }: { titel: string; tekst: string }) 
           <H2 className="text-[clamp(32px,3.6vw,48px)]">{titel}</H2>
           <p className="mt-4 max-w-[560px] text-tekst">{tekst}</p>
         </div>
-        <Knop href="/contact">Neem contact op</Knop>
+        <Knop href="/contact">Plan een kennismaking</Knop>
       </Container>
     </section>
   );

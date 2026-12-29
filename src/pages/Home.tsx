@@ -27,13 +27,43 @@ export function Home() {
         </div>
       </PaginaKop>
 
+      <section aria-labelledby="aanpak-titel">
+        <Container className="py-24 md:py-32">
+          <div className="mb-16 flex flex-wrap items-end justify-between gap-12">
+            <H2 className="flex-[1_1_560px]">
+              <span id="aanpak-titel">
+                Zo werken wij, in vijf <span className="focus-streep">stappen</span>.
+              </span>
+            </H2>
+            <TekstLink href="/aanpak">Lees over onze aanpak</TekstLink>
+          </div>
+          <ol className="relative grid gap-10 sm:grid-cols-2 lg:grid-cols-5 lg:gap-8">
+            <span
+              aria-hidden="true"
+              className="absolute top-[11px] right-0 left-0 hidden h-[2px] bg-[linear-gradient(90deg,#2E2A54_0%,#2E2A54_60%,#E7411B_100%)] lg:block"
+            />
+            {aanpak.map((a, i) => (
+              <li key={a.titel} className="relative">
+                <span
+                  aria-hidden="true"
+                  className={`relative block size-6 rounded-md border-[3px] bg-white ${i === aanpak.length - 1 ? 'border-focus' : 'border-navy'}`}
+                />
+                <p className="mt-6 text-[15px] font-bold tracking-wide text-tekst">Stap {i + 1}</p>
+                <h3 className="mt-1 text-[24px] leading-tight">{a.titel}</h3>
+                <p className="mt-3 text-[16px] text-tekst">{a.kort}</p>
+              </li>
+            ))}
+          </ol>
+        </Container>
+      </section>
+
       <section id="visie" aria-labelledby="visie-titel">
-        <Container className="py-24 md:py-36">
+        <Container className="border-t border-lijn py-24 md:py-36">
           <h2
             id="visie-titel"
             className="max-w-[1100px] text-[clamp(40px,6vw,88px)] leading-none tracking-[-0.035em]"
           >
-            Software moet meer doen dan werken. Het moet <span className="focus-streep">vertrouwen</span> geven.
+            Nieuwe systemen <span className="focus-streep">gecontroleerd live</span>, en daarna goed houden.
           </h2>
           <div className="mt-14 grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
             <div>
@@ -42,7 +72,7 @@ export function Home() {
                 livegang en daarna, zodat business, IT en leveranciers weten wat er is getest.
               </p>
               <p className="mt-8">
-                <TekstLink href="/aanpak">Zo werken wij</TekstLink>
+                <TekstLink href="/over-ons">Meer over ons</TekstLink>
               </p>
             </div>
             <Foto
@@ -63,7 +93,7 @@ export function Home() {
           <ExpertiseThemas />
           <p className="mt-10">
             <TekstLink href="/expertise">
-              Bekijk alle acht vakgebieden
+              Bekijk onze expertise
             </TekstLink>
           </p>
         </Container>
@@ -93,36 +123,9 @@ export function Home() {
 
       <AfasBlok />
 
-      <section aria-labelledby="aanpak-titel">
-        <Container className="py-24 md:py-36">
-          <div className="mb-16 flex flex-wrap items-end justify-between gap-12">
-            <H2 className="flex-[1_1_560px]">
-              <span id="aanpak-titel">Focus op risico’s. Inzicht in kwaliteit.</span>
-            </H2>
-            <TekstLink href="/aanpak">Lees over onze aanpak</TekstLink>
-          </div>
-          <ol className="relative grid gap-12 md:grid-cols-3 md:gap-8">
-            <span
-              aria-hidden="true"
-              className="absolute top-[11px] right-0 left-0 hidden h-[2px] bg-[linear-gradient(90deg,#2E2A54_0%,#2E2A54_55%,#E7411B_100%)] md:block"
-            />
-            {aanpak.map((a, i) => (
-              <li key={a.titel} className="relative">
-                <span
-                  aria-hidden="true"
-                  className={`relative block size-6 rounded-md border-[3px] bg-white ${i === aanpak.length - 1 ? 'border-focus' : 'border-navy'}`}
-                />
-                <p className="mt-6 text-[15px] font-bold tracking-wide text-tekst">Stap {i + 1}</p>
-                <h3 className="mt-1 text-[28px] leading-tight">{a.titel}</h3>
-                <p className="mt-3 max-w-[360px] text-[17px] text-tekst">{a.kort}</p>
-              </li>
-            ))}
-          </ol>
-        </Container>
-      </section>
 
       <ContactBand
-        titel="Meer vertrouwen in jouw software?"
+        titel="Een testvraag of een AFAS-traject?"
         tekst="Wij denken graag mee over jouw kwaliteitsvraag. Een goed gesprek is de eerste stap."
       />
     </>

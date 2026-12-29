@@ -10,157 +10,121 @@ export const contact = {
 export type Route = '/' | '/expertise' | '/expertise/afas' | '/aanpak' | '/over-ons' | '/contact' | '/privacy';
 
 export const navigatie: { label: string; href: string; route?: Route }[] = [
-  { label: 'Expertise', href: '/expertise', route: '/expertise' },
   { label: 'Aanpak', href: '/aanpak', route: '/aanpak' },
+  { label: 'Expertise', href: '/expertise', route: '/expertise' },
   { label: 'Over ons', href: '/over-ons', route: '/over-ons' },
 ];
 
-export type Vakgebied = {
+// Drie thema's (Norbert 29-12: acht vakgebieden was te veel). De oude vakgebieden staan per thema als
+// "vakgebieden" en in de punten, zodat er geen inhoud of zoekterm verloren gaat.
+export type Thema = {
   id: string;
   titel: string;
   tekst: string;
-  werkzaamheden: string[];
-};
-
-export const vakgebieden: Vakgebied[] = [
-  {
-    id: 'testmanagement',
-    titel: 'Testmanagement',
-    tekst:
-      'Van risico naar richting. Wij verbinden kwaliteitsdoelen aan een heldere teststrategie en zorgen dat iedereen weet wat er getest wordt, waarom en wanneer.',
-    werkzaamheden: [
-      'Productrisicoanalyse en teststrategie, samen met de stakeholders',
-      'Scope, planning en kwaliteitscriteria afstemmen',
-      'Onderbouwde besluitvorming over de oplevering',
-    ],
-  },
-  {
-    id: 'testcoordinatie',
-    titel: 'Testcoördinatie',
-    tekst:
-      'Overzicht in de uitvoering. Wij brengen projectteams, key-users, leveranciers en beheer bij elkaar en houden de planning en afhankelijkheden in de hand.',
-    werkzaamheden: [
-      'Testplannen en testscripts opstellen en afstemmen',
-      'Werkgroepen voor test en acceptatie leiden',
-      'Voortgang bewaken en knelpunten opvolgen',
-    ],
-  },
-  {
-    id: 'bevindingenbeheer',
-    titel: 'Bevindingenbeheer',
-    tekst:
-      'Wij richten bevindingenbeheer in en begeleiden de registratie, classificatie, prioritering en opvolging. Met duidelijke afspraken over eigenaarschap, herstel en hertesten houden wij overzicht tot en met de afhandeling. Zo weet iedereen welke bevindingen ertoe doen en wie aan zet is.',
-    werkzaamheden: [
-      'Registratie en classificatie helder inrichten, in de tooling die er al is',
-      'Prioriteit, eigenaarschap en status zichtbaar maken',
-      'Herstel, hertesten en afsluiting opvolgen',
-    ],
-  },
-  {
-    id: 'kwaliteitsrapportages',
-    titel: 'Kwaliteitsrapportages',
-    tekst:
-      'Wij vertalen testresultaten en bevindingen naar heldere rapportages over voortgang, ernst en status. Zo krijgen teams en stakeholders inzicht in openstaande risico’s en een onderbouwde basis voor de opleverbeslissing.',
-    werkzaamheden: [
-      'Testdekking, uitvoering en voortgang rapporteren',
-      'Bevindingen naar ernst, prioriteit en status tonen',
-      'Resterende risico’s duiden voor de opleverbeslissing',
-    ],
-  },
-  {
-    id: 'acceptatie-ketentesten',
-    titel: 'Acceptatie- en ketentesten',
-    tekst:
-      'Zekerheid over het geheel. Wij testen vanuit de gebruiker en over systeemgrenzen heen, bijvoorbeeld bij de invoering van AFAS Profit of een ander ERP-pakket, en blijven dat doen na de livegang.',
-    werkzaamheden: [
-      'Gebruikersacceptatietesten samen met key-users',
-      'Koppelingen en gegevensstromen tussen systemen controleren',
-      'Keten- en regressietests in de releasekalender van de beheerorganisatie',
-    ],
-  },
-  {
-    id: 'testautomatisering',
-    titel: 'Testautomatisering',
-    tekst:
-      'Sneller feedback, meer vertrouwen. Wij automatiseren waar het waarde toevoegt, voor web, API en mobiele apps, en bouwen regressietests die het team zelf kan onderhouden. Slimme hulpmiddelen, waaronder AI, helpen ons daarbij.',
-    werkzaamheden: [
-      'Waardevolle tests selecteren voor automatisering',
-      'Behaviour Driven Development en API-tests opzetten',
-      'Een stabiele regressieset die meedraait in de pijplijn',
-    ],
-  },
-  {
-    id: 'quality-engineering',
-    titel: 'Quality Engineering',
-    tekst:
-      'Kwaliteit vanaf het begin. Wij verankeren kwaliteit in het hele ontwikkelproces: van heldere user stories met acceptatiecriteria tot snelle feedback binnen agile teams.',
-    werkzaamheden: [
-      'User stories en acceptatiecriteria scherp krijgen voordat er gebouwd wordt',
-      'Testen inpassen in Scrum, DevOps en CI/CD',
-      'Samenwerking tussen business, ontwikkeling en beheer verbeteren',
-    ],
-  },
-  {
-    id: 'training-coaching',
-    titel: 'Training & coaching',
-    tekst:
-      'Sterkere teams, blijvend resultaat. Wij geven praktijkgerichte trainingen in gestructureerd testen en coachen teams en functioneel beheerders, zodat kwaliteit ook na ons vertrek geborgd blijft.',
-    werkzaamheden: [
-      'Trainingen op basis van TMap en maatwerktrainingen, direct toepasbaar',
-      'Handleidingen en instructiemateriaal voor gebruikers en beheer',
-      'Coaching van testers, teams en functioneel beheerders',
-      'Een generieke testaanpak die de organisatie zelf kan vasthouden',
-    ],
-  },
-];
-
-export type Thema = {
-  titel: string;
-  tekst: string;
+  lang: string;
   vakgebieden: string[];
-  anker: string;
+  punten: string[];
   beeld: string;
+  icoon: string;
 };
 
 export const themas: Thema[] = [
   {
+    id: 'testmanagement-coordinatie',
     titel: 'Testmanagement en coördinatie',
     tekst: 'Wij beginnen bij de risico’s, zetten het testen op en houden overzicht tot en met de livegang.',
+    lang: 'Wij beginnen bij de risico’s, zetten het testen op en houden overzicht tot en met de livegang. Wij brengen projectteam, key-users, leveranciers en beheer bij elkaar en maken zichtbaar wat is getest, welke bevindingen openstaan en welke risico’s overblijven.',
     vakgebieden: ['Testmanagement', 'Testcoördinatie', 'Bevindingenbeheer', 'Kwaliteitsrapportages'],
-    anker: 'testmanagement',
+    punten: [
+      'Productrisicoanalyse en teststrategie, samen met de stakeholders',
+      'Testplan, planning en kwaliteitscriteria afstemmen',
+      'Werkgroepen voor test en acceptatie leiden en de voortgang bewaken',
+      'Bevindingenbeheer: registratie, prioriteit, eigenaarschap, herstel en hertesten',
+      'Rapportages over testdekking, voortgang en resterende risico’s',
+      'Een onderbouwd besluit over de livegang',
+    ],
     beeld: 'thema-regie',
+    icoon: 'kompas',
   },
   {
+    id: 'software-ketens-testen',
     titel: 'Software en ketens testen',
     tekst: 'Van functionele testen en ketentesten tot gebruikersacceptatietesten, vaak bij de invoering van AFAS.',
+    lang: 'Wij testen vanuit de gebruiker en over systeemgrenzen heen, vaak bij de invoering van AFAS Profit of een ander ERP-pakket. Van functionele testen en ketentesten tot gebruikersacceptatietesten, en geautomatiseerd waar dat waarde toevoegt. Slimme hulpmiddelen, waaronder AI, helpen ons daarbij.',
     vakgebieden: ['Acceptatie- en ketentesten', 'Testautomatisering'],
-    anker: 'acceptatie-ketentesten',
+    punten: [
+      'Functionele testen en gebruikersacceptatietesten, samen met key-users',
+      'Koppelingen en gegevensstromen tussen systemen controleren',
+      'Ketentesten over systeemgrenzen heen, ook bij meerdere leveranciers',
+      'Testautomatisering voor web, API en mobiele apps',
+      'Behaviour Driven Development en een regressieset die meedraait in de pijplijn',
+    ],
     beeld: 'thema-testen',
+    icoon: 'scherm',
   },
   {
+    id: 'testen-verbeteren-borgen',
     titel: 'Testen verbeteren en borgen',
     tekst: 'Wij versterken teams, helpen beheer met regressietesten bij nieuwe releases en geven trainingen op basis van TMap.',
+    lang: 'Wij versterken teams, helpen beheer met regressietesten bij nieuwe releases en geven trainingen op basis van TMap. Zo blijft kwaliteit ook na de livegang geborgd, en kan de organisatie het testen zelf vasthouden.',
     vakgebieden: ['Quality Engineering', 'Training & coaching'],
-    anker: 'quality-engineering',
+    punten: [
+      'Regressietesten in de releasekalender van de beheerorganisatie',
+      'User stories en acceptatiecriteria scherp voordat er gebouwd wordt',
+      'Testen inpassen in Scrum, DevOps en CI/CD',
+      'Trainingen op basis van TMap en maatwerktrainingen, direct toepasbaar',
+      'Handleidingen en instructiemateriaal voor gebruikers en beheer',
+      'Coaching van testers, teams en functioneel beheerders',
+    ],
     beeld: 'thema-inzicht',
+    icoon: 'persoon',
   },
 ];
 
+// Herkenbare situaties waarin QFocus helpt (29-12), elk met een link naar het passende thema.
+export const inschakelen = [
+  { titel: 'Je voert AFAS in', tekst: 'Een nieuw AFAS raakt HR, salaris, financiën en de systemen eromheen.', href: '/expertise/afas', link: 'AFAS-implementaties testen' },
+  { titel: 'Een migratie met meerdere leveranciers', tekst: 'Processen lopen over systeemgrenzen heen en iemand moet het overzicht houden.', href: '/expertise#testmanagement-coordinatie', link: 'Testmanagement en coördinatie' },
+  { titel: 'Je team mist testcapaciteit', tekst: 'Er moet getest worden, maar de kennis of de handen ontbreken.', href: '/expertise#software-ketens-testen', link: 'Software en ketens testen' },
+  { titel: 'Beheer wil releases gecontroleerd testen', tekst: 'Na de livegang komen er nieuwe releases, en alles moet blijven werken.', href: '/expertise#testen-verbeteren-borgen', link: 'Testen verbeteren en borgen' },
+] as const;
+
+// Vijf stappen (29-12). Alleen werkwijzen uit het CV van december 2026.
 export const aanpak = [
   {
-    titel: 'Focus op de risico’s',
-    kort: 'Waar fouten de meeste impact hebben, richten wij de testinspanning.',
-    lang: 'Wij onderzoeken wat de software moet doen en waar fouten de meeste impact hebben. Met een productrisicoanalyse richten wij de testinspanning op wat voor jouw organisatie belangrijk is.',
+    titel: 'Risico’s bepalen',
+    kort: 'Samen bepalen waar fouten de meeste impact hebben.',
+    wij: 'Wij voeren een productrisicoanalyse uit met de stakeholders: wat moet de software doen en waar raakt een fout de organisatie het hardst?',
+    jij: 'Jij en de key-users vertellen welke processen ertoe doen.',
+    oplevert: 'Een helder beeld van de risico’s en waar de testinspanning komt.',
   },
   {
-    titel: 'Samen aan de slag',
-    kort: 'Wij testen mee met key-users, leveranciers en beheer, met heldere afspraken en korte lijnen.',
-    lang: 'Wij brengen structuur in het testen en helpen bij de uitvoering, samen met key-users, ontwikkelaars, leveranciers en beheer. Met heldere afspraken, korte lijnen en bruikbare feedback houden wij kwaliteit zichtbaar. Waar het helpt, gebruiken wij AI om grondiger voor te bereiden. Het oordeel blijft mensenwerk.',
+    titel: 'Testaanpak maken',
+    kort: 'Een teststrategie en testplan die bij de risico’s passen.',
+    wij: 'Wij maken de teststrategie en het testplan, met scope, planning en kwaliteitscriteria. Waar het helpt, gebruiken wij AI om grondiger voor te bereiden. Het oordeel blijft mensenwerk.',
+    jij: 'Jij stemt scope en planning af en wijst key-users aan.',
+    oplevert: 'Een gedragen testaanpak waarin iedereen weet wat er getest wordt, waarom en wanneer.',
   },
   {
-    titel: 'Inzicht in kwaliteit',
-    kort: 'Zichtbaar wat is getest, wat bevindingen betekenen en welke risico’s overblijven.',
-    lang: 'Wij maken zichtbaar wat is getest, wat de bevindingen betekenen en welke risico’s overblijven. Met heldere rapportages helpen wij jouw organisatie om prioriteiten te stellen en onderbouwde keuzes te maken.',
+    titel: 'Samen testen',
+    kort: 'Testen met key-users, leveranciers en beheer.',
+    wij: 'Wij stellen testscripts op, coördineren de functionele, keten- en acceptatietesten en testen zelf mee. Bevindingen registreren en volgen wij op tot en met het hertesten.',
+    jij: 'Key-users testen mee; leveranciers herstellen de bevindingen.',
+    oplevert: 'Zichtbare voortgang en bevindingen die worden opgelost.',
+  },
+  {
+    titel: 'Klaar voor livegang',
+    kort: 'Een onderbouwd besluit over de livegang.',
+    wij: 'Wij rapporteren wat is getest, welke bevindingen openstaan en welke risico’s overblijven, en geven een advies voor het go/no-go-besluit.',
+    jij: 'Jij neemt het go/no-go-besluit, op basis van feiten.',
+    oplevert: 'Een gecontroleerde livegang.',
+  },
+  {
+    titel: 'Goed blijven in beheer',
+    kort: 'Regressietesten bij elke nieuwe release.',
+    wij: 'Wij testen bij nieuwe releases of alles goed blijft werken, binnen de releasekalender, en dragen een testaanpak, handleidingen en trainingen over.',
+    jij: 'Beheer houdt het testen vast, met onze ondersteuning waar nodig.',
+    oplevert: 'Ook na de livegang vertrouwen dat het systeem en de koppelingen blijven werken.',
   },
 ] as const;
 
@@ -244,13 +208,11 @@ export const afas = {
 // Over ons (Norbert 29-12): wij-vorm over waar QFocus voor staat, zonder Norberts naam of persoonlijke verhaal.
 // Noem geen aantal medewerkers of functies die er niet zijn, en geen startdatum van QFocus.
 export const over = {
-  werkwijze: [
-    'Wij beginnen bij de risico’s en zetten het testen op tot en met de livegang',
-    'Wij brengen rust en structuur, en zorgen dat business, IT en leveranciers elkaar begrijpen',
-    'Wij testen zelf mee en helpen beheer met regressietesten bij nieuwe releases',
-    'Wij versterken het testen in Agile- en Scrum-teams en in lijnorganisaties',
-    'Wij geven TMap- en maatwerktrainingen, met handleidingen en instructiemateriaal',
-    'Wij gebruiken AI als hulpmiddel; het oordeel blijft mensenwerk',
+  kernwaarden: [
+    { titel: 'Vakmanschap', tekst: 'Wij doen ons werk goed, ook waar niemand kijkt.' },
+    { titel: 'Eerlijk', tekst: 'Wij zeggen wat er is getest, wat niet, en welke risico’s er nog zijn.' },
+    { titel: 'Samen', tekst: 'Wij brengen business, IT en leveranciers bij elkaar.' },
+    { titel: 'Rust en structuur', tekst: 'Wij houden overzicht, juist als het spannend wordt.' },
   ],
   ervaring: [
     {
@@ -274,20 +236,21 @@ export const over = {
         'TMap-trainingen, testtrainingen in zorg en verzekeringen, Scrum-coaching en het begeleiden van verbetertrajecten in het testproces.',
     },
   ],
-  sectoren: 'Overheid, onderwijs, zorg, defensie, accountancy, openbaar vervoer, facilitaire dienstverlening en horeca.',
+  sectoren: 'Overheid, onderwijs, zorg en welzijn, defensie, accountancy, openbaar vervoer, transport en logistiek, facilitaire dienstverlening, HR en horeca.',
   methoden: 'Wij werken met TMap en ISTQB, in Agile- en Scrum-teams en in lijnorganisaties.',
+  kennis: 'TMap, ISTQB en Professional Scrum Master.',
 } as const;
 
 export const meta: Record<Route, { titel: string; beschrijving: string }> = {
   '/': {
     titel: 'QFocus | Grip op kwaliteit van software en processen',
     beschrijving:
-      'QFocus is jouw partner in softwaretesten en kwaliteit. Wij brengen structuur in het testen, inzicht in kwaliteit en vertrouwen in de oplevering.',
+      'QFocus test software en processen, vaak bij de invoering van AFAS: van risicoanalyse en ketentesten tot regressietesten bij nieuwe releases.',
   },
   '/expertise': {
     titel: 'Expertise | QFocus',
     beschrijving:
-      'Testmanagement, testcoördinatie, acceptatie- en ketentesten, testautomatisering, bevindingenbeheer, kwaliteitsrapportages en training.',
+      'Testmanagement en coördinatie, software en ketens testen, en testen verbeteren en borgen: van teststrategie en ketentesten tot testautomatisering en TMap-trainingen.',
   },
   '/expertise/afas': {
     titel: 'AFAS-implementaties testen | QFocus',
@@ -297,12 +260,12 @@ export const meta: Record<Route, { titel: string; beschrijving: string }> = {
   '/over-ons': {
     titel: 'Over ons | QFocus',
     beschrijving:
-      'QFocus helpt organisaties grip te krijgen op de kwaliteit van software en processen. Waar wij voor staan, hoe wij werken en waar wij ervaring mee hebben.',
+      'Jarenlange ervaring in softwaretesten in veel domeinen en sectoren, passie voor kwaliteit en de kernwaarden waar QFocus voor staat.',
   },
   '/aanpak': {
     titel: 'Onze aanpak | QFocus',
     beschrijving:
-      'Focus op risico’s, samen aan de slag en inzicht in kwaliteit. Zo werkt QFocus van kwaliteitsvraag naar vertrouwen in de oplevering.',
+      'Zo werkt QFocus in vijf stappen: risico’s bepalen, testaanpak maken, samen testen, klaar voor livegang en goed blijven in beheer.',
   },
   '/privacy': {
     titel: 'Privacyverklaring | QFocus',

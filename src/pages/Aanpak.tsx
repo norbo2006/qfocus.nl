@@ -1,36 +1,77 @@
-import { aanpak } from '../content/site';
+import { aanpak, inschakelen } from '../content/site';
+import { TekstLink } from '../components/Knop';
 import { Container, H2 } from '../components/Kop';
 import { PaginaKop } from '../components/PaginaKop';
 import { ContactBand } from '../components/ContactBand';
 
+// De werkwijze in vijf stappen: per stap wat wij doen, wat jij doet en wat het oplevert.
 export function Aanpak() {
   return (
     <>
       <PaginaKop
-        titel={<>Focus op risico’s. <span className="text-focus">Inzicht in kwaliteit.</span></>}
+        titel={<>Zo werken wij<span className="text-focus">.</span></>}
         inleiding="Wij beginnen bij de risico’s, testen samen met key-users, leveranciers en beheer, en laten zien wat is getest en wat nog openstaat."
         beeld="aanpak-kop"
         alt="Twee mensen bespreken een processchema op een whiteboard"
-        actie={{ href: '/contact', label: 'Bespreek jouw kwaliteitsvraag' }}
+        actie={{ href: '/contact', label: 'Bespreek jouw testvraag' }}
       />
       <Container className="py-20 md:py-28">
         <H2 className="max-w-[900px]">
-          Van kwaliteitsvraag naar <span className="focus-streep">inzicht</span> en vertrouwen.
+          In vijf stappen van risico’s tot <span className="focus-streep">beheer</span>.
         </H2>
         <p className="mt-6 max-w-[720px] text-[20px] text-tekst">
-          Geen vast stappenplan, maar een aanpak die past bij jouw organisatie. Samen maken wij duidelijk waar de risico’s
-          liggen, wat aandacht vraagt en hoe de software ervoor staat.
+          Elke organisatie is anders, dus wij passen de stappen aan op jouw project. De volgorde blijft gelijk: eerst weten
+          waar de risico’s zitten, dan gericht testen en onderbouwd live.
         </p>
-        <div className="mt-16 grid gap-12 border-t-[3px] border-navy pt-12 md:grid-cols-3">
-          {aanpak.map((a) => (
-            <article key={a.titel}>
-              <h3 className="text-[28px] leading-tight">{a.titel}</h3>
-              <p className="mt-4 text-tekst">{a.lang}</p>
-            </article>
+        <ol className="mt-16 border-t-[3px] border-navy">
+          {aanpak.map((a, i) => (
+            <li key={a.titel} className="grid gap-6 border-b border-lijn py-10 lg:grid-cols-[280px_1fr] lg:gap-12">
+              <div className="flex items-start gap-4">
+                <span
+                  aria-hidden="true"
+                  className={`mt-1 grid size-10 shrink-0 place-items-center rounded-xl border-[3px] font-display text-[18px] font-extrabold ${i === aanpak.length - 1 ? 'border-focus text-focus-donker' : 'border-navy'}`}
+                >
+                  {i + 1}
+                </span>
+                <h3 className="text-[28px] leading-tight">{a.titel}</h3>
+              </div>
+              <dl className="grid gap-6 md:grid-cols-3 md:gap-8">
+                <div>
+                  <dt className="text-[15px] font-bold text-navy">Wat wij doen</dt>
+                  <dd className="mt-2 text-[17px] text-tekst">{a.wij}</dd>
+                </div>
+                <div>
+                  <dt className="text-[15px] font-bold text-navy">Wat jij doet</dt>
+                  <dd className="mt-2 text-[17px] text-tekst">{a.jij}</dd>
+                </div>
+                <div>
+                  <dt className="text-[15px] font-bold text-navy">Wat het oplevert</dt>
+                  <dd className="mt-2 text-[17px] text-tekst">{a.oplevert}</dd>
+                </div>
+              </dl>
+            </li>
           ))}
-        </div>
+        </ol>
       </Container>
-      <ContactBand titel="Waar ligt jouw kwaliteitsvraag?" tekst="Wij denken graag mee over een aanpak die past bij jouw organisatie." />
+      <section aria-labelledby="inschakelen-titel">
+        <Container className="pb-20 md:pb-28">
+          <H2 id="inschakelen-titel" className="max-w-[900px] text-[clamp(32px,3.6vw,48px)]">
+            Wanneer schakel je ons in?
+          </H2>
+          <ul className="mt-12 grid gap-6 md:grid-cols-2">
+            {inschakelen.map((s) => (
+              <li key={s.titel} className="rounded-3xl border border-lijn bg-white p-8 md:p-10">
+                <h3 className="text-[26px] leading-tight">{s.titel}</h3>
+                <p className="mt-3 text-tekst">{s.tekst}</p>
+                <p className="mt-5">
+                  <TekstLink href={s.href}>{s.link}</TekstLink>
+                </p>
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
+      <ContactBand titel="Waar ligt jouw testvraag?" tekst="Wij denken graag mee over een aanpak die past bij jouw organisatie." />
     </>
   );
 }
