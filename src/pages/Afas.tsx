@@ -22,7 +22,7 @@ export function Afas() {
     <>
       <PaginaKop
         titel={<>AFAS-implementaties testen<span className="text-focus">.</span></>}
-        inleiding="Elke AFAS-release testen met een vaste aanpak, en een nieuw AFAS gecontroleerd live. Wij testen niet alleen of AFAS het doet, maar of het hele proces werkt."
+        inleiding="Wij testen elke AFAS-release met een vaste aanpak, en wij testen de implementatie van een nieuw AFAS, zodat het gecontroleerd live gaat. Niet alleen of AFAS het doet, maar of het hele proces werkt."
         beeld="afas-kop"
         alt="Een klein projectoverleg waarin iemand een tabel op een laptop laat zien"
         actie={{ href: '/contact', label: 'Bespreek jouw AFAS-traject' }}
@@ -86,10 +86,11 @@ export function Afas() {
       <section id="invoeren" aria-labelledby="invoeren-titel" className="scroll-mt-4 bg-vlak">
         <Container className="py-20 md:py-28">
           <H2 id="invoeren-titel" className="max-w-[900px] text-[clamp(32px,3.6vw,48px)]">
-            AFAS invoeren.
+            Een AFAS-implementatie testen.
           </H2>
           <p className="mt-6 max-w-[720px] text-tekst">
-            Een nieuw AFAS raakt HR, salaris, financiën en de systemen eromheen. Wij volgen dezelfde vijf stappen als in{' '}
+            Een nieuw AFAS raakt HR, salaris, financiën en de systemen eromheen. Jouw organisatie richt AFAS in, samen met de
+            implementatiepartner. Wij testen of het werkt, met dezelfde vijf stappen als in{' '}
             <a href="/aanpak" className="focus-streep text-navy">onze aanpak</a>. Zo werkten wij bij Asito, Flynth en de
             A2-gemeenten, en alle drie zijn live met AFAS.
           </p>
@@ -106,7 +107,7 @@ export function Afas() {
           </ol>
           <p className="mt-12 max-w-[820px] text-tekst">
             <strong className="text-navy">Ervaring met:</strong> {afas.onderdelen} Ook maken wij handleidingen,
-            instructiemateriaal en trainingen voor gebruikers.
+            instructiekaarten en trainingen voor gebruikers.
           </p>
           <p className="mt-6 text-[16px] text-tekst">Dit is onze eigen werkwijze, geen methode of keurmerk van AFAS.</p>
         </Container>

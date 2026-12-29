@@ -143,7 +143,7 @@ export const praktijk = {
   trajecten: [
     {
       titel: 'AFAS Profit en andere ERP-pakketten',
-      tekst: 'Veel van ons werk draait om AFAS: van de implementatie tot het testen van nieuwe releases.',
+      tekst: 'Veel van ons werk draait om AFAS: wij testen de implementatie en nieuwe releases, en maken handleidingen en instructiekaarten.',
     },
     {
       titel: 'Ketens met meerdere systemen en leveranciers',
@@ -255,7 +255,7 @@ export const afas = {
     'Controle van de dataconversie',
     'Ketentests over systeemgrenzen heen, zoals de verloning of koppelingen met andere systemen',
     'Bevindingenbeheer en rapportages die laten zien wat is getest en welke risico’s er zijn',
-    'Handleidingen, instructiemateriaal en trainingen voor gebruikers',
+    'Handleidingen, instructiekaarten en trainingen voor gebruikers',
   ],
   onderdelen: 'AFAS Profit, InSite, OutSite en de Pocket-app.',
   // Zwaartepunt (Norbert 29-12): AFAS-releases testen met een vaste aanpak. Eigen werkwijze van QFocus, geen methode of keurmerk
@@ -295,7 +295,7 @@ export const over = {
   ],
   ervaring: [
     {
-      titel: 'AFAS-implementaties',
+      titel: 'AFAS-implementaties testen',
       tekst:
         'Onder meer bij Asito, Flynth en de A2-gemeenten: HR en salarisverwerking, procesvernieuwing met meerdere systemen en een klantportaal op AFAS OutSite. Van acceptatie- en ketentest tot regressietests bij elke release.',
     },

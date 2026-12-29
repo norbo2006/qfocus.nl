@@ -25,7 +25,7 @@ export function OverOns() {
                 Ervaring in veel <span className="focus-streep">domeinen</span>.
               </H2>
               <p className="mt-6 max-w-[560px] text-[20px] text-tekst">
-                Onze ervaring in het testvak gaat terug tot 2007. Van AFAS-implementaties en ketens met meerdere leveranciers
+                Onze ervaring in het testvak gaat terug tot 2007. Van het testen van AFAS-implementaties en ketens met meerdere leveranciers
                 tot embedded systemen aan boord van marineschepen, webapplicaties en mobiele apps.
               </p>
               <p className="mt-6 max-w-[560px] text-tekst">
