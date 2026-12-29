@@ -16,7 +16,6 @@ export function Praktijkcases() {
         inleiding="Drie trajecten waarin wij het testen opzetten en coördineerden, van de eerste vraag tot en met de livegang. In alle drie speelde AFAS een hoofdrol."
         beeld="home-praktijk"
         alt="Een medewerker werkt met nieuwe software op een laptop terwijl een collega meekijkt"
-        actie={{ href: '/contact', label: 'Plan een kennismaking' }}
       />
       <Container className="py-16 md:py-20">
         <nav aria-label="Cases" className="flex flex-wrap items-center gap-x-10 gap-y-3">

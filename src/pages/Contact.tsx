@@ -9,7 +9,7 @@ export function Contact() {
     <>
       <PaginaKop
         label="Contact"
-        titel={<>Plan een kennismaking<span className="text-focus">.</span></>}
+        titel={<>Neem contact op<span className="text-focus">.</span></>}
         inleiding="Benieuwd wat wij voor jouw project of organisatie kunnen betekenen? Vertel ons waar je tegenaan loopt. Samen verkennen wij hoe QFocus kan helpen."
       />
       <Container className="pb-20 md:pb-28">

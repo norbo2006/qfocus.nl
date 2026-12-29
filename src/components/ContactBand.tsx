@@ -1,6 +1,5 @@
 import { contact } from '../content/site';
 import { Container, H2 } from './Kop';
-import { Knop } from './Knop';
 
 // Ontwerp v2: afsluiting van elke pagina op wit, met een dikke navy lijn erboven. Geen extra blauw vlak vóór de footer.
 export function ContactBand({ titel, tekst }: { titel: string; tekst: string }) {
@@ -13,8 +12,11 @@ export function ContactBand({ titel, tekst }: { titel: string; tekst: string }) 
             <p className="mt-5 max-w-[560px] text-[19px] text-tekst">{tekst}</p>
           </div>
           <div className="flex flex-col items-start gap-6 self-end lg:col-span-5">
-            <Knop href="/contact">Plan een kennismaking</Knop>
-            <a href={`mailto:${contact.email}`} className="focus-streep text-[19px] font-semibold text-navy hover:text-focus-donker">
+            <p className="text-[14px] font-bold tracking-[0.14em] text-navy uppercase">Mail ons</p>
+            <a
+              href={`mailto:${contact.email}`}
+              className="focus-streep -mt-3 font-display text-[clamp(28px,3vw,40px)] leading-none font-extrabold tracking-[-0.02em] text-navy hover:text-focus-donker"
+            >
               {contact.email}
             </a>
           </div>

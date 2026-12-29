@@ -35,7 +35,7 @@ function App() {
     <>
       <a
         href="#inhoud"
-        className="fixed top-[-100px] left-4 z-50 rounded-md bg-white px-4 py-3 font-semibold text-navy focus:top-4"
+        className="sr-only rounded-md bg-white px-4 py-3 font-semibold text-navy focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50"
       >
         Naar de inhoud
       </a>

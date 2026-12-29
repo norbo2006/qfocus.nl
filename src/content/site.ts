@@ -326,7 +326,7 @@ export const meta: Record<Route, { titel: string; beschrijving: string }> = {
   '/': {
     titel: 'QFocus | Grip op kwaliteit van software en processen',
     beschrijving:
-      'Een softwareoplossing moet waarde leveren en vertrouwen geven. QFocus test AFAS-implementaties, nieuwe releases en hele ketens, en maakt handleidingen en instructiekaarten.',
+      'Zeker weten dat je software werkt, voordat je live gaat. QFocus test nieuwe systemen, releases en koppelingen, samen met de mensen die ermee werken.',
   },
   '/expertise': {
     titel: 'Expertise | QFocus',

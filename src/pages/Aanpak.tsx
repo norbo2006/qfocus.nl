@@ -14,7 +14,6 @@ export function Aanpak() {
         inleiding="Wij beginnen bij de risico’s, betrekken gebruikers vroeg en testen samen met hen de belangrijkste processen. Zo ga je met een goed onderbouwd besluit live."
         beeld="aanpak-kop"
         alt="Twee mensen bespreken een processchema op een whiteboard"
-        actie={{ href: '/contact', label: 'Plan een kennismaking' }}
       />
       <div className="h-12 md:h-16" aria-hidden="true" />
       <Kijk link={false} />

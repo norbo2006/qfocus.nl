@@ -19,7 +19,7 @@ export function Footer() {
           <p className="mt-5 font-display text-[22px] leading-snug font-light text-white">
             Grip op kwaliteit van software en processen.
             <br />
-            Wij testen AFAS-implementaties, nieuwe releases en hele ketens.
+            Wij testen nieuwe systemen, releases en koppelingen.
           </p>
         </div>
         <nav aria-label="Footermenu">

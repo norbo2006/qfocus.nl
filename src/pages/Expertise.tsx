@@ -13,9 +13,8 @@ export function Expertise() {
         label="Expertise"
         titel={<>Expertise in softwaretesten<span className="text-focus">.</span></>}
         inleiding="Wij brengen structuur in het testen, maken risico’s zichtbaar en zorgen dat je met een goed onderbouwd besluit live gaat. En daarna in beheer: bij elke release opnieuw."
-        beeld="expertise-kop"
-        alt="Een tester werkt aan een bureau met twee schermen vol testresultaten"
-        actie={{ href: '/contact', label: 'Plan een kennismaking' }}
+        beeld="home-kop"
+        alt="Collega’s bespreken samen een overzicht met grafieken op een groot scherm"
       />
       <Container>
         <nav aria-label="Op deze pagina" className="flex flex-wrap gap-x-8 gap-y-2 border-y border-lijn py-5 text-[16px] font-semibold">

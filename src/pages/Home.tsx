@@ -8,12 +8,6 @@ import { Kijk } from '../components/Kijk';
 // Ontwerp v2 (Norbert 29-12: "out of the box", professioneler). Redactionele opbouw:
 // bovenkant op wit met de slogan, feiten, één donker vlak met onze kijk, de stappen, een index van wat wij doen,
 // de praktijk en een rustige afsluiting.
-const feiten = [
-  { waarde: '2007', tekst: 'In het testvak sinds, in veel domeinen en sectoren' },
-  { waarde: '5', tekst: 'Stappen, van de eerste risico’s tot en met beheer' },
-  { waarde: '3', tekst: 'AFAS-trajecten getest die nu live zijn, in drie sectoren' },
-];
-
 const index = [
   ...themas.map((t) => ({ titel: t.titel, tekst: t.tekst, href: `/expertise#${t.id}` })),
   {
@@ -30,83 +24,43 @@ export function Home() {
         <Container className="pt-12 md:pt-20">
           <p className="flex items-center gap-3 text-[14px] font-bold tracking-[0.14em] text-navy uppercase">
             <span aria-hidden="true" className="block size-2.5 bg-focus" />
-            Softwaretesten en kwaliteit
+            Grip op kwaliteit van software en processen
           </p>
           <h1
             id="hero-titel"
             className="mt-8 max-w-[1100px] text-[clamp(46px,7.6vw,118px)] leading-[0.95] tracking-[-0.045em] text-balance"
           >
-            Grip op kwaliteit van software en <span className="focus-streep">processen</span>.
+            Zeker weten dat je software <span className="focus-streep">werkt</span>, voordat je live gaat.
           </h1>
           <div className="mt-10 grid gap-8 lg:mt-14 lg:grid-cols-12 lg:gap-12">
             <Subtitel className="text-tekst lg:col-span-7">
-              Een softwareoplossing moet meer doen dan werken. Ze moet waarde leveren en vertrouwen geven. Wij testen
-              AFAS-implementaties, nieuwe releases en hele ketens.
+              Wij testen nieuwe systemen, releases en koppelingen, samen met de mensen die ermee werken. Zo weet je
+              dat de oplossing past bij het werkproces en waarde levert.
             </Subtitel>
             <div className="flex flex-wrap items-center gap-x-8 gap-y-4 self-end lg:col-span-5 lg:justify-end">
-              <Knop href="/contact">Plan een kennismaking</Knop>
+              <Knop href="/expertise/praktijkcases">Bekijk de praktijkcases</Knop>
               <TekstLink href="/aanpak">Onze aanpak</TekstLink>
             </div>
           </div>
         </Container>
         <Container className="pt-12 md:pt-16">
           <Foto
-            beeld="home-kop"
-            alt="Collega’s bespreken samen een overzicht met grafieken op een groot scherm"
+            beeld="expertise-kop"
+            alt="Een tester werkt aan een bureau met twee schermen vol testresultaten"
             prioriteit
             sizes="(min-width: 1280px) 1152px, 100vw"
-            className="aspect-[4/3] w-full rounded-2xl object-[50%_40%] sm:aspect-[16/9] lg:aspect-[21/8]"
+            className="aspect-[4/3] w-full rounded-2xl object-[50%_45%] sm:aspect-[16/9] lg:aspect-[21/8]"
           />
         </Container>
       </section>
 
-      <section aria-label="QFocus in het kort">
-        <Container className="py-16 md:py-20">
-          <dl className="grid gap-10 sm:grid-cols-3 sm:gap-12">
-            {feiten.map((f) => (
-              <div key={f.waarde} className="border-t border-lijn pt-6">
-                <dt className="font-display text-[clamp(44px,5vw,72px)] leading-none font-light tracking-[-0.03em] text-navy">
-                  {f.waarde}
-                </dt>
-                <dd className="mt-3 max-w-[280px] text-[17px] text-tekst">{f.tekst}</dd>
-              </div>
-            ))}
-          </dl>
-        </Container>
-      </section>
-
+      <div aria-hidden="true" className="h-16 md:h-24" />
       <Kijk />
 
-      <section aria-labelledby="aanpak-titel">
+      <section aria-labelledby="expertise-titel" >
         <Container className="py-20 md:py-28">
           <SectieKop
             nummer="02"
-            label="Aanpak"
-            id="aanpak-titel"
-            titel={<>Van risico’s tot beheer, in vijf stappen.</>}
-            intro="Gestructureerd en praktisch. Wij beginnen bij de risico’s en rapporteren zo dat iedereen begrijpt waar de software staat."
-          />
-          <ol className="mt-14 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-5">
-            {aanpak.map((a, i) => (
-              <li key={a.titel} className="border-t-2 border-navy pt-5 last:border-focus">
-                <span className="font-display text-[44px] leading-none font-light text-focus">
-                  {String(i + 1).padStart(2, '0')}
-                </span>
-                <h3 className="mt-4 text-[23px] leading-tight">{a.titel}</h3>
-                <p className="mt-2 text-[16px] text-tekst">{a.kort}</p>
-              </li>
-            ))}
-          </ol>
-          <p className="mt-12">
-            <TekstLink href="/aanpak">Lees de vijf stappen</TekstLink>
-          </p>
-        </Container>
-      </section>
-
-      <section aria-labelledby="expertise-titel" className="bg-vlak">
-        <Container className="py-20 md:py-28">
-          <SectieKop
-            nummer="03"
             label="Expertise"
             id="expertise-titel"
             titel="Waar wij bij helpen."
@@ -134,6 +88,32 @@ export function Home() {
         </Container>
       </section>
 
+      <section aria-labelledby="aanpak-titel" className="bg-vlak">
+        <Container className="py-20 md:py-28">
+          <SectieKop
+            nummer="03"
+            label="Aanpak"
+            id="aanpak-titel"
+            titel={<>Van risico’s tot beheer, in vijf stappen.</>}
+            intro="Gestructureerd en praktisch. Wij beginnen bij de risico’s en rapporteren zo dat iedereen begrijpt waar de software staat."
+          />
+          <ol className="mt-14 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-5">
+            {aanpak.map((a, i) => (
+              <li key={a.titel} className="border-t-2 border-navy pt-5 last:border-focus">
+                <span className="font-display text-[44px] leading-none font-light text-focus">
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <h3 className="mt-4 text-[23px] leading-tight">{a.titel}</h3>
+                <p className="mt-2 text-[16px] text-tekst">{a.kort}</p>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-12">
+            <TekstLink href="/aanpak">Lees de vijf stappen</TekstLink>
+          </p>
+        </Container>
+      </section>
+
       <section aria-labelledby="praktijk-titel">
         <Container className="py-20 md:py-28">
           <SectieKop
@@ -141,7 +121,7 @@ export function Home() {
             label="Praktijk"
             id="praktijk-titel"
             titel="Uit de praktijk."
-            intro="Een rode draad: AFAS. In alle drie de trajecten gebruikten wij onze testaanpak, en alle drie zijn live."
+            intro="Drie trajecten waarin wij het testen opzetten en coördineerden, van de eerste risico’s tot en met de livegang. Alle drie zijn live."
             rechts={<TekstLink href="/expertise/praktijkcases">Alle praktijkcases</TekstLink>}
           />
           <ul className="mt-14 grid gap-12 md:grid-cols-3 md:gap-10">
@@ -172,7 +152,7 @@ export function Home() {
 
       <ContactBand
         titel="Benieuwd wat wij voor jouw organisatie kunnen betekenen?"
-        tekst="Vertel ons waar je tegenaan loopt. In een kennismaking verkennen wij samen wat jouw project nodig heeft."
+        tekst="Vertel ons waar je tegenaan loopt. Samen verkennen wij wat jouw project nodig heeft."
       />
     </>
   );
