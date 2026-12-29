@@ -15,6 +15,38 @@ export function Aanpak() {
         alt="Twee mensen bespreken een processchema op een whiteboard"
         actie={{ href: '/contact', label: 'Bespreek jouw testvraag' }}
       />
+      {/* Rode draad (Norbert 29-12): validatie gaat over de juiste oplossing, waarin software, werkproces en mensen samen waarde leveren.
+          Alleen hier uitgewerkt; niet in elk blok herhalen. */}
+      <section aria-labelledby="oplossing-titel" className="bg-vlak">
+        <Container className="py-20 md:py-28">
+          <div className="grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
+            <div>
+              <H2 id="oplossing-titel" className="text-[clamp(32px,3.6vw,48px)]">
+                Wij testen niet alleen de software, maar of de <span className="focus-streep">oplossing</span> werkt.
+              </H2>
+            </div>
+            <div>
+              <dl className="grid gap-6 sm:grid-cols-2">
+                <div className="rounded-3xl bg-white p-8">
+                  <dt className="font-display text-[24px] leading-tight font-extrabold text-navy">Is het goed gebouwd?</dt>
+                  <dd className="mt-3 text-tekst">Doet de software wat er is afgesproken? Dat noemen testers verificatie.</dd>
+                </div>
+                <div className="rounded-3xl bg-white p-8">
+                  <dt className="font-display text-[24px] leading-tight font-extrabold text-navy">Is het de juiste oplossing?</dt>
+                  <dd className="mt-3 text-tekst">
+                    Werken software, werkproces en mensen samen, zodat het oplevert wat nodig is? Dat is validatie.
+                  </dd>
+                </div>
+              </dl>
+              <p className="mt-8 max-w-[680px] text-[19px] text-tekst">
+                Goede software in een werkproces dat niet klopt, levert nog steeds niets op. Daarom testen wij met key-users
+                aan de hand van hun echte werk, en kijken wij bij de livegang ook naar het proces, de instructie en de
+                gebruikers.
+              </p>
+            </div>
+          </div>
+        </Container>
+      </section>
       <Container className="py-20 md:py-28">
         <H2 className="max-w-[900px]">
           In vijf stappen van risico’s tot <span className="focus-streep">beheer</span>.
