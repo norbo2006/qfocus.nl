@@ -80,7 +80,7 @@ export function OverOns() {
         </Container>
       </section>
 
-      <ContactBand titel="Kennismaken?" tekst="Vertel waar je tegenaan loopt. Wij denken graag met je mee." />
+      <ContactBand titel="Even sparren?" tekst="Vertel waar je tegenaan loopt. Wij denken graag met je mee." />
     </>
   );
 }
